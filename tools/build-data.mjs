@@ -147,12 +147,111 @@ const mathCards = MATH_CARDS.map(card => {
   return { id: card.id, sentence: card.s, tokens: toks.map((tk, i) => ({ ...tk, mark: marks[i] ? { w: marks[i].w, hint: marks[i].hint } : null })), keys, audio };
 });
 
+
+// ---- Blend data (拼读: 声母 + 韵母 [+ 介母] + 声调) ----
+const PY_AUDIO = {};
+for (const g of pinyinGroups) for (const it of g.items) PY_AUDIO[it.label] = it.audio;
+const INITIALS = new Set(PY_GROUPS.find(g => g.id === 'shengmu').items.map(([l]) => l));
+const FINAL_POOL = [...PY_GROUPS.find(g => g.id === 'danyunmu').items,
+  ...PY_GROUPS.find(g => g.id === 'fuyunmu').items,
+  ...PY_GROUPS.find(g => g.id === 'biyunmu').items].map(([l]) => l);
+const FINALS_SET = new Set(FINAL_POOL);
+const WHOLE = new Set(['zhi','chi','shi','ri','zi','ci','si','yi','wu','yu','ye','yue','yuan','yin','yun','ying']);
+const TONE_MAP = {
+  'a': ['ā','á','ǎ','à'], 'o': ['ō','ó','ǒ','ò'], 'e': ['ē','é','ě','è'],
+  'i': ['ī','í','ǐ','ì'], 'u': ['ū','ú','ǔ','ù'], 'ü': ['ǖ','ǘ','ǚ','ǜ'],
+};
+function applyTone(base, tone) {
+  let idx = -1;
+  if (base.includes('a')) idx = base.indexOf('a');
+  else if (base.includes('o')) idx = base.indexOf('o');
+  else if (base.includes('e')) idx = base.indexOf('e');
+  else if (base.endsWith('iu')) idx = base.length - 1;
+  else if (base.endsWith('ui')) idx = base.length - 1;
+  else { for (let i = 0; i < base.length; i++) if ('iuü'.includes(base[i])) { idx = i; break; } }
+  if (idx < 0) return base;
+  const ch = base[idx];
+  return base.slice(0, idx) + TONE_MAP[ch][tone - 1] + base.slice(idx + 1);
+}
+const TONE_CHARS = {
+  'ā':['a',1],'á':['a',2],'ǎ':['a',3],'à':['a',4],
+  'ē':['e',1],'é':['e',2],'ě':['e',3],'è':['e',4],
+  'ī':['i',1],'í':['i',2],'ǐ':['i',3],'ì':['i',4],
+  'ō':['o',1],'ó':['o',2],'ǒ':['o',3],'ò':['o',4],
+  'ū':['u',1],'ú':['u',2],'ǔ':['u',3],'ù':['u',4],
+  'ǖ':['ü',1],'ǘ':['ü',2],'ǚ':['ü',3],'ǜ':['ü',4],
+};
+const INITIALS_SORTED = [...INITIALS].sort((a, b) => b.length - a.length);
+function analyzePinyin(p) {
+  let plain = '', tone = 0;
+  for (const ch of p) {
+    const t = TONE_CHARS[ch];
+    if (t) { plain += t[0]; tone = t[1]; } else plain += ch;
+  }
+  return { plain, tone };
+}
+function decompose(c, lessonPinyin) {
+  const p = lessonPinyin;
+  const { plain, tone } = analyzePinyin(p);
+  if (!plain || !tone || WHOLE.has(plain)) return null;
+  let initial = '';
+  for (const ini of INITIALS_SORTED) {
+    if (plain.startsWith(ini)) { initial = ini; break; }
+  }
+  if (!initial || !INITIALS.has(initial)) return null;
+  let fin = plain.slice(initial.length);
+  if (!fin) return null;
+  if (['j','q','x'].includes(initial) && fin.startsWith('u')) fin = 'ü' + fin.slice(1);
+  let medial = '';
+  if (!FINALS_SET.has(fin)) {
+    const first = fin[0];
+    const rest = fin.slice(1);
+    if ('iuü'.includes(first) && FINALS_SET.has(rest)) { medial = first; fin = rest; }
+    else return null;
+  }
+  if (!PY_AUDIO[initial] || !PY_AUDIO[fin] || (medial && !PY_AUDIO[medial])) return null;
+  return {
+    initial, medial, final: fin, tone,
+    initialAudio: PY_AUDIO[initial],
+    medialAudio: medial ? PY_AUDIO[medial] : null,
+    finalAudio: PY_AUDIO[fin],
+    tones: [1,2,3,4].map(t => applyTone(fin, t)),
+    full: p,
+    plain,
+  };
+}
+const blendByLesson = {};
+const allBlendItems = [];
+for (const v of volumes) for (const u of v.units) for (const l of u.lessons) {
+  const items = [];
+  for (const ch of l.chars) {
+    const d = decompose(ch.c, ch.p);
+    if (!d) continue;
+    const item = { c: ch.c, p: ch.p, ...d, charAudio: ch.audio, lessonId: l.id, lessonKey: l.key, unit: u.unit };
+    items.push(item); allBlendItems.push(item);
+  }
+  if (items.length) blendByLesson[l.id] = items;
+}
+// Groups: pair consecutive pinyin lessons in volume 1
+const v1 = volumes.find(v => v.id === 'v1');
+const pinyinLessons = v1.units.flatMap(u => u.lessons).filter(l => l.key.startsWith('拼音'));
+const blendGroups = [];
+for (let i = 0; i < pinyinLessons.length; i += 2) {
+  const pair = pinyinLessons.slice(i, i + 2);
+  const items = pair.flatMap(l => blendByLesson[l.id] || []);
+  if (!items.length) continue;
+  blendGroups.push({ id: 'bg' + (blendGroups.length + 1), name: pair.map(l => l.title).join(' · '), items });
+}
+blendGroups.push({ id: 'bg-all', name: '混合拼读', items: allBlendItems });
+
 fs.writeFileSync('data/curriculum_raw.json', fs.readFileSync('data/curriculum_raw.json')); // keep
 fs.writeFileSync('data/curriculum.json', JSON.stringify({ volumes }, null, 1));
 fs.writeFileSync('data/mathvocab.json', JSON.stringify({ groups: mathVocab }, null, 1));
 fs.writeFileSync('data/audio-manifest.json', JSON.stringify(audioItems, null, 1));
 fs.writeFileSync('data/pinyin.json', JSON.stringify({ groups: pinyinGroups }, null, 1));
 fs.writeFileSync('data/mathcards.json', JSON.stringify({ cards: mathCards }, null, 1));
+fs.writeFileSync('data/blend.json', JSON.stringify({ groups: blendGroups, byLesson: blendByLesson }, null, 1));
+console.log('blend items', allBlendItems.length, 'groups', blendGroups.map(g=>g.name+':'+g.items.length).join(' | '));
 console.log('pinyin letters', pinyinGroups.reduce((n,g)=>n+g.items.length,0), 'math cards', mathCards.length);
 console.log('volumes', volumes.map(v => [v.name, v.units.length, v.units.reduce((n,u)=>u.lessons.length+n,0)]));
 console.log('audio items', audioItems.length);
