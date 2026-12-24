@@ -1,0 +1,308 @@
+{
+ "groups": [
+  {
+   "id": "shengmu",
+   "name": "声母 (23)",
+   "items": [
+    {
+     "label": "b",
+     "audio": "a0785.m4a"
+    },
+    {
+     "label": "p",
+     "audio": "a0786.m4a"
+    },
+    {
+     "label": "m",
+     "audio": "a0787.m4a"
+    },
+    {
+     "label": "f",
+     "audio": "a0788.m4a"
+    },
+    {
+     "label": "d",
+     "audio": "a0789.m4a"
+    },
+    {
+     "label": "t",
+     "audio": "a0790.m4a"
+    },
+    {
+     "label": "n",
+     "audio": "a0791.m4a"
+    },
+    {
+     "label": "l",
+     "audio": "a0792.m4a"
+    },
+    {
+     "label": "g",
+     "audio": "a0793.m4a"
+    },
+    {
+     "label": "k",
+     "audio": "a0794.m4a"
+    },
+    {
+     "label": "h",
+     "audio": "a0795.m4a"
+    },
+    {
+     "label": "j",
+     "audio": "a0796.m4a"
+    },
+    {
+     "label": "q",
+     "audio": "a0797.m4a"
+    },
+    {
+     "label": "x",
+     "audio": "a0798.m4a"
+    },
+    {
+     "label": "zh",
+     "audio": "a0799.m4a"
+    },
+    {
+     "label": "ch",
+     "audio": "a0800.m4a"
+    },
+    {
+     "label": "sh",
+     "audio": "a0801.m4a"
+    },
+    {
+     "label": "r",
+     "audio": "a0802.m4a"
+    },
+    {
+     "label": "z",
+     "audio": "a0803.m4a"
+    },
+    {
+     "label": "c",
+     "audio": "a0804.m4a"
+    },
+    {
+     "label": "s",
+     "audio": "a0805.m4a"
+    },
+    {
+     "label": "y",
+     "audio": "a0806.m4a"
+    },
+    {
+     "label": "w",
+     "audio": "a0807.m4a"
+    }
+   ]
+  },
+  {
+   "id": "danyunmu",
+   "name": "单韵母 (6)",
+   "items": [
+    {
+     "label": "a",
+     "audio": "a0808.m4a"
+    },
+    {
+     "label": "o",
+     "audio": "a0809.m4a"
+    },
+    {
+     "label": "e",
+     "audio": "a0810.m4a"
+    },
+    {
+     "label": "i",
+     "audio": "a0811.m4a"
+    },
+    {
+     "label": "u",
+     "audio": "a0812.m4a"
+    },
+    {
+     "label": "ü",
+     "audio": "a0813.m4a"
+    }
+   ]
+  },
+  {
+   "id": "fuyunmu",
+   "name": "复韵母 (9)",
+   "items": [
+    {
+     "label": "ai",
+     "audio": "a0814.m4a"
+    },
+    {
+     "label": "ei",
+     "audio": "a0815.m4a"
+    },
+    {
+     "label": "ui",
+     "audio": "a0816.m4a"
+    },
+    {
+     "label": "ao",
+     "audio": "a0817.m4a"
+    },
+    {
+     "label": "ou",
+     "audio": "a0818.m4a"
+    },
+    {
+     "label": "iu",
+     "audio": "a0819.m4a"
+    },
+    {
+     "label": "ie",
+     "audio": "a0820.m4a"
+    },
+    {
+     "label": "üe",
+     "audio": "a0821.m4a"
+    },
+    {
+     "label": "er",
+     "audio": "a0822.m4a"
+    }
+   ]
+  },
+  {
+   "id": "biyunmu",
+   "name": "鼻韵母 (9)",
+   "items": [
+    {
+     "label": "an",
+     "audio": "a0823.m4a"
+    },
+    {
+     "label": "en",
+     "audio": "a0824.m4a"
+    },
+    {
+     "label": "in",
+     "audio": "a0825.m4a"
+    },
+    {
+     "label": "un",
+     "audio": "a0826.m4a"
+    },
+    {
+     "label": "ün",
+     "audio": "a0827.m4a"
+    },
+    {
+     "label": "ang",
+     "audio": "a0828.m4a"
+    },
+    {
+     "label": "eng",
+     "audio": "a0829.m4a"
+    },
+    {
+     "label": "ing",
+     "audio": "a0830.m4a"
+    },
+    {
+     "label": "ong",
+     "audio": "a0831.m4a"
+    }
+   ]
+  },
+  {
+   "id": "zhengti",
+   "name": "整体认读 (16)",
+   "items": [
+    {
+     "label": "zhi",
+     "audio": "a0832.m4a"
+    },
+    {
+     "label": "chi",
+     "audio": "a0833.m4a"
+    },
+    {
+     "label": "shi",
+     "audio": "a0834.m4a"
+    },
+    {
+     "label": "ri",
+     "audio": "a0835.m4a"
+    },
+    {
+     "label": "zi",
+     "audio": "a0836.m4a"
+    },
+    {
+     "label": "ci",
+     "audio": "a0837.m4a"
+    },
+    {
+     "label": "si",
+     "audio": "a0838.m4a"
+    },
+    {
+     "label": "yi",
+     "audio": "a0839.m4a"
+    },
+    {
+     "label": "wu",
+     "audio": "a0840.m4a"
+    },
+    {
+     "label": "yu",
+     "audio": "a0841.m4a"
+    },
+    {
+     "label": "ye",
+     "audio": "a0842.m4a"
+    },
+    {
+     "label": "yue",
+     "audio": "a0843.m4a"
+    },
+    {
+     "label": "yuan",
+     "audio": "a0844.m4a"
+    },
+    {
+     "label": "yin",
+     "audio": "a0845.m4a"
+    },
+    {
+     "label": "yun",
+     "audio": "a0846.m4a"
+    },
+    {
+     "label": "ying",
+     "audio": "a0847.m4a"
+    }
+   ]
+  },
+  {
+   "id": "sidiao",
+   "name": "四声",
+   "items": [
+    {
+     "label": "mā",
+     "audio": "a0848.m4a"
+    },
+    {
+     "label": "má",
+     "audio": "a0849.m4a"
+    },
+    {
+     "label": "mǎ",
+     "audio": "a0850.m4a"
+    },
+    {
+     "label": "mà",
+     "audio": "a0851.m4a"
+    }
+   ]
+  }
+ ]
+}

@@ -249,3 +249,68 @@ input[type='checkbox'] { width: 26px; height: 26px; accent-color: var(--pink); }
   .big-char { font-size: 64px; }
   .char-grid { grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); }
 }
+
+/* ---------- Pinyin alphabet ---------- */
+.pinyin-card {
+  width: 100%; display: flex; align-items: center; gap: 12px; text-align: left;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd); border: 2px solid #7dd3fc;
+  border-radius: var(--radius); padding: 14px 16px; margin-bottom: 16px;
+  box-shadow: 0 4px 0 #7dd3fc;
+}
+.pinyin-card:active { transform: translateY(2px); box-shadow: 0 2px 0 #7dd3fc; }
+.pinyin-card-icon { font-size: 34px; }
+.pinyin-card strong { display: block; font-size: 19px; color: #075985; }
+.pinyin-card small { display: block; font-size: 12px; color: #0369a1; }
+.pinyin-card .chev { margin-left: auto; font-size: 30px; color: #0369a1; }
+
+.pinyin-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(102px, 1fr)); gap: 10px; }
+.letter-card {
+  background: #fff; border: 2px solid #bae6fd; border-radius: 22px; min-height: 104px;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 0 #bae6fd;
+  padding: 8px 4px;
+}
+.letter-card:active { transform: translateY(2px); box-shadow: 0 2px 0 #bae6fd; }
+.letter-card.active { background: #e0f2fe; border-color: var(--sky); }
+.letter-text {
+  font-size: 40px; font-weight: 800; line-height: 1; letter-spacing: .5px; color: #0c4a6e;
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+.cta.blue { background: linear-gradient(135deg, #38bdf8, #0ea5e9); box-shadow: 0 5px 0 #0369a1; }
+.cta.blue:active { box-shadow: 0 2px 0 #0369a1; }
+
+/* ---------- Math reading cards ---------- */
+.reading-list { display: flex; flex-direction: column; gap: 12px; }
+.reading-card {
+  background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 12px 14px 14px;
+  box-shadow: 0 3px 0 #f3e3d1;
+}
+.reading-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.reading-idx { font-size: 13px; font-weight: 800; color: var(--muted); }
+.read-btn {
+  border: 2px solid #fde68a; background: #fffbeb; color: var(--amber-dark); border-radius: 999px;
+  padding: 8px 14px; font-size: 15px; font-weight: 800; min-height: 42px;
+}
+.read-btn:active { transform: scale(.96); }
+.reading-sentence { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 2px 4px; line-height: 1.1; padding: 4px 0; }
+.r-token {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: flex-end;
+  border: 0; background: transparent; padding: 4px 3px 2px; border-radius: 10px; min-width: 34px;
+  font-family: inherit; color: var(--ink); min-height: 62px;
+}
+span.r-token { cursor: default; }
+.r-py { font-size: 13px; color: #b45309; font-weight: 700; line-height: 1.15; min-height: 16px; white-space: nowrap; }
+.r-char { font-size: 30px; font-weight: 700; line-height: 1.25; font-family: "Kaiti SC", "STKaiti", "KaiTi", "PingFang SC", serif; }
+.r-token.keyword {
+  background: #fef2f2; color: #b91c1c; border: 2px solid #fecaca; cursor: pointer;
+}
+.r-token.keyword .r-py { color: #dc2626; }
+.r-token.keyword.active { background: #fee2e2; border-color: #f87171; box-shadow: 0 0 0 3px rgba(248,113,113,.18); }
+.r-token.keyword:active { transform: scale(.95); }
+.hint-bubble {
+  margin-top: 8px; background: #fffbeb; border: 2px solid #fde68a; border-radius: 14px;
+  padding: 9px 12px; font-size: 14px; color: #92400e; font-weight: 600; line-height: 1.45;
+}
+@media (max-width: 420px) {
+  .r-char { font-size: 26px; }
+  .letter-text { font-size: 34px; }
+}

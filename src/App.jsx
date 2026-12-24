@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import curriculum from '../data/curriculum.json';
 import mathData from '../data/mathvocab.json';
+import pinyinData from '../data/pinyin.json';
+import mathCardsData from '../data/mathcards.json';
 import HanziWriter from 'hanzi-writer';
 
 /* ---------------- utils ---------------- */
@@ -95,6 +97,8 @@ const MATH_GROUPS = mathData.groups.map((g) => ({
   ...g,
   items: g.words.map((w) => ({ c: w.w, p: w.p, audio: w.audio })),
 }));
+const PINYIN_GROUPS = pinyinData.groups;
+const MATH_CARDS = mathCardsData.cards;
 
 function lessonUnlocked(volId, lessonId, progress) {
   if (progress.settings.allUnlocked) return true;
@@ -128,7 +132,7 @@ function Stars({ n = 0, max = 3, size = 'md' }) {
 }
 
 /* ---------------- Home ---------------- */
-function Home({ progress, onOpenLesson, onOpenMath, onOpenParent }) {
+function Home({ progress, onOpenLesson, onOpenMath, onOpenPinyin, onOpenParent }) {
   const [volId, setVolId] = useState('v1');
   const vol = VOL_BY_ID[volId];
   const doneCount = vol.flat.filter((l) => progress.done[l.id]).length;
@@ -164,6 +168,15 @@ function Home({ progress, onOpenLesson, onOpenMath, onOpenParent }) {
         <span className="chev">›</span>
       </button>
 
+      <button className="pinyin-card" onPointerDown={onOpenPinyin}>
+        <span className="pinyin-card-icon">🔡</span>
+        <span>
+          <strong>拼音字母表</strong>
+          <small>声母 · 韵母 · 整体认读 · 四声，点一点听读音</small>
+        </span>
+        <span className="chev">›</span>
+      </button>
+
       <div className="units">
         {vol.units.map((u, ui) => (
           <section key={u.unit} className="unit-card">
@@ -179,13 +192,13 @@ function Home({ progress, onOpenLesson, onOpenMath, onOpenParent }) {
                 return (
                   <button
                     key={l.id}
-                    className={`lesson-btn ${d ? 'done' : ''} ${!unlocked || empty ? 'locked' : ''}`}
-                    disabled={!unlocked || empty}
-                    onPointerDown={() => unlocked && !empty && onOpenLesson(l)}
+                    className={`lesson-btn ${d ? 'done' : ''} ${!unlocked ? 'locked' : ''}`}
+                    disabled={!unlocked}
+                    onPointerDown={() => unlocked && onOpenLesson(l)}
                   >
                     <span className="lesson-title">{l.title}</span>
                     <span className="lesson-meta">
-                      {empty ? '拼音字母课' : `${l.chars.length} 字`}
+                      {empty ? '字母点读' : `${l.chars.length} 字`}
                       {d ? <Stars n={d.stars} size="sm" /> : (!unlocked ? '🔒' : '')}
                     </span>
                   </button>
@@ -430,7 +443,7 @@ function FindGame({ targets, pool, mode = 'listen', prompt, accent = 'pink', onE
               disabled={wrong}
             >
               <span className="mole-face">🐹</span>
-              <span className={`mole-text ${mode === 'pinyin' ? 'py' : ''}`}>{k}</span>
+              <span className={`mole-text ${mode === 'pinyin' || /^[a-zA-Züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/.test(k) ? 'py' : ''}`}>{k}</span>
             </button>
           );
         })}
@@ -554,8 +567,112 @@ function WriteTab({ lesson, writeChars, onComplete, nextLesson, onNext }) {
   );
 }
 
+/* ---------------- Math reading cards ---------------- */
+function ReadingCards() {
+  const [hint, setHint] = useState(null);
+  return (
+    <div className="reading-list">
+      <p className="hint">点红色词看提示，点「读题目」听整句</p>
+      {MATH_CARDS.map((c, ci) => (
+        <article className="reading-card" key={c.id}>
+          <div className="reading-head">
+            <span className="reading-idx">第 {ci + 1} 题</span>
+            <button className="read-btn" onPointerDown={() => playAudio(c.audio)}>🔊 读题目</button>
+          </div>
+          <div className="reading-sentence">
+            {c.tokens.map((tk, i) => {
+              if (!tk.mark) {
+                return (
+                  <span key={i} className="r-token">
+                    <span className="r-py">{tk.p}</span>
+                    <span className="r-char">{tk.t}</span>
+                  </span>
+                );
+              }
+              const active = hint && hint.card === c.id;
+              return (
+                <button
+                  key={i}
+                  className={`r-token keyword ${active && hint.w === tk.mark.w ? 'active' : ''}`}
+                  onPointerDown={() => {
+                    const k = c.keys.find((x) => x.w === tk.mark.w);
+                    playAudio(k?.audio);
+                    setHint({ card: c.id, w: tk.mark.w, hint: tk.mark.hint });
+                  }}
+                >
+                  <span className="r-py">{tk.p}</span>
+                  <span className="r-char">{tk.t}</span>
+                </button>
+              );
+            })}
+          </div>
+          {hint && hint.card === c.id && (
+            <div className="hint-bubble">💡 关键词「{hint.w}」：{hint.hint}</div>
+          )}
+        </article>
+      ))}
+    </div>
+  );
+}
+
+/* ---------------- Pinyin alphabet page ---------------- */
+function PinyinPage({ initialGroup, onBack }) {
+  const [gid, setGid] = useState(initialGroup || 'shengmu');
+  const [active, setActive] = useState(null);
+  const [playing, setPlaying] = useState(false);
+  const group = PINYIN_GROUPS.find((g) => g.id === gid) || PINYIN_GROUPS[0];
+  const items = group.items.map((it) => ({ c: it.label, p: it.label, audio: it.audio }));
+
+  if (playing) {
+    return (
+      <div className="page">
+        <TopBar title={`听音找字母 · ${group.name}`} onBack={() => setPlaying(false)} />
+        <FindGame
+          mode="listen"
+          targets={items}
+          pool={items.length >= 4 ? items : PINYIN_GROUPS.flatMap((g) => g.items.map((it) => ({ c: it.label, p: it.label, audio: it.audio })))}
+          accent="sky"
+          prompt="听一听，点出这个字母"
+          onExit={() => setPlaying(false)}
+          onComplete={() => {}}
+        />
+      </div>
+    );
+  }
+
+  return (
+    <div className="page">
+      <TopBar title="拼音字母表" onBack={onBack} />
+      <p className="hint">点一下字母听读音，再跟着大声读一读</p>
+      <div className="tabs scroll">
+        {PINYIN_GROUPS.map((g) => (
+          <button key={g.id} className={g.id === gid ? 'tab active' : 'tab'} onPointerDown={() => { setGid(g.id); setActive(null); }}>{g.name}</button>
+        ))}
+      </div>
+      <div className="pinyin-grid">
+        {group.items.map((it) => (
+          <button
+            key={it.label}
+            className={`letter-card ${active === it.label ? 'active' : ''}`}
+            onPointerDown={() => { setActive(it.label); playAudio(it.audio); }}
+          >
+            <span className="letter-text">{it.label}</span>
+          </button>
+        ))}
+      </div>
+      {group.id === 'shengmu' && <p className="hint small">声母按小学呼读音：b 玻、p 坡、m 摸、f 佛、d 得、t 特…</p>}
+      {group.id === 'sidiao' && <p className="hint small">四声：mā 妈（一声）、má 麻（二声）、mǎ 马（三声）、mà 骂（四声）</p>}
+      {group.id === 'danyunmu' && <p className="hint small">a o e i u ü 是单韵母，其中 ü 读“迂”</p>}
+      <div className="cta-wrap">
+        <button className="cta blue" onPointerDown={() => setPlaying(true)}>▶ 听音找字母</button>
+      </div>
+    </div>
+  );
+}
+
 /* ---------------- Math page ---------------- */
 function MathPage({ progress, onBack, onSaveMath }) {
+  const [modeTab, setModeTab] = useState('words');
   const [groupId, setGroupId] = useState(MATH_GROUPS[0].id);
   const [playing, setPlaying] = useState(false);
   const group = MATH_GROUPS.find((g) => g.id === groupId);
@@ -581,24 +698,34 @@ function MathPage({ progress, onBack, onSaveMath }) {
   return (
     <div className="page">
       <TopBar title="数学读题字" onBack={onBack} right={best ? <Stars n={best.stars} size="sm" /> : null} />
-      <p className="hint">读题先认字：点词听读音，看拼音读一读</p>
-      <div className="tabs scroll">
-        {MATH_GROUPS.map((g) => (
-          <button key={g.id} className={g.id === groupId ? 'tab active' : 'tab'} onPointerDown={() => setGroupId(g.id)}>{g.name}</button>
-        ))}
+      <div className="tabs">
+        <button className={modeTab === 'words' ? 'tab active' : 'tab'} onPointerDown={() => setModeTab('words')}>读题词</button>
+        <button className={modeTab === 'cards' ? 'tab active' : 'tab'} onPointerDown={() => setModeTab('cards')}>读题卡</button>
       </div>
-      <div className="math-grid">
-        {group.items.map((it) => (
-          <button key={it.c} className="math-word" onPointerDown={() => playAudio(it.audio)}>
-            <span className="math-py">{it.p}</span>
-            <span className="math-char">{it.c}</span>
-          </button>
-        ))}
-      </div>
-      <div className="cta-wrap">
-        <button className="cta" onPointerDown={() => setPlaying(true)}>▶ 听音找词</button>
-      </div>
-      <p className="hint small">对照人教版一年级上册数学：数一数、比一比、5 以内、6~10、11~20、立体图形、20 以内进位加法</p>
+      {modeTab === 'cards' ? (
+        <ReadingCards />
+      ) : (
+        <>
+          <p className="hint">读题先认字：点词听读音，看拼音读一读</p>
+          <div className="tabs scroll">
+            {MATH_GROUPS.map((g) => (
+              <button key={g.id} className={g.id === groupId ? 'tab active' : 'tab'} onPointerDown={() => setGroupId(g.id)}>{g.name}</button>
+            ))}
+          </div>
+          <div className="math-grid">
+            {group.items.map((it) => (
+              <button key={it.c} className="math-word" onPointerDown={() => playAudio(it.audio)}>
+                <span className="math-py">{it.p}</span>
+                <span className="math-char">{it.c}</span>
+              </button>
+            ))}
+          </div>
+          <div className="cta-wrap">
+            <button className="cta" onPointerDown={() => setPlaying(true)}>▶ 听音找词</button>
+          </div>
+          <p className="hint small">对照人教版一年级上册数学：数一数、比一比、5 以内、6~10、11~20、立体图形、20 以内进位加法</p>
+        </>
+      )}
     </div>
   );
 }
@@ -713,6 +840,7 @@ export default function App() {
         progress={progress}
         onOpenLesson={(lesson) => setView({ name: 'lesson', lessonId: lesson.id })}
         onOpenMath={() => setView({ name: 'math' })}
+        onOpenPinyin={() => setView({ name: 'pinyin', groupId: 'shengmu' })}
         onOpenParent={() => setView({ name: 'parent' })}
       />
     );
@@ -721,21 +849,27 @@ export default function App() {
     const flat = vol.flat;
     const idx = flat.findIndex((l) => l.id === view.lessonId);
     const lesson = flat[idx];
-    const nextLesson = flat.slice(idx + 1).find((l) => l.chars.length > 0) || null;
-    content = (
-      <LessonPage
-        key={lesson.id}
-        lesson={lesson}
-        vol={vol}
-        nextLesson={nextLesson}
-        progress={progress}
-        onBack={() => setView({ name: 'home' })}
-        onOpenLesson={(l) => setView({ name: 'lesson', lessonId: l.id })}
-        onComplete={completeLesson}
-      />
-    );
+    if (lesson.chars.length === 0) {
+      content = <PinyinPage initialGroup="danyunmu" onBack={() => setView({ name: 'home' })} />;
+    } else {
+      const nextLesson = flat.slice(idx + 1).find((l) => l.chars.length > 0) || null;
+      content = (
+        <LessonPage
+          key={lesson.id}
+          lesson={lesson}
+          vol={vol}
+          nextLesson={nextLesson}
+          progress={progress}
+          onBack={() => setView({ name: 'home' })}
+          onOpenLesson={(l) => setView({ name: 'lesson', lessonId: l.id })}
+          onComplete={completeLesson}
+        />
+      );
+    }
   } else if (view.name === 'math') {
     content = <MathPage progress={progress} onBack={() => setView({ name: 'home' })} onSaveMath={saveMath} />;
+  } else if (view.name === 'pinyin') {
+    content = <PinyinPage initialGroup={view.groupId} onBack={() => setView({ name: 'home' })} />;
   } else if (view.name === 'parent') {
     content = <ParentPage progress={progress} setProgress={setProgress} onBack={() => setView({ name: 'home' })} onReset={reset} />;
   }

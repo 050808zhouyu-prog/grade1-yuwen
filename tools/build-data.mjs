@@ -76,10 +76,84 @@ const mathVocab = mathGroups.map(g => ({
   })
 }));
 
+
+// ---- Pinyin alphabet (声母/韵母/整体认读/四声) ----
+const PY_GROUPS = [
+  { id: 'shengmu', name: '声母 (23)', items: [
+    ['b','玻'],['p','坡'],['m','摸'],['f','佛'],['d','得'],['t','特'],['n','讷'],['l','勒'],
+    ['g','哥'],['k','科'],['h','喝'],['j','基'],['q','欺'],['x','希'],['zh','知'],['ch','吃'],
+    ['sh','诗'],['r','日'],['z','资'],['c','次'],['s','思'],['y','衣'],['w','乌']] },
+  { id: 'danyunmu', name: '单韵母 (6)', items: [
+    ['a','啊'],['o','喔'],['e','鹅'],['i','衣'],['u','乌'],['ü','迂']] },
+  { id: 'fuyunmu', name: '复韵母 (9)', items: [
+    ['ai','哀'],['ei','诶'],['ui','威'],['ao','熬'],['ou','欧'],['iu','优'],['ie','耶'],['üe','约'],['er','儿']] },
+  { id: 'biyunmu', name: '鼻韵母 (9)', items: [
+    ['an','安'],['en','恩'],['in','音'],['un','温'],['ün','晕'],['ang','昂'],['eng','鞥'],['ing','英'],['ong','嗡']] },
+  { id: 'zhengti', name: '整体认读 (16)', items: [
+    ['zhi','知'],['chi','吃'],['shi','诗'],['ri','日'],['zi','资'],['ci','次'],['si','思'],['yi','衣'],
+    ['wu','乌'],['yu','鱼'],['ye','椰'],['yue','约'],['yuan','圆'],['yin','音'],['yun','晕'],['ying','鹰']] },
+  { id: 'sidiao', name: '四声', items: [['mā','妈'],['má','麻'],['mǎ','马'],['mà','骂']] },
+];
+const pinyinGroups = PY_GROUPS.map(g => ({
+  id: g.id,
+  name: g.name,
+  items: g.items.map(([label, text]) => {
+    const audio = registerAudio(`py|${label}`, text);
+    return { label, audio };
+  }),
+}));
+
+// ---- Math reading cards (sentence + pinyin + keyword hints) ----
+const MATH_CARDS = [
+  { id: 'c1', s: '数一数，图中有几个苹果？', keys: [['数一数','题目指令：一个一个数清楚'],['几个','问数量，数一数有多少']] },
+  { id: 'c2', s: '比一比，谁最高？谁最矮？', keys: [['比一比','比较大小、高矮、多少'],['最高','高矮比较，找最高的'],['最矮','高矮比较，找最矮的']] },
+  { id: 'c3', s: '从左往右数，圈出第三个。', keys: [['从左往右','看清方向：从左边开始往右数'],['第三个','数到第 3 个，不是一共 3 个'],['圈','题目指令：画一个圈']] },
+  { id: 'c4', s: '一共有五只小鸟，飞走了两只，还剩几只？', keys: [['一共','合起来，用加法'],['飞走了','走掉了，用减法'],['还剩','剩下的，用减法']] },
+  { id: 'c5', s: '原来有四个气球，又来了三个，现在有多少个？', keys: [['原来','一开始有多少'],['又来了','变多了，用加法'],['现在','现在还有多少']] },
+  { id: 'c6', s: '把下面的数按从小到大的顺序排列。', keys: [['从小到大','先写最小的数，再写大的数'],['顺序','按先后次序排好'],['排列','排一排']] },
+  { id: 'c7', s: '在多的后面画勾，在少的后面画圈。', keys: [['多','数量多的一行'],['少','数量少的一行'],['后面','方位词']] },
+  { id: 'c8', s: '下面哪些是长方体？哪些是球？', keys: [['哪些','问有哪些东西'],['长方体','立体图形：长长方方的'],['球','立体图形：圆圆的，能滚动']] },
+  { id: 'c9', s: '十五里面有几个十和几个一？', keys: [['里面','这个数里藏着几个十、几个一'],['几个','问数量']] },
+  { id: 'c10', s: '看图列式，再算一算。', keys: [['列式','写出加法或减法算式'],['算一算','算出得数']] },
+  { id: 'c11', s: '把得数相同的算式连一连。', keys: [['得数','算式算出来的结果'],['相同','一样'],['算式','加法或减法式子'],['连一连','用线把两个东西连起来']] },
+  { id: 'c12', s: '照样子填一填，再读一读。', keys: [['照样子','照着给出的例子做'],['填一填','把空填上']] },
+];
+const SENTENCE_FIX = { '数一数': ['shǔ','yi','shǔ'] };
+const mathCards = MATH_CARDS.map(card => {
+  let toks = pinyin(card.s, { type: 'all', toneType: 'symbol' }).map(t => ({ t: t.origin, p: t.pinyin || '' }));
+  if (SENTENCE_FIX['数一数'] && card.s.startsWith('数一数')) {
+    SENTENCE_FIX['数一数'].forEach((py, i) => { if (toks[i]) toks[i].p = py; });
+  }
+  const marks = new Array(toks.length).fill(null);
+  let offset = 0;
+  const starts = [];
+  for (const tk of toks) { starts.push(offset); offset += tk.t.length; }
+  for (const [w, hint] of card.keys) {
+    let from = 0, pos;
+    while ((pos = card.s.indexOf(w, from)) !== -1) {
+      for (let i = 0; i < toks.length; i++) {
+        const a = starts[i], b = a + toks[i].t.length;
+        if (b > pos && a < pos + w.length && !marks[i]) marks[i] = { w, hint, group: w };
+      }
+      from = pos + w.length;
+    }
+  }
+  const keys = card.keys.map(([w, hint]) => {
+    const key = `math|${w}`;
+    const audio = audioIndex.get(key) || registerAudio(key, w);
+    return { w, hint, audio };
+  });
+  const audio = registerAudio(`mathcard|${card.id}`, card.s);
+  return { id: card.id, sentence: card.s, tokens: toks.map((tk, i) => ({ ...tk, mark: marks[i] ? { w: marks[i].w, hint: marks[i].hint } : null })), keys, audio };
+});
+
 fs.writeFileSync('data/curriculum_raw.json', fs.readFileSync('data/curriculum_raw.json')); // keep
 fs.writeFileSync('data/curriculum.json', JSON.stringify({ volumes }, null, 1));
 fs.writeFileSync('data/mathvocab.json', JSON.stringify({ groups: mathVocab }, null, 1));
 fs.writeFileSync('data/audio-manifest.json', JSON.stringify(audioItems, null, 1));
+fs.writeFileSync('data/pinyin.json', JSON.stringify({ groups: pinyinGroups }, null, 1));
+fs.writeFileSync('data/mathcards.json', JSON.stringify({ cards: mathCards }, null, 1));
+console.log('pinyin letters', pinyinGroups.reduce((n,g)=>n+g.items.length,0), 'math cards', mathCards.length);
 console.log('volumes', volumes.map(v => [v.name, v.units.length, v.units.reduce((n,u)=>u.lessons.length+n,0)]));
 console.log('audio items', audioItems.length);
 console.log('math words', mathGroups.reduce((n,g)=>n+g.words.length,0));
