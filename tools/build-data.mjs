@@ -244,6 +244,65 @@ for (let i = 0; i < pinyinLessons.length; i += 2) {
 }
 blendGroups.push({ id: 'bg-all', name: '混合拼读', items: allBlendItems });
 
+
+// ---- Puzzle scenes (图片拼图 + 字形拼图) ----
+const SCENE_META = {
+  'v1-识字1': { palette: 'sky', emojis: ['🧑','🌏','☁️'] },
+  'v1-识字2': { palette: 'sunset', emojis: ['🪙','🌳','💧','🔥'] },
+  'v1-识字3': { palette: 'pink', emojis: ['👀','👂','🤚','🦶'] },
+  'v1-识字4': { palette: 'sky', emojis: ['☀️','🌙','⛰️','🌊'] },
+  'v1-园地一': { palette: 'green', emojis: ['🔢','🌈','🍃'] },
+  'v1-拼音3': { palette: 'pink', emojis: ['👨','👩','👶'] },
+  'v1-拼音4': { palette: 'green', emojis: ['🚗','🛣️','🌳'] },
+  'v1-拼音5': { palette: 'pink', emojis: ['🎨','🌸','🧑'] },
+  'v1-拼音6': { palette: 'autumn', emojis: ['♟️','🧱','🧩'] },
+  'v1-拼音7': { palette: 'sky', emojis: ['📖','✏️','📝'] },
+  'v1-拼音8': { palette: 'green', emojis: ['📚','🪑','🗒️'] },
+  'v1-拼音9': { palette: 'sky', emojis: ['🐟','🦆','🐦'] },
+  'v1-拼音10': { palette: 'green', emojis: ['🥬','🍉','🍎'] },
+  'v1-拼音11': { palette: 'sky', emojis: ['🌉','🌊','🌿'] },
+  'v1-拼音12': { palette: 'night', emojis: ['❄️','🌙','⭐'] },
+  'v1-拼音13': { palette: 'sky', emojis: ['☁️','🌾','🐑'] },
+  'v1-拼音14': { palette: 'winter', emojis: ['🧊','🚲','❄️'] },
+  'v1-园地二': { palette: 'sky', emojis: ['🏫','📚','👦'] },
+  'v1-园地三': { palette: 'sky', emojis: ['📅','📖','✏️','🔢'] },
+  'v1-园地四': { palette: 'night', emojis: ['🌙','☀️','📅'] },
+  'v1-园地五': { palette: 'pink', emojis: ['👦','👧','🚪'] },
+  'v1-园地六': { palette: 'sky', emojis: ['👩‍🏫','🏫','🏥'] },
+  'v1-园地七': { palette: 'pink', emojis: ['👴','👵','👧'] },
+  'v1-园地八': { palette: 'green', emojis: ['🐮','🐑','🐾'] },
+  'v1-阅读1': { palette: 'autumn', emojis: ['🍂','🌾','🦆'] },
+  'v1-阅读2': { palette: 'green', emojis: ['🪷','🐟','🚣'] },
+  'v1-阅读3': { palette: 'winter', emojis: ['❄️','🐶','🐔'] },
+  'v1-阅读4': { palette: 'green', emojis: ['🌸','🌞','🍁','⛄'] },
+  'v1-识字5': { palette: 'sky', emojis: ['☁️','🌧️','🌸','🦋'] },
+  'v1-识字6': { palette: 'sunset', emojis: ['☀️','🌙','🌳'] },
+  'v1-识字7': { palette: 'sky', emojis: ['🎒','📚','✏️'] },
+  'v1-识字8': { palette: 'sunset', emojis: ['🇨🇳','🚩','🏫'] },
+  'v1-阅读5': { palette: 'night', emojis: ['🌙','⭐','🚣'] },
+  'v1-阅读6': { palette: 'night', emojis: ['🧍','🌑','💡'] },
+  'v1-阅读7': { palette: 'pink', emojis: ['🙌','🧠','👐'] },
+  'v1-阅读8': { palette: 'green', emojis: ['🐒','🐟','🐦'] },
+  'v1-阅读9': { palette: 'sky', emojis: ['🐦','🪨','💧'] },
+  'v1-阅读10': { palette: 'sky', emojis: ['🌧️','💧','🌱'] },
+};
+const PALETTES = ['sky','green','pink','autumn','night','winter','sunset'];
+const scenes = {};
+let pi = 0;
+for (const v of volumes) for (const u of v.units) for (const l of u.lessons) {
+  const key = `${v.id}-${l.key}`;
+  const meta = SCENE_META[key] || { palette: PALETTES[pi % PALETTES.length], emojis: ['📚', '✨'] };
+  pi++;
+  scenes[l.id] = {
+    lessonId: l.id,
+    title: l.title,
+    palette: meta.palette,
+    emojis: meta.emojis,
+    words: l.chars.slice(0, 6).map(c => ({ c: c.c, p: c.p, audio: c.audio })),
+    writeChars: l.chars.filter(c => c.write).map(c => ({ c: c.c, p: c.p, audio: c.audio })),
+  };
+}
+
 fs.writeFileSync('data/curriculum_raw.json', fs.readFileSync('data/curriculum_raw.json')); // keep
 fs.writeFileSync('data/curriculum.json', JSON.stringify({ volumes }, null, 1));
 fs.writeFileSync('data/mathvocab.json', JSON.stringify({ groups: mathVocab }, null, 1));
@@ -251,6 +310,8 @@ fs.writeFileSync('data/audio-manifest.json', JSON.stringify(audioItems, null, 1)
 fs.writeFileSync('data/pinyin.json', JSON.stringify({ groups: pinyinGroups }, null, 1));
 fs.writeFileSync('data/mathcards.json', JSON.stringify({ cards: mathCards }, null, 1));
 fs.writeFileSync('data/blend.json', JSON.stringify({ groups: blendGroups, byLesson: blendByLesson }, null, 1));
+fs.writeFileSync('data/scenes.json', JSON.stringify({ scenes }, null, 1));
+console.log('scenes', Object.keys(scenes).length);
 console.log('blend items', allBlendItems.length, 'groups', blendGroups.map(g=>g.name+':'+g.items.length).join(' | '));
 console.log('pinyin letters', pinyinGroups.reduce((n,g)=>n+g.items.length,0), 'math cards', mathCards.length);
 console.log('volumes', volumes.map(v => [v.name, v.units.length, v.units.reduce((n,u)=>u.lessons.length+n,0)]));

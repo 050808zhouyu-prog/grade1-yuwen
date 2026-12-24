@@ -1,0 +1,4614 @@
+{
+ "scenes": {
+  "v1-u1-l1": {
+   "lessonId": "v1-u1-l1",
+   "title": "天地人",
+   "palette": "sky",
+   "emojis": [
+    "🧑",
+    "🌏",
+    "☁️"
+   ],
+   "words": [
+    {
+     "c": "天",
+     "p": "tiān",
+     "audio": "a0000.m4a"
+    },
+    {
+     "c": "地",
+     "p": "dì",
+     "audio": "a0001.m4a"
+    },
+    {
+     "c": "人",
+     "p": "rén",
+     "audio": "a0002.m4a"
+    },
+    {
+     "c": "你",
+     "p": "nǐ",
+     "audio": "a0003.m4a"
+    },
+    {
+     "c": "我",
+     "p": "wǒ",
+     "audio": "a0004.m4a"
+    },
+    {
+     "c": "他",
+     "p": "tā",
+     "audio": "a0005.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u1-l2": {
+   "lessonId": "v1-u1-l2",
+   "title": "金木水火土",
+   "palette": "sunset",
+   "emojis": [
+    "🪙",
+    "🌳",
+    "💧",
+    "🔥"
+   ],
+   "words": [
+    {
+     "c": "一",
+     "p": "yī",
+     "audio": "a0006.m4a"
+    },
+    {
+     "c": "二",
+     "p": "èr",
+     "audio": "a0007.m4a"
+    },
+    {
+     "c": "三",
+     "p": "sān",
+     "audio": "a0008.m4a"
+    },
+    {
+     "c": "四",
+     "p": "sì",
+     "audio": "a0009.m4a"
+    },
+    {
+     "c": "五",
+     "p": "wǔ",
+     "audio": "a0010.m4a"
+    },
+    {
+     "c": "上",
+     "p": "shàng",
+     "audio": "a0011.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "一",
+     "p": "yī",
+     "audio": "a0006.m4a"
+    },
+    {
+     "c": "二",
+     "p": "èr",
+     "audio": "a0007.m4a"
+    },
+    {
+     "c": "三",
+     "p": "sān",
+     "audio": "a0008.m4a"
+    },
+    {
+     "c": "上",
+     "p": "shàng",
+     "audio": "a0011.m4a"
+    }
+   ]
+  },
+  "v1-u1-l3": {
+   "lessonId": "v1-u1-l3",
+   "title": "口耳目手足",
+   "palette": "pink",
+   "emojis": [
+    "👀",
+    "👂",
+    "🤚",
+    "🦶"
+   ],
+   "words": [
+    {
+     "c": "口",
+     "p": "kǒu",
+     "audio": "a0013.m4a"
+    },
+    {
+     "c": "耳",
+     "p": "ěr",
+     "audio": "a0014.m4a"
+    },
+    {
+     "c": "目",
+     "p": "mù",
+     "audio": "a0015.m4a"
+    },
+    {
+     "c": "手",
+     "p": "shǒu",
+     "audio": "a0016.m4a"
+    },
+    {
+     "c": "足",
+     "p": "zú",
+     "audio": "a0017.m4a"
+    },
+    {
+     "c": "站",
+     "p": "zhàn",
+     "audio": "a0018.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "口",
+     "p": "kǒu",
+     "audio": "a0013.m4a"
+    },
+    {
+     "c": "耳",
+     "p": "ěr",
+     "audio": "a0014.m4a"
+    },
+    {
+     "c": "目",
+     "p": "mù",
+     "audio": "a0015.m4a"
+    },
+    {
+     "c": "手",
+     "p": "shǒu",
+     "audio": "a0016.m4a"
+    }
+   ]
+  },
+  "v1-u1-l4": {
+   "lessonId": "v1-u1-l4",
+   "title": "日月山川",
+   "palette": "sky",
+   "emojis": [
+    "☀️",
+    "🌙",
+    "⛰️",
+    "🌊"
+   ],
+   "words": [
+    {
+     "c": "日",
+     "p": "rì",
+     "audio": "a0020.m4a"
+    },
+    {
+     "c": "月",
+     "p": "yuè",
+     "audio": "a0021.m4a"
+    },
+    {
+     "c": "山",
+     "p": "shān",
+     "audio": "a0022.m4a"
+    },
+    {
+     "c": "川",
+     "p": "chuān",
+     "audio": "a0023.m4a"
+    },
+    {
+     "c": "水",
+     "p": "shuǐ",
+     "audio": "a0024.m4a"
+    },
+    {
+     "c": "火",
+     "p": "huǒ",
+     "audio": "a0025.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "日",
+     "p": "rì",
+     "audio": "a0020.m4a"
+    },
+    {
+     "c": "火",
+     "p": "huǒ",
+     "audio": "a0025.m4a"
+    },
+    {
+     "c": "田",
+     "p": "tián",
+     "audio": "a0026.m4a"
+    },
+    {
+     "c": "禾",
+     "p": "hé",
+     "audio": "a0027.m4a"
+    }
+   ]
+  },
+  "v1-u1-l5": {
+   "lessonId": "v1-u1-l5",
+   "title": "语文园地一",
+   "palette": "green",
+   "emojis": [
+    "🔢",
+    "🌈",
+    "🍃"
+   ],
+   "words": [
+    {
+     "c": "六",
+     "p": "liù",
+     "audio": "a0028.m4a"
+    },
+    {
+     "c": "七",
+     "p": "qī",
+     "audio": "a0029.m4a"
+    },
+    {
+     "c": "八",
+     "p": "bā",
+     "audio": "a0030.m4a"
+    },
+    {
+     "c": "九",
+     "p": "jiǔ",
+     "audio": "a0031.m4a"
+    },
+    {
+     "c": "十",
+     "p": "shí",
+     "audio": "a0032.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "六",
+     "p": "liù",
+     "audio": "a0028.m4a"
+    },
+    {
+     "c": "七",
+     "p": "qī",
+     "audio": "a0029.m4a"
+    },
+    {
+     "c": "八",
+     "p": "bā",
+     "audio": "a0030.m4a"
+    },
+    {
+     "c": "十",
+     "p": "shí",
+     "audio": "a0032.m4a"
+    }
+   ]
+  },
+  "v1-u2-l1": {
+   "lessonId": "v1-u2-l1",
+   "title": "a o e",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [],
+   "writeChars": []
+  },
+  "v1-u2-l2": {
+   "lessonId": "v1-u2-l2",
+   "title": "i u ü",
+   "palette": "sunset",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [],
+   "writeChars": []
+  },
+  "v1-u2-l3": {
+   "lessonId": "v1-u2-l3",
+   "title": "b p m f",
+   "palette": "pink",
+   "emojis": [
+    "👨",
+    "👩",
+    "👶"
+   ],
+   "words": [
+    {
+     "c": "爸",
+     "p": "bà",
+     "audio": "a0033.m4a"
+    },
+    {
+     "c": "妈",
+     "p": "mā",
+     "audio": "a0034.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u2-l4": {
+   "lessonId": "v1-u2-l4",
+   "title": "d t n l",
+   "palette": "green",
+   "emojis": [
+    "🚗",
+    "🛣️",
+    "🌳"
+   ],
+   "words": [
+    {
+     "c": "大",
+     "p": "dà",
+     "audio": "a0035.m4a"
+    },
+    {
+     "c": "马",
+     "p": "mǎ",
+     "audio": "a0036.m4a"
+    },
+    {
+     "c": "路",
+     "p": "lù",
+     "audio": "a0037.m4a"
+    },
+    {
+     "c": "土",
+     "p": "tǔ",
+     "audio": "a0038.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u2-l5": {
+   "lessonId": "v1-u2-l5",
+   "title": "语文园地二",
+   "palette": "sky",
+   "emojis": [
+    "🏫",
+    "📚",
+    "👦"
+   ],
+   "words": [
+    {
+     "c": "本",
+     "p": "běn",
+     "audio": "a0039.m4a"
+    },
+    {
+     "c": "学",
+     "p": "xué",
+     "audio": "a0040.m4a"
+    },
+    {
+     "c": "校",
+     "p": "xiào",
+     "audio": "a0041.m4a"
+    },
+    {
+     "c": "班",
+     "p": "bān",
+     "audio": "a0042.m4a"
+    },
+    {
+     "c": "级",
+     "p": "jí",
+     "audio": "a0043.m4a"
+    },
+    {
+     "c": "姓",
+     "p": "xìng",
+     "audio": "a0044.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "王",
+     "p": "wáng",
+     "audio": "a0046.m4a"
+    },
+    {
+     "c": "九",
+     "p": "jiǔ",
+     "audio": "a0031.m4a"
+    }
+   ]
+  },
+  "v1-u3-l1": {
+   "lessonId": "v1-u3-l1",
+   "title": "g k h",
+   "palette": "pink",
+   "emojis": [
+    "🎨",
+    "🌸",
+    "🧑"
+   ],
+   "words": [
+    {
+     "c": "哥",
+     "p": "gē",
+     "audio": "a0047.m4a"
+    },
+    {
+     "c": "弟",
+     "p": "dì",
+     "audio": "a0048.m4a"
+    },
+    {
+     "c": "画",
+     "p": "huà",
+     "audio": "a0049.m4a"
+    },
+    {
+     "c": "花",
+     "p": "huā",
+     "audio": "a0050.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u3-l2": {
+   "lessonId": "v1-u3-l2",
+   "title": "j q x",
+   "palette": "autumn",
+   "emojis": [
+    "♟️",
+    "🧱",
+    "🧩"
+   ],
+   "words": [
+    {
+     "c": "打",
+     "p": "dǎ",
+     "audio": "a0051.m4a"
+    },
+    {
+     "c": "棋",
+     "p": "qí",
+     "audio": "a0052.m4a"
+    },
+    {
+     "c": "积",
+     "p": "jī",
+     "audio": "a0053.m4a"
+    },
+    {
+     "c": "木",
+     "p": "mù",
+     "audio": "a0054.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u3-l3": {
+   "lessonId": "v1-u3-l3",
+   "title": "z c s",
+   "palette": "sky",
+   "emojis": [
+    "📖",
+    "✏️",
+    "📝"
+   ],
+   "words": [
+    {
+     "c": "字",
+     "p": "zì",
+     "audio": "a0055.m4a"
+    },
+    {
+     "c": "词",
+     "p": "cí",
+     "audio": "a0056.m4a"
+    },
+    {
+     "c": "句",
+     "p": "jù",
+     "audio": "a0057.m4a"
+    },
+    {
+     "c": "子",
+     "p": "zǐ",
+     "audio": "a0058.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u3-l4": {
+   "lessonId": "v1-u3-l4",
+   "title": "zh ch sh r",
+   "palette": "green",
+   "emojis": [
+    "📚",
+    "🪑",
+    "🗒️"
+   ],
+   "words": [
+    {
+     "c": "桌",
+     "p": "zhuō",
+     "audio": "a0059.m4a"
+    },
+    {
+     "c": "纸",
+     "p": "zhǐ",
+     "audio": "a0060.m4a"
+    },
+    {
+     "c": "读",
+     "p": "dú",
+     "audio": "a0061.m4a"
+    },
+    {
+     "c": "书",
+     "p": "shū",
+     "audio": "a0062.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u3-l5": {
+   "lessonId": "v1-u3-l5",
+   "title": "y w",
+   "palette": "sky",
+   "emojis": [
+    "🐟",
+    "🦆",
+    "🐦"
+   ],
+   "words": [
+    {
+     "c": "鱼",
+     "p": "yú",
+     "audio": "a0063.m4a"
+    },
+    {
+     "c": "鸭",
+     "p": "yā",
+     "audio": "a0064.m4a"
+    },
+    {
+     "c": "乌",
+     "p": "wū",
+     "audio": "a0065.m4a"
+    },
+    {
+     "c": "鸦",
+     "p": "yā",
+     "audio": "a0066.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u3-l6": {
+   "lessonId": "v1-u3-l6",
+   "title": "语文园地三",
+   "palette": "sky",
+   "emojis": [
+    "📅",
+    "📖",
+    "✏️",
+    "🔢"
+   ],
+   "words": [
+    {
+     "c": "午",
+     "p": "wǔ",
+     "audio": "a0067.m4a"
+    },
+    {
+     "c": "星",
+     "p": "xīng",
+     "audio": "a0068.m4a"
+    },
+    {
+     "c": "期",
+     "p": "qī",
+     "audio": "a0069.m4a"
+    },
+    {
+     "c": "语",
+     "p": "yǔ",
+     "audio": "a0070.m4a"
+    },
+    {
+     "c": "文",
+     "p": "wén",
+     "audio": "a0071.m4a"
+    },
+    {
+     "c": "数",
+     "p": "shù",
+     "audio": "a0072.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "午",
+     "p": "wǔ",
+     "audio": "a0067.m4a"
+    },
+    {
+     "c": "下",
+     "p": "xià",
+     "audio": "a0012.m4a"
+    }
+   ]
+  },
+  "v1-u4-l1": {
+   "lessonId": "v1-u4-l1",
+   "title": "ai ei ui",
+   "palette": "green",
+   "emojis": [
+    "🥬",
+    "🍉",
+    "🍎"
+   ],
+   "words": [
+    {
+     "c": "白",
+     "p": "bái",
+     "audio": "a0075.m4a"
+    },
+    {
+     "c": "菜",
+     "p": "cài",
+     "audio": "a0076.m4a"
+    },
+    {
+     "c": "西",
+     "p": "xī",
+     "audio": "a0077.m4a"
+    },
+    {
+     "c": "瓜",
+     "p": "guā",
+     "audio": "a0078.m4a"
+    },
+    {
+     "c": "果",
+     "p": "guǒ",
+     "audio": "a0079.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u4-l2": {
+   "lessonId": "v1-u4-l2",
+   "title": "ao ou iu",
+   "palette": "sky",
+   "emojis": [
+    "🌉",
+    "🌊",
+    "🌿"
+   ],
+   "words": [
+    {
+     "c": "小",
+     "p": "xiǎo",
+     "audio": "a0080.m4a"
+    },
+    {
+     "c": "桥",
+     "p": "qiáo",
+     "audio": "a0081.m4a"
+    },
+    {
+     "c": "流",
+     "p": "liú",
+     "audio": "a0082.m4a"
+    },
+    {
+     "c": "柳",
+     "p": "liǔ",
+     "audio": "a0083.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u4-l3": {
+   "lessonId": "v1-u4-l3",
+   "title": "ie üe er",
+   "palette": "night",
+   "emojis": [
+    "❄️",
+    "🌙",
+    "⭐"
+   ],
+   "words": [
+    {
+     "c": "开",
+     "p": "kāi",
+     "audio": "a0084.m4a"
+    },
+    {
+     "c": "雪",
+     "p": "xuě",
+     "audio": "a0085.m4a"
+    },
+    {
+     "c": "夜",
+     "p": "yè",
+     "audio": "a0086.m4a"
+    },
+    {
+     "c": "色",
+     "p": "sè",
+     "audio": "a0087.m4a"
+    },
+    {
+     "c": "美",
+     "p": "měi",
+     "audio": "a0088.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u4-l4": {
+   "lessonId": "v1-u4-l4",
+   "title": "an en in un ün",
+   "palette": "sky",
+   "emojis": [
+    "☁️",
+    "🌾",
+    "🐑"
+   ],
+   "words": [
+    {
+     "c": "蓝",
+     "p": "lán",
+     "audio": "a0089.m4a"
+    },
+    {
+     "c": "云",
+     "p": "yún",
+     "audio": "a0090.m4a"
+    },
+    {
+     "c": "草",
+     "p": "cǎo",
+     "audio": "a0091.m4a"
+    },
+    {
+     "c": "原",
+     "p": "yuán",
+     "audio": "a0092.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u4-l5": {
+   "lessonId": "v1-u4-l5",
+   "title": "ang eng ing ong",
+   "palette": "winter",
+   "emojis": [
+    "🧊",
+    "🚲",
+    "❄️"
+   ],
+   "words": [
+    {
+     "c": "冰",
+     "p": "bīng",
+     "audio": "a0093.m4a"
+    },
+    {
+     "c": "自",
+     "p": "zì",
+     "audio": "a0094.m4a"
+    },
+    {
+     "c": "行",
+     "p": "xíng",
+     "audio": "a0095.m4a"
+    },
+    {
+     "c": "车",
+     "p": "chē",
+     "audio": "a0096.m4a"
+    }
+   ],
+   "writeChars": []
+  },
+  "v1-u4-l6": {
+   "lessonId": "v1-u4-l6",
+   "title": "语文园地四",
+   "palette": "night",
+   "emojis": [
+    "🌙",
+    "☀️",
+    "📅"
+   ],
+   "words": [
+    {
+     "c": "晚",
+     "p": "wǎn",
+     "audio": "a0097.m4a"
+    },
+    {
+     "c": "昨",
+     "p": "zuó",
+     "audio": "a0098.m4a"
+    },
+    {
+     "c": "今",
+     "p": "jīn",
+     "audio": "a0099.m4a"
+    },
+    {
+     "c": "明",
+     "p": "míng",
+     "audio": "a0100.m4a"
+    },
+    {
+     "c": "个",
+     "p": "gè",
+     "audio": "a0101.m4a"
+    },
+    {
+     "c": "这",
+     "p": "zhè",
+     "audio": "a0102.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "个",
+     "p": "gè",
+     "audio": "a0101.m4a"
+    },
+    {
+     "c": "去",
+     "p": "qù",
+     "audio": "a0103.m4a"
+    }
+   ]
+  },
+  "v1-u5-l1": {
+   "lessonId": "v1-u5-l1",
+   "title": "秋天",
+   "palette": "autumn",
+   "emojis": [
+    "🍂",
+    "🌾",
+    "🦆"
+   ],
+   "words": [
+    {
+     "c": "秋",
+     "p": "qiū",
+     "audio": "a0105.m4a"
+    },
+    {
+     "c": "气",
+     "p": "qì",
+     "audio": "a0106.m4a"
+    },
+    {
+     "c": "了",
+     "p": "le",
+     "audio": "a0107.m4a"
+    },
+    {
+     "c": "树",
+     "p": "shù",
+     "audio": "a0108.m4a"
+    },
+    {
+     "c": "叶",
+     "p": "yè",
+     "audio": "a0109.m4a"
+    },
+    {
+     "c": "黄",
+     "p": "huáng",
+     "audio": "a0110.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "了",
+     "p": "le",
+     "audio": "a0107.m4a"
+    },
+    {
+     "c": "子",
+     "p": "zǐ",
+     "audio": "a0058.m4a"
+    },
+    {
+     "c": "大",
+     "p": "dà",
+     "audio": "a0035.m4a"
+    },
+    {
+     "c": "人",
+     "p": "rén",
+     "audio": "a0002.m4a"
+    }
+   ]
+  },
+  "v1-u5-l2": {
+   "lessonId": "v1-u5-l2",
+   "title": "江南",
+   "palette": "green",
+   "emojis": [
+    "🪷",
+    "🐟",
+    "🚣"
+   ],
+   "words": [
+    {
+     "c": "江",
+     "p": "jiāng",
+     "audio": "a0115.m4a"
+    },
+    {
+     "c": "南",
+     "p": "nán",
+     "audio": "a0116.m4a"
+    },
+    {
+     "c": "可",
+     "p": "kě",
+     "audio": "a0117.m4a"
+    },
+    {
+     "c": "采",
+     "p": "cǎi",
+     "audio": "a0118.m4a"
+    },
+    {
+     "c": "莲",
+     "p": "lián",
+     "audio": "a0119.m4a"
+    },
+    {
+     "c": "戏",
+     "p": "xì",
+     "audio": "a0120.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "可",
+     "p": "kě",
+     "audio": "a0117.m4a"
+    },
+    {
+     "c": "东",
+     "p": "dōng",
+     "audio": "a0122.m4a"
+    },
+    {
+     "c": "叶",
+     "p": "yè",
+     "audio": "a0109.m4a"
+    },
+    {
+     "c": "西",
+     "p": "xī",
+     "audio": "a0077.m4a"
+    }
+   ]
+  },
+  "v1-u5-l3": {
+   "lessonId": "v1-u5-l3",
+   "title": "雪地里的小画家",
+   "palette": "winter",
+   "emojis": [
+    "❄️",
+    "🐶",
+    "🐔"
+   ],
+   "words": [
+    {
+     "c": "的",
+     "p": "de",
+     "audio": "a0124.m4a"
+    },
+    {
+     "c": "家",
+     "p": "jiā",
+     "audio": "a0125.m4a"
+    },
+    {
+     "c": "鸡",
+     "p": "jī",
+     "audio": "a0126.m4a"
+    },
+    {
+     "c": "竹",
+     "p": "zhú",
+     "audio": "a0127.m4a"
+    },
+    {
+     "c": "牙",
+     "p": "yá",
+     "audio": "a0128.m4a"
+    },
+    {
+     "c": "用",
+     "p": "yòng",
+     "audio": "a0129.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "竹",
+     "p": "zhú",
+     "audio": "a0127.m4a"
+    },
+    {
+     "c": "牙",
+     "p": "yá",
+     "audio": "a0128.m4a"
+    },
+    {
+     "c": "用",
+     "p": "yòng",
+     "audio": "a0129.m4a"
+    },
+    {
+     "c": "几",
+     "p": "jǐ",
+     "audio": "a0130.m4a"
+    },
+    {
+     "c": "马",
+     "p": "mǎ",
+     "audio": "a0036.m4a"
+    }
+   ]
+  },
+  "v1-u5-l4": {
+   "lessonId": "v1-u5-l4",
+   "title": "四季",
+   "palette": "green",
+   "emojis": [
+    "🌸",
+    "🌞",
+    "🍁",
+    "⛄"
+   ],
+   "words": [
+    {
+     "c": "鸟",
+     "p": "niǎo",
+     "audio": "a0135.m4a"
+    },
+    {
+     "c": "说",
+     "p": "shuō",
+     "audio": "a0136.m4a"
+    },
+    {
+     "c": "是",
+     "p": "shì",
+     "audio": "a0137.m4a"
+    },
+    {
+     "c": "春",
+     "p": "chūn",
+     "audio": "a0138.m4a"
+    },
+    {
+     "c": "青",
+     "p": "qīng",
+     "audio": "a0139.m4a"
+    },
+    {
+     "c": "蛙",
+     "p": "wā",
+     "audio": "a0140.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "鸟",
+     "p": "niǎo",
+     "audio": "a0135.m4a"
+    },
+    {
+     "c": "是",
+     "p": "shì",
+     "audio": "a0137.m4a"
+    },
+    {
+     "c": "四",
+     "p": "sì",
+     "audio": "a0009.m4a"
+    },
+    {
+     "c": "小",
+     "p": "xiǎo",
+     "audio": "a0080.m4a"
+    },
+    {
+     "c": "天",
+     "p": "tiān",
+     "audio": "a0000.m4a"
+    }
+   ]
+  },
+  "v1-u5-l5": {
+   "lessonId": "v1-u5-l5",
+   "title": "语文园地五",
+   "palette": "pink",
+   "emojis": [
+    "👦",
+    "👧",
+    "🚪"
+   ],
+   "words": [
+    {
+     "c": "男",
+     "p": "nán",
+     "audio": "a0146.m4a"
+    },
+    {
+     "c": "女",
+     "p": "nǚ",
+     "audio": "a0147.m4a"
+    },
+    {
+     "c": "关",
+     "p": "guān",
+     "audio": "a0148.m4a"
+    },
+    {
+     "c": "正",
+     "p": "zhèng",
+     "audio": "a0149.m4a"
+    },
+    {
+     "c": "反",
+     "p": "fǎn",
+     "audio": "a0150.m4a"
+    },
+    {
+     "c": "先",
+     "p": "xiān",
+     "audio": "a0151.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "女",
+     "p": "nǚ",
+     "audio": "a0147.m4a"
+    },
+    {
+     "c": "关",
+     "p": "guān",
+     "audio": "a0148.m4a"
+    },
+    {
+     "c": "先",
+     "p": "xiān",
+     "audio": "a0151.m4a"
+    },
+    {
+     "c": "开",
+     "p": "kāi",
+     "audio": "a0084.m4a"
+    }
+   ]
+  },
+  "v1-u6-l1": {
+   "lessonId": "v1-u6-l1",
+   "title": "对韵歌",
+   "palette": "sky",
+   "emojis": [
+    "☁️",
+    "🌧️",
+    "🌸",
+    "🦋"
+   ],
+   "words": [
+    {
+     "c": "对",
+     "p": "duì",
+     "audio": "a0155.m4a"
+    },
+    {
+     "c": "歌",
+     "p": "gē",
+     "audio": "a0156.m4a"
+    },
+    {
+     "c": "雨",
+     "p": "yǔ",
+     "audio": "a0157.m4a"
+    },
+    {
+     "c": "风",
+     "p": "fēng",
+     "audio": "a0158.m4a"
+    },
+    {
+     "c": "虫",
+     "p": "chóng",
+     "audio": "a0159.m4a"
+    },
+    {
+     "c": "清",
+     "p": "qīng",
+     "audio": "a0160.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "雨",
+     "p": "yǔ",
+     "audio": "a0157.m4a"
+    },
+    {
+     "c": "虫",
+     "p": "chóng",
+     "audio": "a0159.m4a"
+    },
+    {
+     "c": "云",
+     "p": "yún",
+     "audio": "a0090.m4a"
+    },
+    {
+     "c": "山",
+     "p": "shān",
+     "audio": "a0022.m4a"
+    },
+    {
+     "c": "水",
+     "p": "shuǐ",
+     "audio": "a0024.m4a"
+    }
+   ]
+  },
+  "v1-u6-l2": {
+   "lessonId": "v1-u6-l2",
+   "title": "日月明",
+   "palette": "sunset",
+   "emojis": [
+    "☀️",
+    "🌙",
+    "🌳"
+   ],
+   "words": [
+    {
+     "c": "力",
+     "p": "lì",
+     "audio": "a0164.m4a"
+    },
+    {
+     "c": "尖",
+     "p": "jiān",
+     "audio": "a0165.m4a"
+    },
+    {
+     "c": "尘",
+     "p": "chén",
+     "audio": "a0166.m4a"
+    },
+    {
+     "c": "众",
+     "p": "zhòng",
+     "audio": "a0167.m4a"
+    },
+    {
+     "c": "双",
+     "p": "shuāng",
+     "audio": "a0168.m4a"
+    },
+    {
+     "c": "林",
+     "p": "lín",
+     "audio": "a0169.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "力",
+     "p": "lì",
+     "audio": "a0164.m4a"
+    },
+    {
+     "c": "心",
+     "p": "xīn",
+     "audio": "a0173.m4a"
+    },
+    {
+     "c": "男",
+     "p": "nán",
+     "audio": "a0146.m4a"
+    },
+    {
+     "c": "土",
+     "p": "tǔ",
+     "audio": "a0038.m4a"
+    },
+    {
+     "c": "木",
+     "p": "mù",
+     "audio": "a0054.m4a"
+    }
+   ]
+  },
+  "v1-u6-l3": {
+   "lessonId": "v1-u6-l3",
+   "title": "小书包",
+   "palette": "sky",
+   "emojis": [
+    "🎒",
+    "📚",
+    "✏️"
+   ],
+   "words": [
+    {
+     "c": "包",
+     "p": "bāo",
+     "audio": "a0175.m4a"
+    },
+    {
+     "c": "尺",
+     "p": "chǐ",
+     "audio": "a0176.m4a"
+    },
+    {
+     "c": "作",
+     "p": "zuò",
+     "audio": "a0177.m4a"
+    },
+    {
+     "c": "业",
+     "p": "yè",
+     "audio": "a0178.m4a"
+    },
+    {
+     "c": "笔",
+     "p": "bǐ",
+     "audio": "a0179.m4a"
+    },
+    {
+     "c": "刀",
+     "p": "dāo",
+     "audio": "a0180.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "尺",
+     "p": "chǐ",
+     "audio": "a0176.m4a"
+    },
+    {
+     "c": "刀",
+     "p": "dāo",
+     "audio": "a0180.m4a"
+    },
+    {
+     "c": "少",
+     "p": "shǎo",
+     "audio": "a0183.m4a"
+    },
+    {
+     "c": "本",
+     "p": "běn",
+     "audio": "a0039.m4a"
+    },
+    {
+     "c": "不",
+     "p": "bù",
+     "audio": "a0171.m4a"
+    }
+   ]
+  },
+  "v1-u6-l4": {
+   "lessonId": "v1-u6-l4",
+   "title": "升国旗",
+   "palette": "sunset",
+   "emojis": [
+    "🇨🇳",
+    "🚩",
+    "🏫"
+   ],
+   "words": [
+    {
+     "c": "升",
+     "p": "shēng",
+     "audio": "a0186.m4a"
+    },
+    {
+     "c": "国",
+     "p": "guó",
+     "audio": "a0187.m4a"
+    },
+    {
+     "c": "旗",
+     "p": "qí",
+     "audio": "a0188.m4a"
+    },
+    {
+     "c": "中",
+     "p": "zhōng",
+     "audio": "a0189.m4a"
+    },
+    {
+     "c": "们",
+     "p": "men",
+     "audio": "a0190.m4a"
+    },
+    {
+     "c": "声",
+     "p": "shēng",
+     "audio": "a0191.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "中",
+     "p": "zhōng",
+     "audio": "a0189.m4a"
+    },
+    {
+     "c": "立",
+     "p": "lì",
+     "audio": "a0196.m4a"
+    },
+    {
+     "c": "五",
+     "p": "wǔ",
+     "audio": "a0010.m4a"
+    },
+    {
+     "c": "风",
+     "p": "fēng",
+     "audio": "a0158.m4a"
+    },
+    {
+     "c": "正",
+     "p": "zhèng",
+     "audio": "a0149.m4a"
+    }
+   ]
+  },
+  "v1-u6-l5": {
+   "lessonId": "v1-u6-l5",
+   "title": "语文园地六",
+   "palette": "sky",
+   "emojis": [
+    "👩‍🏫",
+    "🏫",
+    "🏥"
+   ],
+   "words": [
+    {
+     "c": "老",
+     "p": "lǎo",
+     "audio": "a0197.m4a"
+    },
+    {
+     "c": "师",
+     "p": "shī",
+     "audio": "a0198.m4a"
+    },
+    {
+     "c": "工",
+     "p": "gōng",
+     "audio": "a0199.m4a"
+    },
+    {
+     "c": "厂",
+     "p": "chǎng",
+     "audio": "a0200.m4a"
+    },
+    {
+     "c": "医",
+     "p": "yī",
+     "audio": "a0201.m4a"
+    },
+    {
+     "c": "院",
+     "p": "yuàn",
+     "audio": "a0202.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "工",
+     "p": "gōng",
+     "audio": "a0199.m4a"
+    },
+    {
+     "c": "厂",
+     "p": "chǎng",
+     "audio": "a0200.m4a"
+    },
+    {
+     "c": "门",
+     "p": "mén",
+     "audio": "a0204.m4a"
+    },
+    {
+     "c": "卫",
+     "p": "wèi",
+     "audio": "a0205.m4a"
+    }
+   ]
+  },
+  "v1-u7-l1": {
+   "lessonId": "v1-u7-l1",
+   "title": "小小的船",
+   "palette": "night",
+   "emojis": [
+    "🌙",
+    "⭐",
+    "🚣"
+   ],
+   "words": [
+    {
+     "c": "船",
+     "p": "chuán",
+     "audio": "a0206.m4a"
+    },
+    {
+     "c": "弯",
+     "p": "wān",
+     "audio": "a0207.m4a"
+    },
+    {
+     "c": "儿",
+     "p": "ér",
+     "audio": "a0208.m4a"
+    },
+    {
+     "c": "两",
+     "p": "liǎng",
+     "audio": "a0209.m4a"
+    },
+    {
+     "c": "头",
+     "p": "tóu",
+     "audio": "a0210.m4a"
+    },
+    {
+     "c": "在",
+     "p": "zài",
+     "audio": "a0211.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "儿",
+     "p": "ér",
+     "audio": "a0208.m4a"
+    },
+    {
+     "c": "头",
+     "p": "tóu",
+     "audio": "a0210.m4a"
+    },
+    {
+     "c": "里",
+     "p": "lǐ",
+     "audio": "a0212.m4a"
+    },
+    {
+     "c": "见",
+     "p": "jiàn",
+     "audio": "a0214.m4a"
+    },
+    {
+     "c": "月",
+     "p": "yuè",
+     "audio": "a0021.m4a"
+    }
+   ]
+  },
+  "v1-u7-l2": {
+   "lessonId": "v1-u7-l2",
+   "title": "影子",
+   "palette": "night",
+   "emojis": [
+    "🧍",
+    "🌑",
+    "💡"
+   ],
+   "words": [
+    {
+     "c": "影",
+     "p": "yǐng",
+     "audio": "a0216.m4a"
+    },
+    {
+     "c": "前",
+     "p": "qián",
+     "audio": "a0217.m4a"
+    },
+    {
+     "c": "常",
+     "p": "cháng",
+     "audio": "a0218.m4a"
+    },
+    {
+     "c": "黑",
+     "p": "hēi",
+     "audio": "a0219.m4a"
+    },
+    {
+     "c": "狗",
+     "p": "gǒu",
+     "audio": "a0220.m4a"
+    },
+    {
+     "c": "左",
+     "p": "zuǒ",
+     "audio": "a0221.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "左",
+     "p": "zuǒ",
+     "audio": "a0221.m4a"
+    },
+    {
+     "c": "右",
+     "p": "yòu",
+     "audio": "a0222.m4a"
+    },
+    {
+     "c": "在",
+     "p": "zài",
+     "audio": "a0211.m4a"
+    },
+    {
+     "c": "我",
+     "p": "wǒ",
+     "audio": "a0004.m4a"
+    }
+   ]
+  },
+  "v1-u7-l3": {
+   "lessonId": "v1-u7-l3",
+   "title": "两件宝",
+   "palette": "pink",
+   "emojis": [
+    "🙌",
+    "🧠",
+    "👐"
+   ],
+   "words": [
+    {
+     "c": "件",
+     "p": "jiàn",
+     "audio": "a0227.m4a"
+    },
+    {
+     "c": "有",
+     "p": "yǒu",
+     "audio": "a0228.m4a"
+    },
+    {
+     "c": "和",
+     "p": "hé",
+     "audio": "a0229.m4a"
+    },
+    {
+     "c": "做",
+     "p": "zuò",
+     "audio": "a0230.m4a"
+    },
+    {
+     "c": "也",
+     "p": "yě",
+     "audio": "a0231.m4a"
+    },
+    {
+     "c": "办",
+     "p": "bàn",
+     "audio": "a0232.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "和",
+     "p": "hé",
+     "audio": "a0229.m4a"
+    },
+    {
+     "c": "也",
+     "p": "yě",
+     "audio": "a0231.m4a"
+    },
+    {
+     "c": "又",
+     "p": "yòu",
+     "audio": "a0234.m4a"
+    },
+    {
+     "c": "才",
+     "p": "cái",
+     "audio": "a0235.m4a"
+    }
+   ]
+  },
+  "v1-u7-l4": {
+   "lessonId": "v1-u7-l4",
+   "title": "语文园地七",
+   "palette": "pink",
+   "emojis": [
+    "👴",
+    "👵",
+    "👧"
+   ],
+   "words": [
+    {
+     "c": "爷",
+     "p": "yé",
+     "audio": "a0237.m4a"
+    },
+    {
+     "c": "奶",
+     "p": "nǎi",
+     "audio": "a0238.m4a"
+    },
+    {
+     "c": "叔",
+     "p": "shū",
+     "audio": "a0239.m4a"
+    },
+    {
+     "c": "姐",
+     "p": "jiě",
+     "audio": "a0240.m4a"
+    },
+    {
+     "c": "妹",
+     "p": "mèi",
+     "audio": "a0241.m4a"
+    },
+    {
+     "c": "爸",
+     "p": "bà",
+     "audio": "a0033.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "爸",
+     "p": "bà",
+     "audio": "a0033.m4a"
+    },
+    {
+     "c": "妈",
+     "p": "mā",
+     "audio": "a0034.m4a"
+    }
+   ]
+  },
+  "v1-u8-l1": {
+   "lessonId": "v1-u8-l1",
+   "title": "比尾巴",
+   "palette": "green",
+   "emojis": [
+    "🐒",
+    "🐟",
+    "🐦"
+   ],
+   "words": [
+    {
+     "c": "比",
+     "p": "bǐ",
+     "audio": "a0242.m4a"
+    },
+    {
+     "c": "尾",
+     "p": "wěi",
+     "audio": "a0243.m4a"
+    },
+    {
+     "c": "巴",
+     "p": "bā",
+     "audio": "a0244.m4a"
+    },
+    {
+     "c": "谁",
+     "p": "shuí",
+     "audio": "a0245.m4a"
+    },
+    {
+     "c": "长",
+     "p": "cháng",
+     "audio": "a0246.m4a"
+    },
+    {
+     "c": "短",
+     "p": "duǎn",
+     "audio": "a0247.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "比",
+     "p": "bǐ",
+     "audio": "a0242.m4a"
+    },
+    {
+     "c": "巴",
+     "p": "bā",
+     "audio": "a0244.m4a"
+    },
+    {
+     "c": "长",
+     "p": "cháng",
+     "audio": "a0246.m4a"
+    },
+    {
+     "c": "公",
+     "p": "gōng",
+     "audio": "a0252.m4a"
+    }
+   ]
+  },
+  "v1-u8-l2": {
+   "lessonId": "v1-u8-l2",
+   "title": "乌鸦喝水",
+   "palette": "sky",
+   "emojis": [
+    "🐦",
+    "🪨",
+    "💧"
+   ],
+   "words": [
+    {
+     "c": "喝",
+     "p": "hē",
+     "audio": "a0253.m4a"
+    },
+    {
+     "c": "只",
+     "p": "zhī",
+     "audio": "a0254.m4a"
+    },
+    {
+     "c": "处",
+     "p": "chù",
+     "audio": "a0255.m4a"
+    },
+    {
+     "c": "找",
+     "p": "zhǎo",
+     "audio": "a0256.m4a"
+    },
+    {
+     "c": "着",
+     "p": "zháo",
+     "audio": "a0257.m4a"
+    },
+    {
+     "c": "许",
+     "p": "xǔ",
+     "audio": "a0258.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "只",
+     "p": "zhī",
+     "audio": "a0254.m4a"
+    },
+    {
+     "c": "石",
+     "p": "shí",
+     "audio": "a0259.m4a"
+    },
+    {
+     "c": "出",
+     "p": "chū",
+     "audio": "a0260.m4a"
+    },
+    {
+     "c": "多",
+     "p": "duō",
+     "audio": "a0193.m4a"
+    },
+    {
+     "c": "办",
+     "p": "bàn",
+     "audio": "a0232.m4a"
+    }
+   ]
+  },
+  "v1-u8-l3": {
+   "lessonId": "v1-u8-l3",
+   "title": "雨点儿",
+   "palette": "sky",
+   "emojis": [
+    "🌧️",
+    "💧",
+    "🌱"
+   ],
+   "words": [
+    {
+     "c": "点",
+     "p": "diǎn",
+     "audio": "a0265.m4a"
+    },
+    {
+     "c": "数",
+     "p": "shǔ",
+     "audio": "a0266.m4a"
+    },
+    {
+     "c": "彩",
+     "p": "cǎi",
+     "audio": "a0267.m4a"
+    },
+    {
+     "c": "半",
+     "p": "bàn",
+     "audio": "a0268.m4a"
+    },
+    {
+     "c": "空",
+     "p": "kōng",
+     "audio": "a0269.m4a"
+    },
+    {
+     "c": "问",
+     "p": "wèn",
+     "audio": "a0270.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "半",
+     "p": "bàn",
+     "audio": "a0268.m4a"
+    },
+    {
+     "c": "来",
+     "p": "lái",
+     "audio": "a0113.m4a"
+    },
+    {
+     "c": "你",
+     "p": "nǐ",
+     "audio": "a0003.m4a"
+    },
+    {
+     "c": "有",
+     "p": "yǒu",
+     "audio": "a0228.m4a"
+    }
+   ]
+  },
+  "v1-u8-l4": {
+   "lessonId": "v1-u8-l4",
+   "title": "语文园地八",
+   "palette": "green",
+   "emojis": [
+    "🐮",
+    "🐑",
+    "🐾"
+   ],
+   "words": [
+    {
+     "c": "牛",
+     "p": "niú",
+     "audio": "a0277.m4a"
+    },
+    {
+     "c": "羊",
+     "p": "yáng",
+     "audio": "a0278.m4a"
+    },
+    {
+     "c": "爪",
+     "p": "zhuǎ",
+     "audio": "a0279.m4a"
+    },
+    {
+     "c": "元",
+     "p": "yuán",
+     "audio": "a0280.m4a"
+    },
+    {
+     "c": "拼",
+     "p": "pīn",
+     "audio": "a0281.m4a"
+    },
+    {
+     "c": "音",
+     "p": "yīn",
+     "audio": "a0282.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "牛",
+     "p": "niú",
+     "audio": "a0277.m4a"
+    },
+    {
+     "c": "羊",
+     "p": "yáng",
+     "audio": "a0278.m4a"
+    },
+    {
+     "c": "爪",
+     "p": "zhuǎ",
+     "audio": "a0279.m4a"
+    },
+    {
+     "c": "白",
+     "p": "bái",
+     "audio": "a0075.m4a"
+    }
+   ]
+  },
+  "v2-u1-l1": {
+   "lessonId": "v2-u1-l1",
+   "title": "春夏秋冬",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "霜",
+     "p": "shuāng",
+     "audio": "a0283.m4a"
+    },
+    {
+     "c": "吹",
+     "p": "chuī",
+     "audio": "a0284.m4a"
+    },
+    {
+     "c": "落",
+     "p": "luò",
+     "audio": "a0285.m4a"
+    },
+    {
+     "c": "降",
+     "p": "jiàng",
+     "audio": "a0286.m4a"
+    },
+    {
+     "c": "飘",
+     "p": "piāo",
+     "audio": "a0287.m4a"
+    },
+    {
+     "c": "游",
+     "p": "yóu",
+     "audio": "a0288.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "吹",
+     "p": "chuī",
+     "audio": "a0284.m4a"
+    },
+    {
+     "c": "入",
+     "p": "rù",
+     "audio": "a0290.m4a"
+    },
+    {
+     "c": "春",
+     "p": "chūn",
+     "audio": "a0138.m4a"
+    },
+    {
+     "c": "冬",
+     "p": "dōng",
+     "audio": "a0145.m4a"
+    },
+    {
+     "c": "花",
+     "p": "huā",
+     "audio": "a0050.m4a"
+    },
+    {
+     "c": "飞",
+     "p": "fēi",
+     "audio": "a0114.m4a"
+    }
+   ]
+  },
+  "v2-u1-l2": {
+   "lessonId": "v2-u1-l2",
+   "title": "姓氏歌",
+   "palette": "sunset",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "氏",
+     "p": "shì",
+     "audio": "a0291.m4a"
+    },
+    {
+     "c": "什",
+     "p": "shén",
+     "audio": "a0292.m4a"
+    },
+    {
+     "c": "李",
+     "p": "lǐ",
+     "audio": "a0293.m4a"
+    },
+    {
+     "c": "张",
+     "p": "zhāng",
+     "audio": "a0294.m4a"
+    },
+    {
+     "c": "弓",
+     "p": "gōng",
+     "audio": "a0295.m4a"
+    },
+    {
+     "c": "古",
+     "p": "gǔ",
+     "audio": "a0296.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "什",
+     "p": "shén",
+     "audio": "a0292.m4a"
+    },
+    {
+     "c": "古",
+     "p": "gǔ",
+     "audio": "a0296.m4a"
+    },
+    {
+     "c": "胡",
+     "p": "hú",
+     "audio": "a0297.m4a"
+    },
+    {
+     "c": "言",
+     "p": "yán",
+     "audio": "a0299.m4a"
+    },
+    {
+     "c": "么",
+     "p": "me",
+     "audio": "a0194.m4a"
+    },
+    {
+     "c": "双",
+     "p": "shuāng",
+     "audio": "a0168.m4a"
+    }
+   ]
+  },
+  "v2-u1-l3": {
+   "lessonId": "v2-u1-l3",
+   "title": "小青蛙",
+   "palette": "sky",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "河",
+     "p": "hé",
+     "audio": "a0301.m4a"
+    },
+    {
+     "c": "晴",
+     "p": "qíng",
+     "audio": "a0302.m4a"
+    },
+    {
+     "c": "眼",
+     "p": "yǎn",
+     "audio": "a0303.m4a"
+    },
+    {
+     "c": "睛",
+     "p": "jīng",
+     "audio": "a0304.m4a"
+    },
+    {
+     "c": "保",
+     "p": "bǎo",
+     "audio": "a0305.m4a"
+    },
+    {
+     "c": "护",
+     "p": "hù",
+     "audio": "a0306.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "晴",
+     "p": "qíng",
+     "audio": "a0302.m4a"
+    },
+    {
+     "c": "苗",
+     "p": "miáo",
+     "audio": "a0307.m4a"
+    },
+    {
+     "c": "请",
+     "p": "qǐng",
+     "audio": "a0311.m4a"
+    },
+    {
+     "c": "青",
+     "p": "qīng",
+     "audio": "a0139.m4a"
+    },
+    {
+     "c": "清",
+     "p": "qīng",
+     "audio": "a0160.m4a"
+    },
+    {
+     "c": "生",
+     "p": "shēng",
+     "audio": "a0203.m4a"
+    }
+   ]
+  },
+  "v2-u1-l4": {
+   "lessonId": "v2-u1-l4",
+   "title": "猜字谜",
+   "palette": "green",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "猜",
+     "p": "cāi",
+     "audio": "a0313.m4a"
+    },
+    {
+     "c": "边",
+     "p": "biān",
+     "audio": "a0314.m4a"
+    },
+    {
+     "c": "凉",
+     "p": "liáng",
+     "audio": "a0315.m4a"
+    },
+    {
+     "c": "喜",
+     "p": "xǐ",
+     "audio": "a0316.m4a"
+    },
+    {
+     "c": "欢",
+     "p": "huān",
+     "audio": "a0317.m4a"
+    },
+    {
+     "c": "时",
+     "p": "shí",
+     "audio": "a0318.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "动",
+     "p": "dòng",
+     "audio": "a0323.m4a"
+    },
+    {
+     "c": "万",
+     "p": "wàn",
+     "audio": "a0324.m4a"
+    },
+    {
+     "c": "无",
+     "p": "wú",
+     "audio": "a0325.m4a"
+    },
+    {
+     "c": "字",
+     "p": "zì",
+     "audio": "a0055.m4a"
+    },
+    {
+     "c": "红",
+     "p": "hóng",
+     "audio": "a0163.m4a"
+    },
+    {
+     "c": "明",
+     "p": "míng",
+     "audio": "a0100.m4a"
+    }
+   ]
+  },
+  "v2-u1-l5": {
+   "lessonId": "v2-u1-l5",
+   "title": "语文园地一",
+   "palette": "pink",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "识",
+     "p": "shí",
+     "audio": "a0326.m4a"
+    },
+    {
+     "c": "组",
+     "p": "zǔ",
+     "audio": "a0327.m4a"
+    },
+    {
+     "c": "计",
+     "p": "jì",
+     "audio": "a0328.m4a"
+    },
+    {
+     "c": "算",
+     "p": "suàn",
+     "audio": "a0329.m4a"
+    },
+    {
+     "c": "减",
+     "p": "jiǎn",
+     "audio": "a0330.m4a"
+    },
+    {
+     "c": "式",
+     "p": "shì",
+     "audio": "a0331.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "卡",
+     "p": "kǎ",
+     "audio": "a0334.m4a"
+    },
+    {
+     "c": "合",
+     "p": "hé",
+     "audio": "a0335.m4a"
+    },
+    {
+     "c": "文",
+     "p": "wén",
+     "audio": "a0071.m4a"
+    },
+    {
+     "c": "片",
+     "p": "piàn",
+     "audio": "a0111.m4a"
+    }
+   ]
+  },
+  "v2-u2-l1": {
+   "lessonId": "v2-u2-l1",
+   "title": "热爱中国共产党",
+   "palette": "autumn",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "热",
+     "p": "rè",
+     "audio": "a0338.m4a"
+    },
+    {
+     "c": "爱",
+     "p": "ài",
+     "audio": "a0339.m4a"
+    },
+    {
+     "c": "共",
+     "p": "gòng",
+     "audio": "a0340.m4a"
+    },
+    {
+     "c": "产",
+     "p": "chǎn",
+     "audio": "a0341.m4a"
+    },
+    {
+     "c": "党",
+     "p": "dǎng",
+     "audio": "a0342.m4a"
+    },
+    {
+     "c": "太",
+     "p": "tài",
+     "audio": "a0343.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "共",
+     "p": "gòng",
+     "audio": "a0340.m4a"
+    },
+    {
+     "c": "产",
+     "p": "chǎn",
+     "audio": "a0341.m4a"
+    },
+    {
+     "c": "党",
+     "p": "dǎng",
+     "audio": "a0342.m4a"
+    },
+    {
+     "c": "太",
+     "p": "tài",
+     "audio": "a0343.m4a"
+    },
+    {
+     "c": "阳",
+     "p": "yáng",
+     "audio": "a0344.m4a"
+    },
+    {
+     "c": "光",
+     "p": "guāng",
+     "audio": "a0345.m4a"
+    }
+   ]
+  },
+  "v2-u2-l2": {
+   "lessonId": "v2-u2-l2",
+   "title": "吃水不忘挖井人",
+   "palette": "night",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "井",
+     "p": "jǐng",
+     "audio": "a0351.m4a"
+    },
+    {
+     "c": "城",
+     "p": "chéng",
+     "audio": "a0352.m4a"
+    },
+    {
+     "c": "村",
+     "p": "cūn",
+     "audio": "a0353.m4a"
+    },
+    {
+     "c": "毛",
+     "p": "máo",
+     "audio": "a0354.m4a"
+    },
+    {
+     "c": "主",
+     "p": "zhǔ",
+     "audio": "a0355.m4a"
+    },
+    {
+     "c": "席",
+     "p": "xí",
+     "audio": "a0356.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "井",
+     "p": "jǐng",
+     "audio": "a0351.m4a"
+    },
+    {
+     "c": "主",
+     "p": "zhǔ",
+     "audio": "a0355.m4a"
+    },
+    {
+     "c": "住",
+     "p": "zhù",
+     "audio": "a0357.m4a"
+    },
+    {
+     "c": "江",
+     "p": "jiāng",
+     "audio": "a0115.m4a"
+    },
+    {
+     "c": "方",
+     "p": "fāng",
+     "audio": "a0273.m4a"
+    },
+    {
+     "c": "后",
+     "p": "hòu",
+     "audio": "a0152.m4a"
+    }
+   ]
+  },
+  "v2-u2-l3": {
+   "lessonId": "v2-u2-l3",
+   "title": "我多想去看看",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "告",
+     "p": "gào",
+     "audio": "a0364.m4a"
+    },
+    {
+     "c": "诉",
+     "p": "sù",
+     "audio": "a0365.m4a"
+    },
+    {
+     "c": "走",
+     "p": "zǒu",
+     "audio": "a0366.m4a"
+    },
+    {
+     "c": "京",
+     "p": "jīng",
+     "audio": "a0367.m4a"
+    },
+    {
+     "c": "座",
+     "p": "zuò",
+     "audio": "a0368.m4a"
+    },
+    {
+     "c": "安",
+     "p": "ān",
+     "audio": "a0369.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "告",
+     "p": "gào",
+     "audio": "a0364.m4a"
+    },
+    {
+     "c": "京",
+     "p": "jīng",
+     "audio": "a0367.m4a"
+    },
+    {
+     "c": "广",
+     "p": "guǎng",
+     "audio": "a0370.m4a"
+    },
+    {
+     "c": "的",
+     "p": "de",
+     "audio": "a0124.m4a"
+    },
+    {
+     "c": "会",
+     "p": "huì",
+     "audio": "a0074.m4a"
+    },
+    {
+     "c": "北",
+     "p": "běi",
+     "audio": "a0123.m4a"
+    }
+   ]
+  },
+  "v2-u2-l4": {
+   "lessonId": "v2-u2-l4",
+   "title": "语文园地二",
+   "palette": "sunset",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "认",
+     "p": "rèn",
+     "audio": "a0376.m4a"
+    },
+    {
+     "c": "连",
+     "p": "lián",
+     "audio": "a0377.m4a"
+    },
+    {
+     "c": "选",
+     "p": "xuǎn",
+     "audio": "a0378.m4a"
+    },
+    {
+     "c": "圈",
+     "p": "quān",
+     "audio": "a0379.m4a"
+    },
+    {
+     "c": "涂",
+     "p": "tú",
+     "audio": "a0380.m4a"
+    },
+    {
+     "c": "填",
+     "p": "tián",
+     "audio": "a0381.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "认",
+     "p": "rèn",
+     "audio": "a0376.m4a"
+    },
+    {
+     "c": "写",
+     "p": "xiě",
+     "audio": "a0073.m4a"
+    }
+   ]
+  },
+  "v2-u3-l1": {
+   "lessonId": "v2-u3-l1",
+   "title": "小公鸡和小鸭子",
+   "palette": "sky",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "玩",
+     "p": "wán",
+     "audio": "a0384.m4a"
+    },
+    {
+     "c": "得",
+     "p": "de",
+     "audio": "a0385.m4a"
+    },
+    {
+     "c": "急",
+     "p": "jí",
+     "audio": "a0386.m4a"
+    },
+    {
+     "c": "直",
+     "p": "zhí",
+     "audio": "a0387.m4a"
+    },
+    {
+     "c": "哭",
+     "p": "kū",
+     "audio": "a0388.m4a"
+    },
+    {
+     "c": "跟",
+     "p": "gēn",
+     "audio": "a0389.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "己",
+     "p": "jǐ",
+     "audio": "a0395.m4a"
+    },
+    {
+     "c": "走",
+     "p": "zǒu",
+     "audio": "a0366.m4a"
+    },
+    {
+     "c": "河",
+     "p": "hé",
+     "audio": "a0301.m4a"
+    },
+    {
+     "c": "说",
+     "p": "shuō",
+     "audio": "a0136.m4a"
+    },
+    {
+     "c": "让",
+     "p": "ràng",
+     "audio": "a0312.m4a"
+    },
+    {
+     "c": "自",
+     "p": "zì",
+     "audio": "a0094.m4a"
+    }
+   ]
+  },
+  "v2-u3-l2": {
+   "lessonId": "v2-u3-l2",
+   "title": "树和喜鹊",
+   "palette": "green",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "只",
+     "p": "zhī",
+     "audio": "a0254.m4a"
+    },
+    {
+     "c": "很",
+     "p": "hěn",
+     "audio": "a0397.m4a"
+    },
+    {
+     "c": "孤",
+     "p": "gū",
+     "audio": "a0398.m4a"
+    },
+    {
+     "c": "单",
+     "p": "dān",
+     "audio": "a0399.m4a"
+    },
+    {
+     "c": "种",
+     "p": "zhòng",
+     "audio": "a0400.m4a"
+    },
+    {
+     "c": "每",
+     "p": "měi",
+     "audio": "a0401.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "叫",
+     "p": "jiào",
+     "audio": "a0405.m4a"
+    },
+    {
+     "c": "从",
+     "p": "cóng",
+     "audio": "a0112.m4a"
+    },
+    {
+     "c": "好",
+     "p": "hǎo",
+     "audio": "a0224.m4a"
+    },
+    {
+     "c": "们",
+     "p": "men",
+     "audio": "a0190.m4a"
+    },
+    {
+     "c": "他",
+     "p": "tā",
+     "audio": "a0005.m4a"
+    },
+    {
+     "c": "回",
+     "p": "huí",
+     "audio": "a0271.m4a"
+    }
+   ]
+  },
+  "v2-u3-l3": {
+   "lessonId": "v2-u3-l3",
+   "title": "怎么都快乐",
+   "palette": "pink",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "怎",
+     "p": "zěn",
+     "audio": "a0409.m4a"
+    },
+    {
+     "c": "独",
+     "p": "dú",
+     "audio": "a0410.m4a"
+    },
+    {
+     "c": "跳",
+     "p": "tiào",
+     "audio": "a0411.m4a"
+    },
+    {
+     "c": "绳",
+     "p": "shéng",
+     "audio": "a0412.m4a"
+    },
+    {
+     "c": "当",
+     "p": "dāng",
+     "audio": "a0413.m4a"
+    },
+    {
+     "c": "还",
+     "p": "hái",
+     "audio": "a0414.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "当",
+     "p": "dāng",
+     "audio": "a0413.m4a"
+    },
+    {
+     "c": "乐",
+     "p": "lè",
+     "audio": "a0408.m4a"
+    },
+    {
+     "c": "快",
+     "p": "kuài",
+     "audio": "a0394.m4a"
+    },
+    {
+     "c": "书",
+     "p": "shū",
+     "audio": "a0062.m4a"
+    },
+    {
+     "c": "画",
+     "p": "huà",
+     "audio": "a0049.m4a"
+    },
+    {
+     "c": "毛",
+     "p": "máo",
+     "audio": "a0354.m4a"
+    }
+   ]
+  },
+  "v2-u3-l4": {
+   "lessonId": "v2-u3-l4",
+   "title": "语文园地三",
+   "palette": "autumn",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "母",
+     "p": "mǔ",
+     "audio": "a0421.m4a"
+    },
+    {
+     "c": "页",
+     "p": "yè",
+     "audio": "a0422.m4a"
+    },
+    {
+     "c": "止",
+     "p": "zhǐ",
+     "audio": "a0423.m4a"
+    },
+    {
+     "c": "斤",
+     "p": "jīn",
+     "audio": "a0424.m4a"
+    },
+    {
+     "c": "寸",
+     "p": "cùn",
+     "audio": "a0425.m4a"
+    },
+    {
+     "c": "丁",
+     "p": "dīng",
+     "audio": "a0426.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "止",
+     "p": "zhǐ",
+     "audio": "a0423.m4a"
+    },
+    {
+     "c": "斤",
+     "p": "jīn",
+     "audio": "a0424.m4a"
+    },
+    {
+     "c": "寸",
+     "p": "cùn",
+     "audio": "a0425.m4a"
+    },
+    {
+     "c": "丁",
+     "p": "dīng",
+     "audio": "a0426.m4a"
+    },
+    {
+     "c": "千",
+     "p": "qiān",
+     "audio": "a0427.m4a"
+    },
+    {
+     "c": "旦",
+     "p": "dàn",
+     "audio": "a0429.m4a"
+    }
+   ]
+  },
+  "v2-u4-l1": {
+   "lessonId": "v2-u4-l1",
+   "title": "静夜思",
+   "palette": "night",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "静",
+     "p": "jìng",
+     "audio": "a0430.m4a"
+    },
+    {
+     "c": "思",
+     "p": "sī",
+     "audio": "a0431.m4a"
+    },
+    {
+     "c": "床",
+     "p": "chuáng",
+     "audio": "a0432.m4a"
+    },
+    {
+     "c": "疑",
+     "p": "yí",
+     "audio": "a0433.m4a"
+    },
+    {
+     "c": "举",
+     "p": "jǔ",
+     "audio": "a0434.m4a"
+    },
+    {
+     "c": "望",
+     "p": "wàng",
+     "audio": "a0435.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "思",
+     "p": "sī",
+     "audio": "a0431.m4a"
+    },
+    {
+     "c": "床",
+     "p": "chuáng",
+     "audio": "a0432.m4a"
+    },
+    {
+     "c": "故",
+     "p": "gù",
+     "audio": "a0437.m4a"
+    },
+    {
+     "c": "前",
+     "p": "qián",
+     "audio": "a0217.m4a"
+    },
+    {
+     "c": "地",
+     "p": "dì",
+     "audio": "a0001.m4a"
+    },
+    {
+     "c": "乡",
+     "p": "xiāng",
+     "audio": "a0358.m4a"
+    }
+   ]
+  },
+  "v2-u4-l2": {
+   "lessonId": "v2-u4-l2",
+   "title": "夜色",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "胆",
+     "p": "dǎn",
+     "audio": "a0438.m4a"
+    },
+    {
+     "c": "敢",
+     "p": "gǎn",
+     "audio": "a0439.m4a"
+    },
+    {
+     "c": "勇",
+     "p": "yǒng",
+     "audio": "a0440.m4a"
+    },
+    {
+     "c": "讲",
+     "p": "jiǎng",
+     "audio": "a0441.m4a"
+    },
+    {
+     "c": "窗",
+     "p": "chuāng",
+     "audio": "a0442.m4a"
+    },
+    {
+     "c": "乱",
+     "p": "luàn",
+     "audio": "a0443.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "讲",
+     "p": "jiǎng",
+     "audio": "a0441.m4a"
+    },
+    {
+     "c": "样",
+     "p": "yàng",
+     "audio": "a0445.m4a"
+    },
+    {
+     "c": "笑",
+     "p": "xiào",
+     "audio": "a0446.m4a"
+    },
+    {
+     "c": "再",
+     "p": "zài",
+     "audio": "a0447.m4a"
+    },
+    {
+     "c": "色",
+     "p": "sè",
+     "audio": "a0087.m4a"
+    },
+    {
+     "c": "把",
+     "p": "bǎ",
+     "audio": "a0248.m4a"
+    }
+   ]
+  },
+  "v2-u4-l3": {
+   "lessonId": "v2-u4-l3",
+   "title": "端午粽",
+   "palette": "sunset",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "端",
+     "p": "duān",
+     "audio": "a0450.m4a"
+    },
+    {
+     "c": "粽",
+     "p": "zòng",
+     "audio": "a0451.m4a"
+    },
+    {
+     "c": "节",
+     "p": "jié",
+     "audio": "a0452.m4a"
+    },
+    {
+     "c": "总",
+     "p": "zǒng",
+     "audio": "a0453.m4a"
+    },
+    {
+     "c": "煮",
+     "p": "zhǔ",
+     "audio": "a0454.m4a"
+    },
+    {
+     "c": "盼",
+     "p": "pàn",
+     "audio": "a0455.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "节",
+     "p": "jié",
+     "audio": "a0452.m4a"
+    },
+    {
+     "c": "米",
+     "p": "mǐ",
+     "audio": "a0456.m4a"
+    },
+    {
+     "c": "分",
+     "p": "fēn",
+     "audio": "a0459.m4a"
+    },
+    {
+     "c": "肉",
+     "p": "ròu",
+     "audio": "a0461.m4a"
+    },
+    {
+     "c": "间",
+     "p": "jiān",
+     "audio": "a0121.m4a"
+    },
+    {
+     "c": "吃",
+     "p": "chī",
+     "audio": "a0308.m4a"
+    }
+   ]
+  },
+  "v2-u4-l4": {
+   "lessonId": "v2-u4-l4",
+   "title": "语文园地四",
+   "palette": "sky",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "册",
+     "p": "cè",
+     "audio": "a0462.m4a"
+    },
+    {
+     "c": "支",
+     "p": "zhī",
+     "audio": "a0463.m4a"
+    },
+    {
+     "c": "台",
+     "p": "tái",
+     "audio": "a0464.m4a"
+    },
+    {
+     "c": "电",
+     "p": "diàn",
+     "audio": "a0465.m4a"
+    },
+    {
+     "c": "视",
+     "p": "shì",
+     "audio": "a0466.m4a"
+    },
+    {
+     "c": "部",
+     "p": "bù",
+     "audio": "a0467.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "册",
+     "p": "cè",
+     "audio": "a0462.m4a"
+    },
+    {
+     "c": "支",
+     "p": "zhī",
+     "audio": "a0463.m4a"
+    },
+    {
+     "c": "电",
+     "p": "diàn",
+     "audio": "a0465.m4a"
+    },
+    {
+     "c": "衣",
+     "p": "yī",
+     "audio": "a0469.m4a"
+    }
+   ]
+  },
+  "v2-u5-l1": {
+   "lessonId": "v2-u5-l1",
+   "title": "动物儿歌",
+   "palette": "green",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "物",
+     "p": "wù",
+     "audio": "a0472.m4a"
+    },
+    {
+     "c": "捉",
+     "p": "zhuō",
+     "audio": "a0473.m4a"
+    },
+    {
+     "c": "迷",
+     "p": "mí",
+     "audio": "a0474.m4a"
+    },
+    {
+     "c": "藏",
+     "p": "cáng",
+     "audio": "a0475.m4a"
+    },
+    {
+     "c": "造",
+     "p": "zào",
+     "audio": "a0476.m4a"
+    },
+    {
+     "c": "蚂",
+     "p": "mǎ",
+     "audio": "a0477.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "物",
+     "p": "wù",
+     "audio": "a0472.m4a"
+    },
+    {
+     "c": "造",
+     "p": "zào",
+     "audio": "a0476.m4a"
+    },
+    {
+     "c": "运",
+     "p": "yùn",
+     "audio": "a0479.m4a"
+    },
+    {
+     "c": "房",
+     "p": "fáng",
+     "audio": "a0482.m4a"
+    },
+    {
+     "c": "网",
+     "p": "wǎng",
+     "audio": "a0484.m4a"
+    },
+    {
+     "c": "欢",
+     "p": "huān",
+     "audio": "a0317.m4a"
+    }
+   ]
+  },
+  "v2-u5-l2": {
+   "lessonId": "v2-u5-l2",
+   "title": "古对今",
+   "palette": "pink",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "圆",
+     "p": "yuán",
+     "audio": "a0485.m4a"
+    },
+    {
+     "c": "严",
+     "p": "yán",
+     "audio": "a0486.m4a"
+    },
+    {
+     "c": "寒",
+     "p": "hán",
+     "audio": "a0487.m4a"
+    },
+    {
+     "c": "酷",
+     "p": "kù",
+     "audio": "a0488.m4a"
+    },
+    {
+     "c": "暑",
+     "p": "shǔ",
+     "audio": "a0489.m4a"
+    },
+    {
+     "c": "暖",
+     "p": "nuǎn",
+     "audio": "a0490.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "细",
+     "p": "xì",
+     "audio": "a0492.m4a"
+    },
+    {
+     "c": "夕",
+     "p": "xī",
+     "audio": "a0495.m4a"
+    },
+    {
+     "c": "对",
+     "p": "duì",
+     "audio": "a0155.m4a"
+    },
+    {
+     "c": "今",
+     "p": "jīn",
+     "audio": "a0099.m4a"
+    },
+    {
+     "c": "雪",
+     "p": "xuě",
+     "audio": "a0085.m4a"
+    },
+    {
+     "c": "语",
+     "p": "yǔ",
+     "audio": "a0070.m4a"
+    }
+   ]
+  },
+  "v2-u5-l3": {
+   "lessonId": "v2-u5-l3",
+   "title": "操场上",
+   "palette": "autumn",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "操",
+     "p": "cāo",
+     "audio": "a0498.m4a"
+    },
+    {
+     "c": "拔",
+     "p": "bá",
+     "audio": "a0499.m4a"
+    },
+    {
+     "c": "拍",
+     "p": "pāi",
+     "audio": "a0500.m4a"
+    },
+    {
+     "c": "跑",
+     "p": "pǎo",
+     "audio": "a0501.m4a"
+    },
+    {
+     "c": "踢",
+     "p": "tī",
+     "audio": "a0502.m4a"
+    },
+    {
+     "c": "铃",
+     "p": "líng",
+     "audio": "a0503.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "跑",
+     "p": "pǎo",
+     "audio": "a0501.m4a"
+    },
+    {
+     "c": "沙",
+     "p": "shā",
+     "audio": "a0507.m4a"
+    },
+    {
+     "c": "打",
+     "p": "dǎ",
+     "audio": "a0051.m4a"
+    },
+    {
+     "c": "皮",
+     "p": "pí",
+     "audio": "a0143.m4a"
+    },
+    {
+     "c": "足",
+     "p": "zú",
+     "audio": "a0017.m4a"
+    },
+    {
+     "c": "包",
+     "p": "bāo",
+     "audio": "a0175.m4a"
+    }
+   ]
+  },
+  "v2-u5-l4": {
+   "lessonId": "v2-u5-l4",
+   "title": "人之初",
+   "palette": "night",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "之",
+     "p": "zhī",
+     "audio": "a0510.m4a"
+    },
+    {
+     "c": "初",
+     "p": "chū",
+     "audio": "a0511.m4a"
+    },
+    {
+     "c": "相",
+     "p": "xiāng",
+     "audio": "a0512.m4a"
+    },
+    {
+     "c": "近",
+     "p": "jìn",
+     "audio": "a0513.m4a"
+    },
+    {
+     "c": "习",
+     "p": "xí",
+     "audio": "a0514.m4a"
+    },
+    {
+     "c": "远",
+     "p": "yuǎn",
+     "audio": "a0515.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "近",
+     "p": "jìn",
+     "audio": "a0513.m4a"
+    },
+    {
+     "c": "习",
+     "p": "xí",
+     "audio": "a0514.m4a"
+    },
+    {
+     "c": "远",
+     "p": "yuǎn",
+     "audio": "a0515.m4a"
+    },
+    {
+     "c": "玉",
+     "p": "yù",
+     "audio": "a0520.m4a"
+    },
+    {
+     "c": "义",
+     "p": "yì",
+     "audio": "a0522.m4a"
+    },
+    {
+     "c": "学",
+     "p": "xué",
+     "audio": "a0040.m4a"
+    }
+   ]
+  },
+  "v2-u5-l5": {
+   "lessonId": "v2-u5-l5",
+   "title": "语文园地五",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "饭",
+     "p": "fàn",
+     "audio": "a0523.m4a"
+    },
+    {
+     "c": "饱",
+     "p": "bǎo",
+     "audio": "a0524.m4a"
+    },
+    {
+     "c": "茶",
+     "p": "chá",
+     "audio": "a0525.m4a"
+    },
+    {
+     "c": "泡",
+     "p": "pào",
+     "audio": "a0526.m4a"
+    },
+    {
+     "c": "轻",
+     "p": "qīng",
+     "audio": "a0527.m4a"
+    },
+    {
+     "c": "穿",
+     "p": "chuān",
+     "audio": "a0528.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "饱",
+     "p": "bǎo",
+     "audio": "a0524.m4a"
+    },
+    {
+     "c": "抱",
+     "p": "bào",
+     "audio": "a0347.m4a"
+    }
+   ]
+  },
+  "v2-u6-l1": {
+   "lessonId": "v2-u6-l1",
+   "title": "古诗二首（池上 · 小池）",
+   "palette": "sunset",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "诗",
+     "p": "shī",
+     "audio": "a0532.m4a"
+    },
+    {
+     "c": "首",
+     "p": "shǒu",
+     "audio": "a0533.m4a"
+    },
+    {
+     "c": "偷",
+     "p": "tōu",
+     "audio": "a0534.m4a"
+    },
+    {
+     "c": "浮",
+     "p": "fú",
+     "audio": "a0535.m4a"
+    },
+    {
+     "c": "萍",
+     "p": "píng",
+     "audio": "a0536.m4a"
+    },
+    {
+     "c": "泉",
+     "p": "quán",
+     "audio": "a0537.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "首",
+     "p": "shǒu",
+     "audio": "a0533.m4a"
+    },
+    {
+     "c": "角",
+     "p": "jiǎo",
+     "audio": "a0543.m4a"
+    },
+    {
+     "c": "池",
+     "p": "chí",
+     "audio": "a0289.m4a"
+    },
+    {
+     "c": "采",
+     "p": "cǎi",
+     "audio": "a0118.m4a"
+    },
+    {
+     "c": "尖",
+     "p": "jiān",
+     "audio": "a0165.m4a"
+    },
+    {
+     "c": "早",
+     "p": "zǎo",
+     "audio": "a0185.m4a"
+    }
+   ]
+  },
+  "v2-u6-l2": {
+   "lessonId": "v2-u6-l2",
+   "title": "浪花",
+   "palette": "sky",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "浪",
+     "p": "làng",
+     "audio": "a0544.m4a"
+    },
+    {
+     "c": "迈",
+     "p": "mài",
+     "audio": "a0545.m4a"
+    },
+    {
+     "c": "悄",
+     "p": "qiāo",
+     "audio": "a0546.m4a"
+    },
+    {
+     "c": "泪",
+     "p": "lèi",
+     "audio": "a0547.m4a"
+    },
+    {
+     "c": "次",
+     "p": "cì",
+     "audio": "a0548.m4a"
+    },
+    {
+     "c": "给",
+     "p": "gěi",
+     "audio": "a0549.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "泪",
+     "p": "lèi",
+     "audio": "a0547.m4a"
+    },
+    {
+     "c": "娃",
+     "p": "wá",
+     "audio": "a0555.m4a"
+    },
+    {
+     "c": "眼",
+     "p": "yǎn",
+     "audio": "a0303.m4a"
+    },
+    {
+     "c": "它",
+     "p": "tā",
+     "audio": "a0223.m4a"
+    },
+    {
+     "c": "贝",
+     "p": "bèi",
+     "audio": "a0182.m4a"
+    },
+    {
+     "c": "气",
+     "p": "qì",
+     "audio": "a0106.m4a"
+    }
+   ]
+  },
+  "v2-u6-l3": {
+   "lessonId": "v2-u6-l3",
+   "title": "荷叶圆圆",
+   "palette": "green",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "珠",
+     "p": "zhū",
+     "audio": "a0557.m4a"
+    },
+    {
+     "c": "摇",
+     "p": "yáo",
+     "audio": "a0558.m4a"
+    },
+    {
+     "c": "篮",
+     "p": "lán",
+     "audio": "a0559.m4a"
+    },
+    {
+     "c": "亮",
+     "p": "liàng",
+     "audio": "a0560.m4a"
+    },
+    {
+     "c": "晶",
+     "p": "jīng",
+     "audio": "a0561.m4a"
+    },
+    {
+     "c": "停",
+     "p": "tíng",
+     "audio": "a0562.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "朵",
+     "p": "duǒ",
+     "audio": "a0568.m4a"
+    },
+    {
+     "c": "机",
+     "p": "jī",
+     "audio": "a0468.m4a"
+    },
+    {
+     "c": "台",
+     "p": "tái",
+     "audio": "a0464.m4a"
+    },
+    {
+     "c": "唱",
+     "p": "chàng",
+     "audio": "a0336.m4a"
+    },
+    {
+     "c": "伞",
+     "p": "sǎn",
+     "audio": "a0249.m4a"
+    },
+    {
+     "c": "美",
+     "p": "měi",
+     "audio": "a0088.m4a"
+    }
+   ]
+  },
+  "v2-u6-l4": {
+   "lessonId": "v2-u6-l4",
+   "title": "要下雨了",
+   "palette": "pink",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "要",
+     "p": "yào",
+     "audio": "a0569.m4a"
+    },
+    {
+     "c": "腰",
+     "p": "yāo",
+     "audio": "a0570.m4a"
+    },
+    {
+     "c": "阴",
+     "p": "yīn",
+     "audio": "a0571.m4a"
+    },
+    {
+     "c": "沉",
+     "p": "chén",
+     "audio": "a0572.m4a"
+    },
+    {
+     "c": "呀",
+     "p": "ya",
+     "audio": "a0573.m4a"
+    },
+    {
+     "c": "忙",
+     "p": "máng",
+     "audio": "a0574.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "面",
+     "p": "miàn",
+     "audio": "a0577.m4a"
+    },
+    {
+     "c": "这",
+     "p": "zhè",
+     "audio": "a0102.m4a"
+    },
+    {
+     "c": "看",
+     "p": "kàn",
+     "audio": "a0213.m4a"
+    },
+    {
+     "c": "鱼",
+     "p": "yú",
+     "audio": "a0063.m4a"
+    },
+    {
+     "c": "问",
+     "p": "wèn",
+     "audio": "a0270.m4a"
+    },
+    {
+     "c": "加",
+     "p": "jiā",
+     "audio": "a0134.m4a"
+    }
+   ]
+  },
+  "v2-u6-l5": {
+   "lessonId": "v2-u6-l5",
+   "title": "语文园地六",
+   "palette": "autumn",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "棍",
+     "p": "gùn",
+     "audio": "a0581.m4a"
+    },
+    {
+     "c": "豆",
+     "p": "dòu",
+     "audio": "a0582.m4a"
+    },
+    {
+     "c": "汤",
+     "p": "tāng",
+     "audio": "a0583.m4a"
+    },
+    {
+     "c": "蚊",
+     "p": "wén",
+     "audio": "a0584.m4a"
+    },
+    {
+     "c": "扇",
+     "p": "shàn",
+     "audio": "a0585.m4a"
+    },
+    {
+     "c": "椅",
+     "p": "yǐ",
+     "audio": "a0586.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "豆",
+     "p": "dòu",
+     "audio": "a0582.m4a"
+    },
+    {
+     "c": "斗",
+     "p": "dòu",
+     "audio": "a0589.m4a"
+    }
+   ]
+  },
+  "v2-u7-l1": {
+   "lessonId": "v2-u7-l1",
+   "title": "文具的家",
+   "palette": "night",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "具",
+     "p": "jù",
+     "audio": "a0590.m4a"
+    },
+    {
+     "c": "铅",
+     "p": "qiān",
+     "audio": "a0591.m4a"
+    },
+    {
+     "c": "新",
+     "p": "xīn",
+     "audio": "a0592.m4a"
+    },
+    {
+     "c": "平",
+     "p": "píng",
+     "audio": "a0593.m4a"
+    },
+    {
+     "c": "盒",
+     "p": "hé",
+     "audio": "a0594.m4a"
+    },
+    {
+     "c": "些",
+     "p": "xiē",
+     "audio": "a0595.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "平",
+     "p": "píng",
+     "audio": "a0593.m4a"
+    },
+    {
+     "c": "笔",
+     "p": "bǐ",
+     "audio": "a0179.m4a"
+    },
+    {
+     "c": "知",
+     "p": "zhī",
+     "audio": "a0521.m4a"
+    },
+    {
+     "c": "道",
+     "p": "dào",
+     "audio": "a0517.m4a"
+    },
+    {
+     "c": "放",
+     "p": "fàng",
+     "audio": "a0262.m4a"
+    },
+    {
+     "c": "安",
+     "p": "ān",
+     "audio": "a0369.m4a"
+    }
+   ]
+  },
+  "v2-u7-l2": {
+   "lessonId": "v2-u7-l2",
+   "title": "一分钟",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "钟",
+     "p": "zhōng",
+     "audio": "a0603.m4a"
+    },
+    {
+     "c": "迟",
+     "p": "chí",
+     "audio": "a0604.m4a"
+    },
+    {
+     "c": "背",
+     "p": "bèi",
+     "audio": "a0396.m4a"
+    },
+    {
+     "c": "灯",
+     "p": "dēng",
+     "audio": "a0605.m4a"
+    },
+    {
+     "c": "等",
+     "p": "děng",
+     "audio": "a0606.m4a"
+    },
+    {
+     "c": "啊",
+     "p": "a",
+     "audio": "a0607.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "灯",
+     "p": "dēng",
+     "audio": "a0605.m4a"
+    },
+    {
+     "c": "元",
+     "p": "yuán",
+     "audio": "a0280.m4a"
+    },
+    {
+     "c": "车",
+     "p": "chē",
+     "audio": "a0096.m4a"
+    },
+    {
+     "c": "站",
+     "p": "zhàn",
+     "audio": "a0018.m4a"
+    },
+    {
+     "c": "坐",
+     "p": "zuò",
+     "audio": "a0019.m4a"
+    },
+    {
+     "c": "老",
+     "p": "lǎo",
+     "audio": "a0197.m4a"
+    },
+    {
+     "c": "师",
+     "p": "shī",
+     "audio": "a0198.m4a"
+    }
+   ]
+  },
+  "v2-u7-l3": {
+   "lessonId": "v2-u7-l3",
+   "title": "动物王国开大会",
+   "palette": "sunset",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "虎",
+     "p": "hǔ",
+     "audio": "a0614.m4a"
+    },
+    {
+     "c": "熊",
+     "p": "xióng",
+     "audio": "a0615.m4a"
+    },
+    {
+     "c": "通",
+     "p": "tōng",
+     "audio": "a0616.m4a"
+    },
+    {
+     "c": "注",
+     "p": "zhù",
+     "audio": "a0617.m4a"
+    },
+    {
+     "c": "意",
+     "p": "yì",
+     "audio": "a0618.m4a"
+    },
+    {
+     "c": "遍",
+     "p": "biàn",
+     "audio": "a0619.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "百",
+     "p": "bǎi",
+     "audio": "a0620.m4a"
+    },
+    {
+     "c": "国",
+     "p": "guó",
+     "audio": "a0187.m4a"
+    },
+    {
+     "c": "都",
+     "p": "dōu",
+     "audio": "a0402.m4a"
+    },
+    {
+     "c": "听",
+     "p": "tīng",
+     "audio": "a0392.m4a"
+    },
+    {
+     "c": "时",
+     "p": "shí",
+     "audio": "a0318.m4a"
+    },
+    {
+     "c": "点",
+     "p": "diǎn",
+     "audio": "a0265.m4a"
+    },
+    {
+     "c": "林",
+     "p": "lín",
+     "audio": "a0169.m4a"
+    }
+   ]
+  },
+  "v2-u7-l4": {
+   "lessonId": "v2-u7-l4",
+   "title": "小猴子下山",
+   "palette": "sky",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "猴",
+     "p": "hóu",
+     "audio": "a0627.m4a"
+    },
+    {
+     "c": "块",
+     "p": "kuài",
+     "audio": "a0628.m4a"
+    },
+    {
+     "c": "结",
+     "p": "jiē",
+     "audio": "a0629.m4a"
+    },
+    {
+     "c": "兴",
+     "p": "xīng",
+     "audio": "a0630.m4a"
+    },
+    {
+     "c": "掰",
+     "p": "bāi",
+     "audio": "a0631.m4a"
+    },
+    {
+     "c": "扛",
+     "p": "káng",
+     "audio": "a0632.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "兴",
+     "p": "xīng",
+     "audio": "a0630.m4a"
+    },
+    {
+     "c": "往",
+     "p": "wǎng",
+     "audio": "a0633.m4a"
+    },
+    {
+     "c": "高",
+     "p": "gāo",
+     "audio": "a0264.m4a"
+    },
+    {
+     "c": "着",
+     "p": "zhe",
+     "audio": "a0142.m4a"
+    },
+    {
+     "c": "瓜",
+     "p": "guā",
+     "audio": "a0078.m4a"
+    },
+    {
+     "c": "兔",
+     "p": "tù",
+     "audio": "a0250.m4a"
+    },
+    {
+     "c": "进",
+     "p": "jìn",
+     "audio": "a0263.m4a"
+    }
+   ]
+  },
+  "v2-u7-l5": {
+   "lessonId": "v2-u7-l5",
+   "title": "语文园地七",
+   "palette": "green",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "刷",
+     "p": "shuā",
+     "audio": "a0640.m4a"
+    },
+    {
+     "c": "梳",
+     "p": "shū",
+     "audio": "a0641.m4a"
+    },
+    {
+     "c": "巾",
+     "p": "jīn",
+     "audio": "a0642.m4a"
+    },
+    {
+     "c": "皂",
+     "p": "zào",
+     "audio": "a0643.m4a"
+    },
+    {
+     "c": "洗",
+     "p": "xǐ",
+     "audio": "a0644.m4a"
+    },
+    {
+     "c": "澡",
+     "p": "zǎo",
+     "audio": "a0645.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "巾",
+     "p": "jīn",
+     "audio": "a0642.m4a"
+    },
+    {
+     "c": "洗",
+     "p": "xǐ",
+     "audio": "a0644.m4a"
+    }
+   ]
+  },
+  "v2-u8-l1": {
+   "lessonId": "v2-u8-l1",
+   "title": "棉花姑娘",
+   "palette": "pink",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "棉",
+     "p": "mián",
+     "audio": "a0648.m4a"
+    },
+    {
+     "c": "姑",
+     "p": "gū",
+     "audio": "a0649.m4a"
+    },
+    {
+     "c": "娘",
+     "p": "niáng",
+     "audio": "a0650.m4a"
+    },
+    {
+     "c": "病",
+     "p": "bìng",
+     "audio": "a0651.m4a"
+    },
+    {
+     "c": "她",
+     "p": "tā",
+     "audio": "a0652.m4a"
+    },
+    {
+     "c": "治",
+     "p": "zhì",
+     "audio": "a0653.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "她",
+     "p": "tā",
+     "audio": "a0652.m4a"
+    },
+    {
+     "c": "干",
+     "p": "gàn",
+     "audio": "a0658.m4a"
+    },
+    {
+     "c": "空",
+     "p": "kōng",
+     "audio": "a0269.m4a"
+    },
+    {
+     "c": "还",
+     "p": "hái",
+     "audio": "a0414.m4a"
+    },
+    {
+     "c": "身",
+     "p": "shēn",
+     "audio": "a0508.m4a"
+    },
+    {
+     "c": "星",
+     "p": "xīng",
+     "audio": "a0068.m4a"
+    },
+    {
+     "c": "久",
+     "p": "jiǔ",
+     "audio": "a0274.m4a"
+    }
+   ]
+  },
+  "v2-u8-l2": {
+   "lessonId": "v2-u8-l2",
+   "title": "咕咚",
+   "palette": "autumn",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "咕",
+     "p": "gū",
+     "audio": "a0661.m4a"
+    },
+    {
+     "c": "咚",
+     "p": "dōng",
+     "audio": "a0662.m4a"
+    },
+    {
+     "c": "熟",
+     "p": "shú",
+     "audio": "a0663.m4a"
+    },
+    {
+     "c": "掉",
+     "p": "diào",
+     "audio": "a0664.m4a"
+    },
+    {
+     "c": "湖",
+     "p": "hú",
+     "audio": "a0665.m4a"
+    },
+    {
+     "c": "吓",
+     "p": "xià",
+     "audio": "a0666.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "吓",
+     "p": "xià",
+     "audio": "a0666.m4a"
+    },
+    {
+     "c": "象",
+     "p": "xiàng",
+     "audio": "a0669.m4a"
+    },
+    {
+     "c": "为",
+     "p": "wèi",
+     "audio": "a0621.m4a"
+    },
+    {
+     "c": "怕",
+     "p": "pà",
+     "audio": "a0319.m4a"
+    },
+    {
+     "c": "家",
+     "p": "jiā",
+     "audio": "a0125.m4a"
+    },
+    {
+     "c": "没",
+     "p": "méi",
+     "audio": "a0132.m4a"
+    },
+    {
+     "c": "到",
+     "p": "dào",
+     "audio": "a0233.m4a"
+    }
+   ]
+  },
+  "v2-u8-l3": {
+   "lessonId": "v2-u8-l3",
+   "title": "小壁虎借尾巴",
+   "palette": "night",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "壁",
+     "p": "bì",
+     "audio": "a0675.m4a"
+    },
+    {
+     "c": "借",
+     "p": "jiè",
+     "audio": "a0676.m4a"
+    },
+    {
+     "c": "咬",
+     "p": "yǎo",
+     "audio": "a0677.m4a"
+    },
+    {
+     "c": "难",
+     "p": "nán",
+     "audio": "a0678.m4a"
+    },
+    {
+     "c": "哪",
+     "p": "nǎ",
+     "audio": "a0672.m4a"
+    },
+    {
+     "c": "爬",
+     "p": "pá",
+     "audio": "a0679.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "赶",
+     "p": "gǎn",
+     "audio": "a0682.m4a"
+    },
+    {
+     "c": "过",
+     "p": "guò",
+     "audio": "a0684.m4a"
+    },
+    {
+     "c": "向",
+     "p": "xiàng",
+     "audio": "a0195.m4a"
+    },
+    {
+     "c": "边",
+     "p": "biān",
+     "audio": "a0314.m4a"
+    },
+    {
+     "c": "行",
+     "p": "xíng",
+     "audio": "a0095.m4a"
+    },
+    {
+     "c": "草",
+     "p": "cǎo",
+     "audio": "a0091.m4a"
+    },
+    {
+     "c": "找",
+     "p": "zhǎo",
+     "audio": "a0256.m4a"
+    }
+   ]
+  },
+  "v2-u8-l4": {
+   "lessonId": "v2-u8-l4",
+   "title": "语文园地八",
+   "palette": "winter",
+   "emojis": [
+    "📚",
+    "✨"
+   ],
+   "words": [
+    {
+     "c": "吵",
+     "p": "chǎo",
+     "audio": "a0687.m4a"
+    },
+    {
+     "c": "现",
+     "p": "xiàn",
+     "audio": "a0688.m4a"
+    },
+    {
+     "c": "顶",
+     "p": "dǐng",
+     "audio": "a0689.m4a"
+    },
+    {
+     "c": "胖",
+     "p": "pàng",
+     "audio": "a0690.m4a"
+    },
+    {
+     "c": "票",
+     "p": "piào",
+     "audio": "a0691.m4a"
+    },
+    {
+     "c": "户",
+     "p": "hù",
+     "audio": "a0692.m4a"
+    }
+   ],
+   "writeChars": [
+    {
+     "c": "户",
+     "p": "hù",
+     "audio": "a0692.m4a"
+    },
+    {
+     "c": "交",
+     "p": "jiāo",
+     "audio": "a0693.m4a"
+    },
+    {
+     "c": "父",
+     "p": "fù",
+     "audio": "a0694.m4a"
+    },
+    {
+     "c": "页",
+     "p": "yè",
+     "audio": "a0422.m4a"
+    }
+   ]
+  }
+ }
+}

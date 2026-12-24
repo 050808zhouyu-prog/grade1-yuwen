@@ -4,6 +4,9 @@ import mathData from '../data/mathvocab.json';
 import pinyinData from '../data/pinyin.json';
 import mathCardsData from '../data/mathcards.json';
 import blendData from '../data/blend.json';
+import scenesData from '../data/scenes.json';
+import JigsawBoard from './Jigsaw.jsx';
+import { drawScene, drawGlyph } from './jigsaw.js';
 import HanziWriter from 'hanzi-writer';
 
 /* ---------------- utils ---------------- */
@@ -35,6 +38,7 @@ function loadProgress() {
 function saveProgress(p) {
   try { localStorage.setItem(PKEY, JSON.stringify(p)); } catch {}
 }
+function hashStr(str) { let h = 0; for (const ch of String(str)) h = (h * 31 + ch.codePointAt(0)) >>> 0; return h || 1; }
 function dedupeChars(list) {
   const seen = new Set();
   return list.filter((x) => { if (seen.has(x.c)) return false; seen.add(x.c); return true; });
@@ -128,6 +132,7 @@ const MATH_GROUPS = mathData.groups.map((g) => ({
 }));
 const PINYIN_GROUPS = pinyinData.groups;
 const MATH_CARDS = mathCardsData.cards;
+const SCENES = scenesData.scenes;
 const BLEND_GROUPS = blendData.groups;
 const BLEND_BY_LESSON = blendData.byLesson;
 const INITIAL_POOL = ['b','p','m','f','d','t','n','l','g','k','h','j','q','x','zh','ch','sh','r','z','c','s','y','w'];
@@ -213,8 +218,8 @@ function Home({ progress, onOpenLesson, onOpenMath, onOpenPinyin, onOpenBlend, o
       <button className="blend-card" onPointerDown={onOpenBlend}>
         <span className="blend-card-icon">🧩</span>
         <span>
-          <strong>拼拼乐</strong>
-          <small>声母 + 韵母 + 声调，一步一步自己拼出音节</small>
+          <strong>拼读小火车</strong>
+          <small>拖动声母车厢、韵母车厢和声调帽，拼出音节</small>
         </span>
         <span className="chev">›</span>
       </button>
@@ -287,32 +292,41 @@ function LessonPage({ lesson, vol, nextLesson, progress, onBack, onOpenLesson, o
   const done = progress.done[lesson.id];
   const tabs = [
     { id: 'cards', label: '字卡' },
-    { id: 'listen', label: '听音找字' },
-    { id: 'match', label: '看字选拼音' },
-    ...(showBlend ? [{ id: 'blend', label: '拼一拼' }] : []),
+    { id: 'whack', label: '打地鼠' },
+    { id: 'puzzle', label: '拼图' },
+    ...(showBlend ? [{ id: 'blend', label: '小火车' }] : []),
     ...(hasWrite ? [{ id: 'write', label: '描红' }] : []),
+    { id: 'match', label: '选拼音' },
   ];
 
   return (
     <div className="page">
       <TopBar title={lesson.title} onBack={onBack} right={done ? <Stars n={done.stars} size="sm" /> : null} />
       <div className="sub-info">{lesson.unitName} · 认 {chars.filter(c=>c.read).length} 字 · 写 {writeChars.length} 字</div>
-      <div className="tabs">
+      <div className={`tabs ${tabs.length >= 5 ? 'dense' : ''}`}>
         {tabs.map((t) => (
           <button key={t.id} className={tab === t.id ? 'tab active' : 'tab'} onPointerDown={() => setTab(t.id)}>{t.label}</button>
         ))}
       </div>
-      {tab === 'cards' && <CardsTab chars={chars} onStart={() => setTab('listen')} />}
-      {tab === 'listen' && (
-        <FindGame
-          mode="listen"
+      {tab === 'cards' && <CardsTab chars={chars} onStart={() => setTab('whack')} />}
+      {tab === 'whack' && (
+        <WhackGame
           targets={chars}
           pool={chars.length >= 2 ? chars : vol.pool}
-          accent="pink"
-          prompt="听一听，点出这个字"
           onExit={() => setTab('cards')}
           nextLesson={nextLesson}
           onNext={(n) => onOpenLesson(n)}
+          onComplete={(s) => onComplete(lesson.id, s)}
+          onHatch={onHatch}
+        />
+      )}
+      {tab === 'puzzle' && (
+        <PuzzleTab
+          lesson={lesson}
+          scene={SCENES[lesson.id]}
+          nextLesson={nextLesson}
+          onNext={(n) => onOpenLesson(n)}
+          onExit={() => setTab('cards')}
           onComplete={(s) => onComplete(lesson.id, s)}
           onHatch={onHatch}
         />
@@ -332,9 +346,8 @@ function LessonPage({ lesson, vol, nextLesson, progress, onBack, onOpenLesson, o
         />
       )}
       {tab === 'blend' && (
-        <BlendGame
+        <TrainBlendGame
           items={blendItems}
-          title={lesson.title}
           onExit={() => setTab('cards')}
           nextLesson={nextLesson}
           onNext={(n) => onOpenLesson(n)}
@@ -690,6 +703,260 @@ function WriteTab({ lesson, writeChars, onComplete, onHatch, nextLesson, onNext 
   );
 }
 
+/* ---------------- Whack-a-mole game (真打地鼠) ---------------- */
+function WhackGame({ targets, pool, onExit, onComplete, onHatch, nextLesson, onNext }) {
+  const [rounds, setRounds] = useState(() => buildRounds(targets, 8, 'mixed'));
+  const [idx, setIdx] = useState(0);
+  const [slots, setSlots] = useState(Array(9).fill(null));
+  const [wrongIds, setWrongIds] = useState([]);
+  const [hitId, setHitId] = useState(null);
+  const [combo, setCombo] = useState(0);
+  const [bestCombo, setBestCombo] = useState(0);
+  const [firstTry, setFirstTry] = useState(true);
+  const [firstTryCorrect, setFirstTryCorrect] = useState(0);
+  const [correctRounds, setCorrectRounds] = useState(0);
+  const [finished, setFinished] = useState(false);
+  const [stars, setStars] = useState(0);
+  const [hatched, setHatched] = useState(null);
+  const [hammer, setHammer] = useState(null);
+  const solvedRef = useRef(false);
+  const containerRef = useRef(null);
+  const round = rounds[Math.min(idx, rounds.length - 1)];
+  const target = round?.t;
+  const sub = round?.sub || 'listen';
+  const options = useMemo(() => (target ? makeOptions(target, pool, sub) : []), [target, pool, sub]);
+  const keyOf = (x) => (sub === 'pinyin' ? x.p : x.c);
+
+  useEffect(() => {
+    if (finished || !target) return;
+    solvedRef.current = false;
+    setFirstTry(true);
+    setWrongIds([]); setHitId(null);
+    let alive = true;
+    const spawn = () => {
+      if (!alive || solvedRef.current) return;
+      const cells = shuffle([...Array(9).keys()]).slice(0, options.length);
+      const next = Array(9).fill(null);
+      options.forEach((o, i) => { next[cells[i]] = { ...o, key: keyOf(o), uid: `${idx}-${Date.now()}-${i}-${Math.random()}` }; });
+      setSlots(next);
+    };
+    spawn();
+    const iv = setInterval(spawn, 2400);
+    const auto = setTimeout(() => { if (sub !== 'pinyin') playAudio(target.audio); }, 320);
+    return () => { alive = false; clearInterval(iv); clearTimeout(auto); };
+  }, [idx, finished, target, sub, options]);
+
+  useEffect(() => () => {}, []);
+
+  const finish = (nf) => {
+    const ratio = nf / rounds.length;
+    const s = ratio >= 0.85 ? 3 : ratio >= 0.6 ? 2 : 1;
+    setStars(s); setFinished(true); tone('win');
+    const animal = onHatch ? onHatch() : null;
+    setHatched(animal);
+    setTimeout(() => playVoice('p6'), 250);
+    onComplete({ stars: s, total: rounds.length, firstTry: nf });
+  };
+
+  const whack = (e, slot) => {
+    if (!slot || solvedRef.current || finished) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    const hk = Date.now();
+    setHammer({ x: e.clientX - rect.left, y: e.clientY - rect.top, k: hk });
+    setTimeout(() => setHammer((h) => (h && h.k === hk ? null : h)), 420);
+    const correct = slot.key === keyOf(target);
+    if (correct) {
+      solvedRef.current = true;
+      setHitId(slot.uid);
+      tone('ok');
+      if (sub !== 'pinyin') playAudio(target.audio);
+      const newCombo = combo + 1;
+      setCombo(newCombo);
+      setBestCombo((b) => Math.max(b, newCombo));
+      if (newCombo >= 3 || (firstTry && Math.random() < 0.4)) playVoice(randomPraise());
+      const nf = firstTryCorrect + (firstTry ? 1 : 0);
+      setFirstTryCorrect(nf);
+      setCorrectRounds((n) => n + 1);
+      setTimeout(() => {
+        if (idx + 1 >= rounds.length) finish(nf);
+        else setIdx(idx + 1);
+      }, 720);
+    } else {
+      if (firstTry) { setFirstTry(false); setCombo(0); }
+      setWrongIds((w) => (w.includes(slot.uid) ? w : [...w, slot.uid]));
+      tone('no');
+      setTimeout(() => setWrongIds((w) => w.filter((x) => x !== slot.uid)), 520);
+    }
+  };
+
+  const restart = () => {
+    setRounds(buildRounds(targets, 8, 'mixed'));
+    setIdx(0); setSlots(Array(9).fill(null)); setWrongIds([]); setHitId(null);
+    setCombo(0); setBestCombo(0); setFirstTry(true); setFirstTryCorrect(0); setCorrectRounds(0);
+    setFinished(false); setHatched(null);
+  };
+
+  if (finished) {
+    return (
+      <GameResult
+        stars={stars}
+        animal={hatched}
+        emoji="🐹"
+        title="地鼠大作战通关！"
+        line={`一次敲对 ${firstTryCorrect} / ${rounds.length} 只 · 最高连击 x${bestCombo}`}
+        actions={
+          <>
+            <button className="btn secondary" onPointerDown={restart}>再玩一次</button>
+            {nextLesson && <button className="btn primary" onPointerDown={() => onNext(nextLesson)}>下一关 →</button>}
+            <button className="btn ghost" onPointerDown={onExit}>返回</button>
+          </>
+        }
+      />
+    );
+  }
+
+  return (
+    <div className="game whack-game" ref={containerRef}>
+      <div className="game-top">
+        <button className="small-ghost" onPointerDown={onExit}>← 返回</button>
+        <EggProgress done={correctRounds} total={rounds.length} />
+        <span className="round-num">{idx + 1}/{rounds.length}</span>
+      </div>
+      <p className="prompt">{sub === 'pinyin' ? '看汉字，敲对拼音的地鼠！' : '听一听，敲对字的地鼠！'}</p>
+      {sub === 'pinyin' ? (
+        <button className="big-char-box" onPointerDown={() => playAudio(target.audio)}>
+          <span className="big-char">{target.c}</span>
+          <span className="tap-tip">点一点听读音</span>
+        </button>
+      ) : (
+        <button className="speaker-btn" onPointerDown={() => playAudio(target.audio)}>
+          <span className="speaker-emoji">🔊</span>
+          <span>再听一遍</span>
+        </button>
+      )}
+      {combo >= 2 && <div className="combo-badge">🔥 连击 x{combo}</div>}
+      <div className="whack-grid">
+        {slots.map((slot, i) => (
+          <div key={i} className="hole">
+            {slot ? (
+              <button
+                key={slot.uid}
+                className={`mole2 ${hitId === slot.uid ? 'bonked' : ''} ${wrongIds.includes(slot.uid) ? 'bad' : ''}`}
+                onPointerDown={(e) => whack(e, slot)}
+              >
+                <span className="mole2-emoji">{hitId === slot.uid ? '😵' : '🐹'}</span>
+                <span className={`mole2-text ${sub === 'pinyin' || /^[a-zA-Züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/.test(slot.key) ? 'py' : ''}`}>
+                  {slot.key}
+                </span>
+              </button>
+            ) : null}
+            <div className="hole-dirt" />
+          </div>
+        ))}
+      </div>
+      {hammer && <span key={hammer.k} className="hammer" style={{ left: hammer.x, top: hammer.y }}>🔨</span>}
+      <p className="hint small">地鼠会冒出来又缩回去，看准了再敲 · 敲错会扣连击</p>
+    </div>
+  );
+}
+
+/* ---------------- Jigsaw puzzle tab (图片拼图 + 字形拼图) ---------------- */
+function PuzzleTab({ lesson, scene, nextLesson, onNext, onExit, onComplete, onHatch }) {
+  const sc = useMemo(() => {
+    if (scene) return scene;
+    return {
+      title: lesson.title,
+      palette: 'sky',
+      emojis: ['📚', '✨'],
+      words: lesson.chars.slice(0, 6).map((c) => ({ c: c.c, p: c.p, audio: c.audio })),
+      writeChars: lesson.chars.filter((c) => c.write).map((c) => ({ c: c.c, p: c.p, audio: c.audio })),
+    };
+  }, [lesson, scene]);
+  const [ptype, setPtype] = useState('scene');
+  const glyphs = sc.writeChars && sc.writeChars.length ? sc.writeChars : lesson.chars.slice(0, 1).map((c) => ({ c: c.c, p: c.p, audio: c.audio }));
+  const [gIdx, setGIdx] = useState(0);
+  const [seed, setSeed] = useState(() => hashStr(lesson.id) % 100000 + 1);
+  const [done, setDone] = useState(false);
+  const [hatched, setHatched] = useState(null);
+  const [toast, setToast] = useState(null);
+  const glyph = glyphs[Math.min(gIdx, glyphs.length - 1)] || { c: lesson.chars[0]?.c || '字', p: '' };
+  const isSix = ptype === 'scene' && lesson.unit >= 5 && (sc.words ? sc.words.length : 0) >= 6;
+  const cols = ptype === 'scene' && isSix ? 3 : 2;
+  const rows = 2;
+  const draw = useCallback((canvas) => {
+    if (ptype === 'scene') drawScene(canvas, sc);
+    else drawGlyph(canvas, glyph.c, glyph.p);
+  }, [ptype, sc, glyph]);
+  const drawKey = `${lesson.id}-${ptype}-${glyph.c}-${seed}`;
+
+  const handleSnap = (i) => {
+    tone('ok');
+    const w = sc.words && sc.words.length ? sc.words[i % sc.words.length] : lesson.chars[i % lesson.chars.length];
+    if (w) {
+      playAudio(w.audio);
+      setToast(`${w.c}  ${w.p}`);
+      setTimeout(() => setToast(null), 950);
+    }
+  };
+
+  const handleComplete = () => {
+    setDone(true); tone('win');
+    const animal = onHatch ? onHatch() : null;
+    setHatched(animal);
+    setTimeout(() => playVoice('p6'), 220);
+    onComplete({ stars: 3, total: cols * rows, firstTry: cols * rows });
+  };
+
+  const restart = () => { setDone(false); setSeed((s) => s + 1); setHatched(null); };
+
+  if (done) {
+    return (
+      <GameResult
+        stars={3}
+        animal={hatched}
+        emoji="🧩"
+        title="拼图完成！"
+        line={`拼好了 ${cols * rows} 块拼图`}
+        actions={
+          <>
+            <button className="btn secondary" onPointerDown={restart}>再拼一次</button>
+            {nextLesson && <button className="btn primary" onPointerDown={() => onNext(nextLesson)}>下一关 →</button>}
+            <button className="btn ghost" onPointerDown={onExit}>返回本课</button>
+          </>
+        }
+      />
+    );
+  }
+
+  return (
+    <div className="puzzle-tab">
+      <div className="tabs small-tabs">
+        <button className={ptype === 'scene' ? 'tab active' : 'tab'} onPointerDown={() => setPtype('scene')}>图片拼图</button>
+        <button className={ptype === 'glyph' ? 'tab active' : 'tab'} onPointerDown={() => setPtype('glyph')}>字形拼图</button>
+      </div>
+      {ptype === 'glyph' && glyphs.length > 1 && (
+        <div className="glyph-chips">
+          {glyphs.map((g, i) => (
+            <button key={g.c} className={i === gIdx ? 'chip active' : 'chip'} onPointerDown={() => setGIdx(i)}>{g.c}</button>
+          ))}
+        </div>
+      )}
+      <p className="hint">把下面的拼图块拖进上面的拼板，靠近就自动吸附</p>
+      <JigsawBoard
+        key={drawKey}
+        draw={draw}
+        drawKey={drawKey}
+        cols={cols}
+        rows={rows}
+        seed={seed + cols * 7}
+        onSnap={handleSnap}
+        onComplete={handleComplete}
+      />
+      {toast && <div className="puzzle-toast">{toast}</div>}
+    </div>
+  );
+}
+
 /* ---------------- Blend game (拼读) ---------------- */
 function finalDisplay(it) { return (it.medial || '') + it.final; }
 
@@ -708,7 +975,7 @@ function buildBlendRounds(items, n = 6) {
   return out;
 }
 
-function BlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
+function TrainBlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
   const [rounds, setRounds] = useState(() => buildBlendRounds(items, 6));
   const [idx, setIdx] = useState(0);
   const [step, setStep] = useState(0);
@@ -719,6 +986,9 @@ function BlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
   const [finished, setFinished] = useState(false);
   const [stars, setStars] = useState(0);
   const [hatched, setHatched] = useState(null);
+  const [drag, setDrag] = useState(null);
+  const dragRef = useRef(null);
+  const slotRefs = useRef([]);
   const cur = rounds[Math.min(idx, rounds.length - 1)];
   const it = cur?.item;
 
@@ -772,10 +1042,51 @@ function BlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
     setTimeout(() => { playAudio(it.charAudio); playVoice(randomPraise()); }, 220 + seq.length * 520 + 140);
   };
 
+  const startDrag = (e, kind, value, key, label) => {
+    if (wrong.includes(key)) return;
+    e.preventDefault();
+    const d = { kind, value, key, label, x: e.clientX, y: e.clientY };
+    dragRef.current = d;
+    setDrag(d);
+  };
+
+  useEffect(() => {
+    if (!drag) return;
+    const onMove = (e) => {
+      if (!dragRef.current) return;
+      const d = { ...dragRef.current, x: e.clientX, y: e.clientY };
+      dragRef.current = d;
+      setDrag(d);
+    };
+    const onUp = (e) => {
+      const d = dragRef.current;
+      dragRef.current = null;
+      setDrag(null);
+      if (!d) return;
+      const el = slotRefs.current[d.kind];
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const pad = 26;
+      const inside = e.clientX >= r.left - pad && e.clientX <= r.right + pad && e.clientY >= r.top - pad && e.clientY <= r.bottom + pad;
+      if (!inside) return;
+      if (d.kind === 0) pickInitial(d.value);
+      else if (d.kind === 1) pickFinal(d.value);
+      else pickTone(d.value);
+    };
+    window.addEventListener('pointermove', onMove, { passive: false });
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointercancel', onUp);
+    return () => {
+      window.removeEventListener('pointermove', onMove);
+      window.removeEventListener('pointerup', onUp);
+      window.removeEventListener('pointercancel', onUp);
+    };
+  }, [drag !== null, step, idx]);
+
   const restart = () => {
     setRounds(buildBlendRounds(items, 6));
     setIdx(0); setStep(0); setChosen({ initial: null, final: null, tone: null });
-    setWrong([]); setMistakes(0); setFinished(false); setHatched(null);
+    setWrong([]); setMistakes(0); setFinished(false); setHatched(null); setDrag(null); dragRef.current = null;
   };
 
   const nextRound = () => {
@@ -797,8 +1108,8 @@ function BlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
       <GameResult
         stars={stars}
         animal={hatched}
-        emoji="🧩"
-        title="拼读小能手！"
+        emoji="🚂"
+        title="拼读小火车通关！"
         line={`拼出了 ${rounds.length} 个音节 · 拼错 ${mistakes} 次`}
         actions={
           <>
@@ -811,95 +1122,92 @@ function BlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
     );
   }
 
-  const jqXU = ['j','q','x'].includes(it.initial) && finalDisplay(it).startsWith('ü');
+  const jqXU = ['j', 'q', 'x'].includes(it.initial) && finalDisplay(it).startsWith('ü');
   const finalShown = chosen.tone ? it.tones[chosen.tone - 1] : null;
 
+  const renderTray = () => {
+    if (step === 0) {
+      return cur.ivals.map((v) => {
+        const k = 'i_' + v;
+        return (
+          <button key={k} className={`tile tile-letter ${shake === k ? 'shake' : ''} ${wrong.includes(k) ? 'wrong' : ''}`}
+            onPointerDown={(e) => startDrag(e, 0, v, k, v)}>{v}</button>
+        );
+      });
+    }
+    if (step === 1) {
+      return cur.fvals.map((v) => {
+        const k = 'f_' + v;
+        return (
+          <button key={k} className={`tile tile-letter ${shake === k ? 'shake' : ''} ${wrong.includes(k) ? 'wrong' : ''}`}
+            onPointerDown={(e) => startDrag(e, 1, v, k, v)}>{v}</button>
+        );
+      });
+    }
+    return it.tones.map((tv, i) => {
+      const t = i + 1;
+      const k = 't_' + t;
+      return (
+        <button key={k} className={`tile tile-tone ${shake === k ? 'shake' : ''} ${wrong.includes(k) ? 'wrong' : ''}`}
+          onPointerDown={(e) => startDrag(e, 2, t, k, tv)}>
+          <span className="tone-mark">{tv}</span>
+          <span className="tone-name">{['一声', '二声', '三声', '四声'][i]}</span>
+        </button>
+      );
+    });
+  };
+
   return (
-    <div className={`game blend-game ${step === 3 ? 'solved' : ''}`}>
+    <div className="game train-game">
       <div className="game-top">
         <button className="small-ghost" onPointerDown={onExit}>← 返回</button>
         <EggProgress done={idx + (step === 3 ? 1 : 0)} total={rounds.length} />
         <span className="round-num">{idx + 1}/{rounds.length}</span>
       </div>
-      <p className="prompt">听一听，拼一拼</p>
-      <button className="blend-target" onPointerDown={() => playAudio(it.charAudio)}>
+      <p className="prompt">拖动车厢，拼出音节</p>
+      <button className="train-target" onPointerDown={() => playAudio(it.charAudio)}>
         <span className="blend-char">{it.c}</span>
         <span className="tap-tip">🔊 点一点听读音</span>
       </button>
 
-      <div className="blend-slots">
-        <button className={`bslot ${chosen.initial ? 'filled' : ''} ${step === 0 ? 'active' : ''}`} onPointerDown={() => chosen.initial && playAudio(it.initialAudio)}>
-          <span className="bslot-label">声母</span>
-          <span className="bslot-val">{chosen.initial || '?'}</span>
-        </button>
-        <span className="bsign">+</span>
-        <button className={`bslot ${chosen.final ? 'filled' : ''} ${step === 1 ? 'active' : ''}`} onPointerDown={() => chosen.final && playAudio(it.medialAudio || it.finalAudio)}>
-          <span className="bslot-label">韵母</span>
-          <span className="bslot-val">{chosen.final || '?'}</span>
-        </button>
-        <span className="bsign">+</span>
-        <button className={`bslot ${chosen.tone ? 'filled' : ''} ${step === 2 ? 'active' : ''}`} onPointerDown={() => chosen.tone && playAudio(it.finalAudio)}>
-          <span className="bslot-label">声调</span>
-          <span className="bslot-val">{finalShown || '?'}</span>
-        </button>
-        <span className="bsign">=</span>
-        <div className={`bslot bresult ${step === 3 ? 'filled pop' : ''}`}>
-          <span className="bslot-label">音节</span>
-          <span className="bslot-val">{step === 3 ? it.p : '?'}</span>
+      <div className="train-track">
+        <div className="locomotive">🚂</div>
+        <div
+          ref={(el) => { slotRefs.current[0] = el; }}
+          className={`wagon-slot ${step === 0 ? 'active' : ''} ${chosen.initial ? 'filled' : ''}`}
+          onPointerDown={() => chosen.initial && playAudio(it.initialAudio)}
+        >
+          <span className="wagon-label">声母车厢</span>
+          <span className="wagon-val">{chosen.initial || '?'}</span>
+        </div>
+        <div
+          ref={(el) => { slotRefs.current[1] = el; }}
+          className={`wagon-slot ${step === 1 ? 'active' : ''} ${chosen.final ? 'filled' : ''}`}
+          onPointerDown={() => chosen.final && playAudio(it.medialAudio || it.finalAudio)}
+        >
+          <span className="wagon-label">韵母车厢</span>
+          <span className="wagon-val">{chosen.final || '?'}</span>
+        </div>
+        <div
+          ref={(el) => { slotRefs.current[2] = el; }}
+          className={`hat-slot ${step === 2 ? 'active' : ''} ${chosen.tone ? 'filled' : ''}`}
+          onPointerDown={() => chosen.tone && playAudio(it.finalAudio)}
+        >
+          <span className="wagon-label">声调帽</span>
+          <span className="wagon-val">{finalShown || '?'}</span>
+        </div>
+        <div className={`syllable-card ${step === 3 ? 'filled pop' : ''}`}>
+          <span className="wagon-label">音节</span>
+          <span className="wagon-val">{step === 3 ? it.p : '?'}</span>
         </div>
       </div>
 
-      {step === 0 && (
-        <div className="step-block">
-          <p className="step-prompt">第一步：找出声母</p>
-          <div className="tile-grid">
-            {cur.ivals.map((v) => {
-              const k = 'i_' + v;
-              const dead = wrong.includes(k);
-              return (
-                <button key={k} className={`tile tile-letter ${shake === k ? 'shake' : ''} ${dead ? 'wrong' : ''}`} disabled={dead} onPointerDown={() => pickInitial(v)}>{v}</button>
-              );
-            })}
-          </div>
-        </div>
-      )}
+      <p className="step-prompt">
+        {step === 0 ? '第一步：把声母车厢拖到火车头后面' : step === 1 ? '第二步：把韵母车厢拖过来拼上' : step === 2 ? '第三步：给音节戴上声调帽' : '拼好啦！跟着读一遍'}
+      </p>
+      {step === 1 && jqXU && <p className="hint small">ü 碰到 j q x，两点要去掉，写成 u</p>}
 
-      {step === 1 && (
-        <div className="step-block">
-          <p className="step-prompt">第二步：找出韵母</p>
-          {jqXU && <p className="hint small">ü 碰到 j q x，两点要去掉，写成 u</p>}
-          <div className="tile-grid">
-            {cur.fvals.map((v) => {
-              const k = 'f_' + v;
-              const dead = wrong.includes(k);
-              return (
-                <button key={k} className={`tile tile-letter ${shake === k ? 'shake' : ''} ${dead ? 'wrong' : ''}`} disabled={dead} onPointerDown={() => pickFinal(v)}>{v}</button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
-      {step === 2 && (
-        <div className="step-block">
-          <p className="step-prompt">第三步：选声调</p>
-          <div className="tone-grid">
-            {it.tones.map((tv, i) => {
-              const t = i + 1;
-              const k = 't_' + t;
-              const dead = wrong.includes(k);
-              return (
-                <button key={k} className={`tile tile-tone ${shake === k ? 'shake' : ''} ${dead ? 'wrong' : ''}`} disabled={dead} onPointerDown={() => pickTone(t)}>
-                  <span className="tone-mark">{tv}</span>
-                  <span className="tone-name">{['一声', '二声', '三声', '四声'][i]}</span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
-      {step === 3 && (
+      {step === 3 ? (
         <div className="blend-done">
           <div className="blend-formula">
             <span>{it.initial}</span>
@@ -909,10 +1217,15 @@ function BlendGame({ items, onExit, onComplete, onHatch, nextLesson, onNext }) {
             <b>{it.p}</b>
           </div>
           <p className="hint">跟着大声拼一遍：{it.initial} — {finalDisplay(it)} — {it.p}</p>
-          <button className="cta" onPointerDown={nextRound}>{idx + 1 >= rounds.length ? '完成，孵化！' : '下一个字 →'}</button>
+          <button className="cta" onPointerDown={nextRound}>{idx + 1 >= rounds.length ? '完成，孵化！' : '下一节车厢 →'}</button>
         </div>
+      ) : (
+        <div className="tile-grid tray">{renderTray()}</div>
       )}
-      <p className="hint small">{step === 0 ? '先听清楚这个字，再找出它的声母' : step === 1 ? '声母和韵母碰一碰，就拼成音节' : step === 2 ? '最后一步：给它戴上声调帽子' : '拼对啦！'}</p>
+
+      {drag && (
+        <div className="drag-ghost" style={{ left: drag.x, top: drag.y }}>{drag.label}</div>
+      )}
     </div>
   );
 }
@@ -924,15 +1237,15 @@ function BlendPage({ initialGroup, onBack, onHatch, onComplete }) {
   if (playing) {
     return (
       <div className="page">
-        <TopBar title={`拼拼乐 · ${group.name}`} onBack={() => setPlaying(false)} />
-        <BlendGame items={group.items} onExit={() => setPlaying(false)} onComplete={onComplete || (() => {})} onHatch={onHatch} />
+        <TopBar title={`拼读小火车 · ${group.name}`} onBack={() => setPlaying(false)} />
+        <TrainBlendGame items={group.items} onExit={() => setPlaying(false)} onComplete={onComplete || (() => {})} onHatch={onHatch} />
       </div>
     );
   }
   return (
     <div className="page">
-      <TopBar title="拼拼乐" onBack={onBack} />
-      <p className="hint">声母 + 韵母 + 声调，一步一步拼出音节</p>
+      <TopBar title="拼读小火车" onBack={onBack} />
+      <p className="hint">拖动声母车厢、韵母车厢和声调帽，一步一步拼出音节</p>
       <div className="tabs scroll">
         {BLEND_GROUPS.map((g) => (
           <button key={g.id} className={g.id === gid ? 'tab active' : 'tab'} onPointerDown={() => setGid(g.id)}>{g.name}</button>
@@ -947,9 +1260,9 @@ function BlendPage({ initialGroup, onBack, onHatch, onComplete }) {
         ))}
       </div>
       <div className="cta-wrap">
-        <button className="cta orange" onPointerDown={() => setPlaying(true)}>▶ 开始拼一拼</button>
+        <button className="cta orange" onPointerDown={() => setPlaying(true)}>▶ 开动小火车</button>
       </div>
-      <p className="hint small">点字听读音。开始后先找声母 → 再找韵母 → 最后选声调，边拼边听每一步</p>
+      <p className="hint small">点字听读音。开始后按顺序拖：声母车厢 → 韵母车厢 → 声调帽，每一步都会读出声音</p>
     </div>
   );
 }
