@@ -1,0 +1,3927 @@
+[
+ {
+  "key": "天|tiān",
+  "text": "天，天",
+  "file": "a0000.m4a"
+ },
+ {
+  "key": "地|dì",
+  "text": "地，地",
+  "file": "a0001.m4a"
+ },
+ {
+  "key": "人|rén",
+  "text": "人，人",
+  "file": "a0002.m4a"
+ },
+ {
+  "key": "你|nǐ",
+  "text": "你，你",
+  "file": "a0003.m4a"
+ },
+ {
+  "key": "我|wǒ",
+  "text": "我，我",
+  "file": "a0004.m4a"
+ },
+ {
+  "key": "他|tā",
+  "text": "他，他",
+  "file": "a0005.m4a"
+ },
+ {
+  "key": "一|yī",
+  "text": "一，一",
+  "file": "a0006.m4a"
+ },
+ {
+  "key": "二|èr",
+  "text": "二，二",
+  "file": "a0007.m4a"
+ },
+ {
+  "key": "三|sān",
+  "text": "三，三",
+  "file": "a0008.m4a"
+ },
+ {
+  "key": "四|sì",
+  "text": "四，四",
+  "file": "a0009.m4a"
+ },
+ {
+  "key": "五|wǔ",
+  "text": "五，五",
+  "file": "a0010.m4a"
+ },
+ {
+  "key": "上|shàng",
+  "text": "上，上",
+  "file": "a0011.m4a"
+ },
+ {
+  "key": "下|xià",
+  "text": "下，下",
+  "file": "a0012.m4a"
+ },
+ {
+  "key": "口|kǒu",
+  "text": "口，口",
+  "file": "a0013.m4a"
+ },
+ {
+  "key": "耳|ěr",
+  "text": "耳，耳",
+  "file": "a0014.m4a"
+ },
+ {
+  "key": "目|mù",
+  "text": "目，目",
+  "file": "a0015.m4a"
+ },
+ {
+  "key": "手|shǒu",
+  "text": "手，手",
+  "file": "a0016.m4a"
+ },
+ {
+  "key": "足|zú",
+  "text": "足，足",
+  "file": "a0017.m4a"
+ },
+ {
+  "key": "站|zhàn",
+  "text": "站，站",
+  "file": "a0018.m4a"
+ },
+ {
+  "key": "坐|zuò",
+  "text": "坐，坐",
+  "file": "a0019.m4a"
+ },
+ {
+  "key": "日|rì",
+  "text": "日，日",
+  "file": "a0020.m4a"
+ },
+ {
+  "key": "月|yuè",
+  "text": "月，月",
+  "file": "a0021.m4a"
+ },
+ {
+  "key": "山|shān",
+  "text": "山，山",
+  "file": "a0022.m4a"
+ },
+ {
+  "key": "川|chuān",
+  "text": "川，川",
+  "file": "a0023.m4a"
+ },
+ {
+  "key": "水|shuǐ",
+  "text": "水，水",
+  "file": "a0024.m4a"
+ },
+ {
+  "key": "火|huǒ",
+  "text": "火，火",
+  "file": "a0025.m4a"
+ },
+ {
+  "key": "田|tián",
+  "text": "田，田",
+  "file": "a0026.m4a"
+ },
+ {
+  "key": "禾|hé",
+  "text": "禾，禾",
+  "file": "a0027.m4a"
+ },
+ {
+  "key": "六|liù",
+  "text": "六，六",
+  "file": "a0028.m4a"
+ },
+ {
+  "key": "七|qī",
+  "text": "七，七",
+  "file": "a0029.m4a"
+ },
+ {
+  "key": "八|bā",
+  "text": "八，八",
+  "file": "a0030.m4a"
+ },
+ {
+  "key": "九|jiǔ",
+  "text": "九，九",
+  "file": "a0031.m4a"
+ },
+ {
+  "key": "十|shí",
+  "text": "十，十",
+  "file": "a0032.m4a"
+ },
+ {
+  "key": "爸|bà",
+  "text": "爸，爸",
+  "file": "a0033.m4a"
+ },
+ {
+  "key": "妈|mā",
+  "text": "妈，妈",
+  "file": "a0034.m4a"
+ },
+ {
+  "key": "大|dà",
+  "text": "大，大",
+  "file": "a0035.m4a"
+ },
+ {
+  "key": "马|mǎ",
+  "text": "马，马",
+  "file": "a0036.m4a"
+ },
+ {
+  "key": "路|lù",
+  "text": "路，路",
+  "file": "a0037.m4a"
+ },
+ {
+  "key": "土|tǔ",
+  "text": "土，土",
+  "file": "a0038.m4a"
+ },
+ {
+  "key": "本|běn",
+  "text": "本，本",
+  "file": "a0039.m4a"
+ },
+ {
+  "key": "学|xué",
+  "text": "学，学",
+  "file": "a0040.m4a"
+ },
+ {
+  "key": "校|xiào",
+  "text": "校，校",
+  "file": "a0041.m4a"
+ },
+ {
+  "key": "班|bān",
+  "text": "班，班",
+  "file": "a0042.m4a"
+ },
+ {
+  "key": "级|jí",
+  "text": "级，级",
+  "file": "a0043.m4a"
+ },
+ {
+  "key": "姓|xìng",
+  "text": "姓，姓",
+  "file": "a0044.m4a"
+ },
+ {
+  "key": "名|míng",
+  "text": "名，名",
+  "file": "a0045.m4a"
+ },
+ {
+  "key": "王|wáng",
+  "text": "王，王",
+  "file": "a0046.m4a"
+ },
+ {
+  "key": "哥|gē",
+  "text": "哥，哥",
+  "file": "a0047.m4a"
+ },
+ {
+  "key": "弟|dì",
+  "text": "弟，弟",
+  "file": "a0048.m4a"
+ },
+ {
+  "key": "画|huà",
+  "text": "画，画",
+  "file": "a0049.m4a"
+ },
+ {
+  "key": "花|huā",
+  "text": "花，花",
+  "file": "a0050.m4a"
+ },
+ {
+  "key": "打|dǎ",
+  "text": "打，打",
+  "file": "a0051.m4a"
+ },
+ {
+  "key": "棋|qí",
+  "text": "棋，棋",
+  "file": "a0052.m4a"
+ },
+ {
+  "key": "积|jī",
+  "text": "积，积",
+  "file": "a0053.m4a"
+ },
+ {
+  "key": "木|mù",
+  "text": "木，木",
+  "file": "a0054.m4a"
+ },
+ {
+  "key": "字|zì",
+  "text": "字，字",
+  "file": "a0055.m4a"
+ },
+ {
+  "key": "词|cí",
+  "text": "词，词",
+  "file": "a0056.m4a"
+ },
+ {
+  "key": "句|jù",
+  "text": "句，句",
+  "file": "a0057.m4a"
+ },
+ {
+  "key": "子|zǐ",
+  "text": "子，子",
+  "file": "a0058.m4a"
+ },
+ {
+  "key": "桌|zhuō",
+  "text": "桌，桌",
+  "file": "a0059.m4a"
+ },
+ {
+  "key": "纸|zhǐ",
+  "text": "纸，纸",
+  "file": "a0060.m4a"
+ },
+ {
+  "key": "读|dú",
+  "text": "读，读",
+  "file": "a0061.m4a"
+ },
+ {
+  "key": "书|shū",
+  "text": "书，书",
+  "file": "a0062.m4a"
+ },
+ {
+  "key": "鱼|yú",
+  "text": "鱼，鱼",
+  "file": "a0063.m4a"
+ },
+ {
+  "key": "鸭|yā",
+  "text": "鸭，鸭",
+  "file": "a0064.m4a"
+ },
+ {
+  "key": "乌|wū",
+  "text": "乌，乌",
+  "file": "a0065.m4a"
+ },
+ {
+  "key": "鸦|yā",
+  "text": "鸦，鸦",
+  "file": "a0066.m4a"
+ },
+ {
+  "key": "午|wǔ",
+  "text": "午，午",
+  "file": "a0067.m4a"
+ },
+ {
+  "key": "星|xīng",
+  "text": "星，星",
+  "file": "a0068.m4a"
+ },
+ {
+  "key": "期|qī",
+  "text": "期，期",
+  "file": "a0069.m4a"
+ },
+ {
+  "key": "语|yǔ",
+  "text": "语，语",
+  "file": "a0070.m4a"
+ },
+ {
+  "key": "文|wén",
+  "text": "文，文",
+  "file": "a0071.m4a"
+ },
+ {
+  "key": "数|shù",
+  "text": "数，数",
+  "file": "a0072.m4a"
+ },
+ {
+  "key": "写|xiě",
+  "text": "写，写",
+  "file": "a0073.m4a"
+ },
+ {
+  "key": "会|huì",
+  "text": "会，会",
+  "file": "a0074.m4a"
+ },
+ {
+  "key": "白|bái",
+  "text": "白，白",
+  "file": "a0075.m4a"
+ },
+ {
+  "key": "菜|cài",
+  "text": "菜，菜",
+  "file": "a0076.m4a"
+ },
+ {
+  "key": "西|xī",
+  "text": "西，西",
+  "file": "a0077.m4a"
+ },
+ {
+  "key": "瓜|guā",
+  "text": "瓜，瓜",
+  "file": "a0078.m4a"
+ },
+ {
+  "key": "果|guǒ",
+  "text": "果，果",
+  "file": "a0079.m4a"
+ },
+ {
+  "key": "小|xiǎo",
+  "text": "小，小",
+  "file": "a0080.m4a"
+ },
+ {
+  "key": "桥|qiáo",
+  "text": "桥，桥",
+  "file": "a0081.m4a"
+ },
+ {
+  "key": "流|liú",
+  "text": "流，流",
+  "file": "a0082.m4a"
+ },
+ {
+  "key": "柳|liǔ",
+  "text": "柳，柳",
+  "file": "a0083.m4a"
+ },
+ {
+  "key": "开|kāi",
+  "text": "开，开",
+  "file": "a0084.m4a"
+ },
+ {
+  "key": "雪|xuě",
+  "text": "雪，雪",
+  "file": "a0085.m4a"
+ },
+ {
+  "key": "夜|yè",
+  "text": "夜，夜",
+  "file": "a0086.m4a"
+ },
+ {
+  "key": "色|sè",
+  "text": "色，色",
+  "file": "a0087.m4a"
+ },
+ {
+  "key": "美|měi",
+  "text": "美，美",
+  "file": "a0088.m4a"
+ },
+ {
+  "key": "蓝|lán",
+  "text": "蓝，蓝",
+  "file": "a0089.m4a"
+ },
+ {
+  "key": "云|yún",
+  "text": "云，云",
+  "file": "a0090.m4a"
+ },
+ {
+  "key": "草|cǎo",
+  "text": "草，草",
+  "file": "a0091.m4a"
+ },
+ {
+  "key": "原|yuán",
+  "text": "原，原",
+  "file": "a0092.m4a"
+ },
+ {
+  "key": "冰|bīng",
+  "text": "冰，冰",
+  "file": "a0093.m4a"
+ },
+ {
+  "key": "自|zì",
+  "text": "自，自",
+  "file": "a0094.m4a"
+ },
+ {
+  "key": "行|xíng",
+  "text": "行，行",
+  "file": "a0095.m4a"
+ },
+ {
+  "key": "车|chē",
+  "text": "车，车",
+  "file": "a0096.m4a"
+ },
+ {
+  "key": "晚|wǎn",
+  "text": "晚，晚",
+  "file": "a0097.m4a"
+ },
+ {
+  "key": "昨|zuó",
+  "text": "昨，昨",
+  "file": "a0098.m4a"
+ },
+ {
+  "key": "今|jīn",
+  "text": "今，今",
+  "file": "a0099.m4a"
+ },
+ {
+  "key": "明|míng",
+  "text": "明，明",
+  "file": "a0100.m4a"
+ },
+ {
+  "key": "个|gè",
+  "text": "个，个",
+  "file": "a0101.m4a"
+ },
+ {
+  "key": "这|zhè",
+  "text": "这，这",
+  "file": "a0102.m4a"
+ },
+ {
+  "key": "去|qù",
+  "text": "去，去",
+  "file": "a0103.m4a"
+ },
+ {
+  "key": "年|nián",
+  "text": "年，年",
+  "file": "a0104.m4a"
+ },
+ {
+  "key": "秋|qiū",
+  "text": "秋，秋",
+  "file": "a0105.m4a"
+ },
+ {
+  "key": "气|qì",
+  "text": "气，气",
+  "file": "a0106.m4a"
+ },
+ {
+  "key": "了|le",
+  "text": "了，好了的了",
+  "file": "a0107.m4a"
+ },
+ {
+  "key": "树|shù",
+  "text": "树，树",
+  "file": "a0108.m4a"
+ },
+ {
+  "key": "叶|yè",
+  "text": "叶，叶",
+  "file": "a0109.m4a"
+ },
+ {
+  "key": "黄|huáng",
+  "text": "黄，黄",
+  "file": "a0110.m4a"
+ },
+ {
+  "key": "片|piàn",
+  "text": "片，片",
+  "file": "a0111.m4a"
+ },
+ {
+  "key": "从|cóng",
+  "text": "从，从",
+  "file": "a0112.m4a"
+ },
+ {
+  "key": "来|lái",
+  "text": "来，来",
+  "file": "a0113.m4a"
+ },
+ {
+  "key": "飞|fēi",
+  "text": "飞，飞",
+  "file": "a0114.m4a"
+ },
+ {
+  "key": "江|jiāng",
+  "text": "江，江",
+  "file": "a0115.m4a"
+ },
+ {
+  "key": "南|nán",
+  "text": "南，南",
+  "file": "a0116.m4a"
+ },
+ {
+  "key": "可|kě",
+  "text": "可，可",
+  "file": "a0117.m4a"
+ },
+ {
+  "key": "采|cǎi",
+  "text": "采，采",
+  "file": "a0118.m4a"
+ },
+ {
+  "key": "莲|lián",
+  "text": "莲，莲",
+  "file": "a0119.m4a"
+ },
+ {
+  "key": "戏|xì",
+  "text": "戏，戏",
+  "file": "a0120.m4a"
+ },
+ {
+  "key": "间|jiān",
+  "text": "间，间",
+  "file": "a0121.m4a"
+ },
+ {
+  "key": "东|dōng",
+  "text": "东，东",
+  "file": "a0122.m4a"
+ },
+ {
+  "key": "北|běi",
+  "text": "北，北",
+  "file": "a0123.m4a"
+ },
+ {
+  "key": "的|de",
+  "text": "的，的",
+  "file": "a0124.m4a"
+ },
+ {
+  "key": "家|jiā",
+  "text": "家，家",
+  "file": "a0125.m4a"
+ },
+ {
+  "key": "鸡|jī",
+  "text": "鸡，鸡",
+  "file": "a0126.m4a"
+ },
+ {
+  "key": "竹|zhú",
+  "text": "竹，竹",
+  "file": "a0127.m4a"
+ },
+ {
+  "key": "牙|yá",
+  "text": "牙，牙",
+  "file": "a0128.m4a"
+ },
+ {
+  "key": "用|yòng",
+  "text": "用，用",
+  "file": "a0129.m4a"
+ },
+ {
+  "key": "几|jǐ",
+  "text": "几，几",
+  "file": "a0130.m4a"
+ },
+ {
+  "key": "步|bù",
+  "text": "步，步",
+  "file": "a0131.m4a"
+ },
+ {
+  "key": "没|méi",
+  "text": "没，没",
+  "file": "a0132.m4a"
+ },
+ {
+  "key": "参|cān",
+  "text": "参，参",
+  "file": "a0133.m4a"
+ },
+ {
+  "key": "加|jiā",
+  "text": "加，加",
+  "file": "a0134.m4a"
+ },
+ {
+  "key": "鸟|niǎo",
+  "text": "鸟，鸟",
+  "file": "a0135.m4a"
+ },
+ {
+  "key": "说|shuō",
+  "text": "说，说",
+  "file": "a0136.m4a"
+ },
+ {
+  "key": "是|shì",
+  "text": "是，是",
+  "file": "a0137.m4a"
+ },
+ {
+  "key": "春|chūn",
+  "text": "春，春",
+  "file": "a0138.m4a"
+ },
+ {
+  "key": "青|qīng",
+  "text": "青，青",
+  "file": "a0139.m4a"
+ },
+ {
+  "key": "蛙|wā",
+  "text": "蛙，蛙",
+  "file": "a0140.m4a"
+ },
+ {
+  "key": "夏|xià",
+  "text": "夏，夏",
+  "file": "a0141.m4a"
+ },
+ {
+  "key": "着|zhe",
+  "text": "着，着",
+  "file": "a0142.m4a"
+ },
+ {
+  "key": "皮|pí",
+  "text": "皮，皮",
+  "file": "a0143.m4a"
+ },
+ {
+  "key": "就|jiù",
+  "text": "就，就",
+  "file": "a0144.m4a"
+ },
+ {
+  "key": "冬|dōng",
+  "text": "冬，冬",
+  "file": "a0145.m4a"
+ },
+ {
+  "key": "男|nán",
+  "text": "男，男",
+  "file": "a0146.m4a"
+ },
+ {
+  "key": "女|nǚ",
+  "text": "女，女",
+  "file": "a0147.m4a"
+ },
+ {
+  "key": "关|guān",
+  "text": "关，关",
+  "file": "a0148.m4a"
+ },
+ {
+  "key": "正|zhèng",
+  "text": "正，正",
+  "file": "a0149.m4a"
+ },
+ {
+  "key": "反|fǎn",
+  "text": "反，反",
+  "file": "a0150.m4a"
+ },
+ {
+  "key": "先|xiān",
+  "text": "先，先",
+  "file": "a0151.m4a"
+ },
+ {
+  "key": "后|hòu",
+  "text": "后，后",
+  "file": "a0152.m4a"
+ },
+ {
+  "key": "内|nèi",
+  "text": "内，内",
+  "file": "a0153.m4a"
+ },
+ {
+  "key": "外|wài",
+  "text": "外，外",
+  "file": "a0154.m4a"
+ },
+ {
+  "key": "对|duì",
+  "text": "对，对",
+  "file": "a0155.m4a"
+ },
+ {
+  "key": "歌|gē",
+  "text": "歌，歌",
+  "file": "a0156.m4a"
+ },
+ {
+  "key": "雨|yǔ",
+  "text": "雨，雨",
+  "file": "a0157.m4a"
+ },
+ {
+  "key": "风|fēng",
+  "text": "风，风",
+  "file": "a0158.m4a"
+ },
+ {
+  "key": "虫|chóng",
+  "text": "虫，虫",
+  "file": "a0159.m4a"
+ },
+ {
+  "key": "清|qīng",
+  "text": "清，清",
+  "file": "a0160.m4a"
+ },
+ {
+  "key": "绿|lǜ",
+  "text": "绿，绿",
+  "file": "a0161.m4a"
+ },
+ {
+  "key": "桃|táo",
+  "text": "桃，桃",
+  "file": "a0162.m4a"
+ },
+ {
+  "key": "红|hóng",
+  "text": "红，红",
+  "file": "a0163.m4a"
+ },
+ {
+  "key": "力|lì",
+  "text": "力，力",
+  "file": "a0164.m4a"
+ },
+ {
+  "key": "尖|jiān",
+  "text": "尖，尖",
+  "file": "a0165.m4a"
+ },
+ {
+  "key": "尘|chén",
+  "text": "尘，尘",
+  "file": "a0166.m4a"
+ },
+ {
+  "key": "众|zhòng",
+  "text": "众，众",
+  "file": "a0167.m4a"
+ },
+ {
+  "key": "双|shuāng",
+  "text": "双，双",
+  "file": "a0168.m4a"
+ },
+ {
+  "key": "林|lín",
+  "text": "林，林",
+  "file": "a0169.m4a"
+ },
+ {
+  "key": "森|sēn",
+  "text": "森，森",
+  "file": "a0170.m4a"
+ },
+ {
+  "key": "不|bù",
+  "text": "不，不",
+  "file": "a0171.m4a"
+ },
+ {
+  "key": "条|tiáo",
+  "text": "条，条",
+  "file": "a0172.m4a"
+ },
+ {
+  "key": "心|xīn",
+  "text": "心，心",
+  "file": "a0173.m4a"
+ },
+ {
+  "key": "金|jīn",
+  "text": "金，金",
+  "file": "a0174.m4a"
+ },
+ {
+  "key": "包|bāo",
+  "text": "包，包",
+  "file": "a0175.m4a"
+ },
+ {
+  "key": "尺|chǐ",
+  "text": "尺，尺",
+  "file": "a0176.m4a"
+ },
+ {
+  "key": "作|zuò",
+  "text": "作，作",
+  "file": "a0177.m4a"
+ },
+ {
+  "key": "业|yè",
+  "text": "业，业",
+  "file": "a0178.m4a"
+ },
+ {
+  "key": "笔|bǐ",
+  "text": "笔，笔",
+  "file": "a0179.m4a"
+ },
+ {
+  "key": "刀|dāo",
+  "text": "刀，刀",
+  "file": "a0180.m4a"
+ },
+ {
+  "key": "宝|bǎo",
+  "text": "宝，宝",
+  "file": "a0181.m4a"
+ },
+ {
+  "key": "贝|bèi",
+  "text": "贝，贝",
+  "file": "a0182.m4a"
+ },
+ {
+  "key": "少|shǎo",
+  "text": "少，少",
+  "file": "a0183.m4a"
+ },
+ {
+  "key": "课|kè",
+  "text": "课，课",
+  "file": "a0184.m4a"
+ },
+ {
+  "key": "早|zǎo",
+  "text": "早，早",
+  "file": "a0185.m4a"
+ },
+ {
+  "key": "升|shēng",
+  "text": "升，升",
+  "file": "a0186.m4a"
+ },
+ {
+  "key": "国|guó",
+  "text": "国，国",
+  "file": "a0187.m4a"
+ },
+ {
+  "key": "旗|qí",
+  "text": "旗，旗",
+  "file": "a0188.m4a"
+ },
+ {
+  "key": "中|zhōng",
+  "text": "中，中",
+  "file": "a0189.m4a"
+ },
+ {
+  "key": "们|men",
+  "text": "们，们",
+  "file": "a0190.m4a"
+ },
+ {
+  "key": "声|shēng",
+  "text": "声，声",
+  "file": "a0191.m4a"
+ },
+ {
+  "key": "起|qǐ",
+  "text": "起，起",
+  "file": "a0192.m4a"
+ },
+ {
+  "key": "多|duō",
+  "text": "多，多",
+  "file": "a0193.m4a"
+ },
+ {
+  "key": "么|me",
+  "text": "么，么",
+  "file": "a0194.m4a"
+ },
+ {
+  "key": "向|xiàng",
+  "text": "向，向",
+  "file": "a0195.m4a"
+ },
+ {
+  "key": "立|lì",
+  "text": "立，立",
+  "file": "a0196.m4a"
+ },
+ {
+  "key": "老|lǎo",
+  "text": "老，老",
+  "file": "a0197.m4a"
+ },
+ {
+  "key": "师|shī",
+  "text": "师，师",
+  "file": "a0198.m4a"
+ },
+ {
+  "key": "工|gōng",
+  "text": "工，工",
+  "file": "a0199.m4a"
+ },
+ {
+  "key": "厂|chǎng",
+  "text": "厂，厂",
+  "file": "a0200.m4a"
+ },
+ {
+  "key": "医|yī",
+  "text": "医，医",
+  "file": "a0201.m4a"
+ },
+ {
+  "key": "院|yuàn",
+  "text": "院，院",
+  "file": "a0202.m4a"
+ },
+ {
+  "key": "生|shēng",
+  "text": "生，生",
+  "file": "a0203.m4a"
+ },
+ {
+  "key": "门|mén",
+  "text": "门，门",
+  "file": "a0204.m4a"
+ },
+ {
+  "key": "卫|wèi",
+  "text": "卫，卫",
+  "file": "a0205.m4a"
+ },
+ {
+  "key": "船|chuán",
+  "text": "船，船",
+  "file": "a0206.m4a"
+ },
+ {
+  "key": "弯|wān",
+  "text": "弯，弯",
+  "file": "a0207.m4a"
+ },
+ {
+  "key": "儿|ér",
+  "text": "儿，儿",
+  "file": "a0208.m4a"
+ },
+ {
+  "key": "两|liǎng",
+  "text": "两，两",
+  "file": "a0209.m4a"
+ },
+ {
+  "key": "头|tóu",
+  "text": "头，头",
+  "file": "a0210.m4a"
+ },
+ {
+  "key": "在|zài",
+  "text": "在，在",
+  "file": "a0211.m4a"
+ },
+ {
+  "key": "里|lǐ",
+  "text": "里，里",
+  "file": "a0212.m4a"
+ },
+ {
+  "key": "看|kàn",
+  "text": "看，看",
+  "file": "a0213.m4a"
+ },
+ {
+  "key": "见|jiàn",
+  "text": "见，见",
+  "file": "a0214.m4a"
+ },
+ {
+  "key": "闪|shǎn",
+  "text": "闪，闪",
+  "file": "a0215.m4a"
+ },
+ {
+  "key": "影|yǐng",
+  "text": "影，影",
+  "file": "a0216.m4a"
+ },
+ {
+  "key": "前|qián",
+  "text": "前，前",
+  "file": "a0217.m4a"
+ },
+ {
+  "key": "常|cháng",
+  "text": "常，常",
+  "file": "a0218.m4a"
+ },
+ {
+  "key": "黑|hēi",
+  "text": "黑，黑",
+  "file": "a0219.m4a"
+ },
+ {
+  "key": "狗|gǒu",
+  "text": "狗，狗",
+  "file": "a0220.m4a"
+ },
+ {
+  "key": "左|zuǒ",
+  "text": "左，左",
+  "file": "a0221.m4a"
+ },
+ {
+  "key": "右|yòu",
+  "text": "右，右",
+  "file": "a0222.m4a"
+ },
+ {
+  "key": "它|tā",
+  "text": "它，它",
+  "file": "a0223.m4a"
+ },
+ {
+  "key": "好|hǎo",
+  "text": "好，好",
+  "file": "a0224.m4a"
+ },
+ {
+  "key": "朋|péng",
+  "text": "朋，朋",
+  "file": "a0225.m4a"
+ },
+ {
+  "key": "友|yǒu",
+  "text": "友，友",
+  "file": "a0226.m4a"
+ },
+ {
+  "key": "件|jiàn",
+  "text": "件，件",
+  "file": "a0227.m4a"
+ },
+ {
+  "key": "有|yǒu",
+  "text": "有，有",
+  "file": "a0228.m4a"
+ },
+ {
+  "key": "和|hé",
+  "text": "和，和",
+  "file": "a0229.m4a"
+ },
+ {
+  "key": "做|zuò",
+  "text": "做，做",
+  "file": "a0230.m4a"
+ },
+ {
+  "key": "也|yě",
+  "text": "也，也",
+  "file": "a0231.m4a"
+ },
+ {
+  "key": "办|bàn",
+  "text": "办，办",
+  "file": "a0232.m4a"
+ },
+ {
+  "key": "到|dào",
+  "text": "到，到",
+  "file": "a0233.m4a"
+ },
+ {
+  "key": "又|yòu",
+  "text": "又，又",
+  "file": "a0234.m4a"
+ },
+ {
+  "key": "才|cái",
+  "text": "才，才",
+  "file": "a0235.m4a"
+ },
+ {
+  "key": "能|néng",
+  "text": "能，能",
+  "file": "a0236.m4a"
+ },
+ {
+  "key": "爷|yé",
+  "text": "爷，爷",
+  "file": "a0237.m4a"
+ },
+ {
+  "key": "奶|nǎi",
+  "text": "奶，奶",
+  "file": "a0238.m4a"
+ },
+ {
+  "key": "叔|shū",
+  "text": "叔，叔",
+  "file": "a0239.m4a"
+ },
+ {
+  "key": "姐|jiě",
+  "text": "姐，姐",
+  "file": "a0240.m4a"
+ },
+ {
+  "key": "妹|mèi",
+  "text": "妹，妹",
+  "file": "a0241.m4a"
+ },
+ {
+  "key": "比|bǐ",
+  "text": "比，比",
+  "file": "a0242.m4a"
+ },
+ {
+  "key": "尾|wěi",
+  "text": "尾，尾",
+  "file": "a0243.m4a"
+ },
+ {
+  "key": "巴|bā",
+  "text": "巴，巴",
+  "file": "a0244.m4a"
+ },
+ {
+  "key": "谁|shuí",
+  "text": "谁，谁",
+  "file": "a0245.m4a"
+ },
+ {
+  "key": "长|cháng",
+  "text": "长，长",
+  "file": "a0246.m4a"
+ },
+ {
+  "key": "短|duǎn",
+  "text": "短，短",
+  "file": "a0247.m4a"
+ },
+ {
+  "key": "把|bǎ",
+  "text": "把，把",
+  "file": "a0248.m4a"
+ },
+ {
+  "key": "伞|sǎn",
+  "text": "伞，伞",
+  "file": "a0249.m4a"
+ },
+ {
+  "key": "兔|tù",
+  "text": "兔，兔",
+  "file": "a0250.m4a"
+ },
+ {
+  "key": "最|zuì",
+  "text": "最，最",
+  "file": "a0251.m4a"
+ },
+ {
+  "key": "公|gōng",
+  "text": "公，公",
+  "file": "a0252.m4a"
+ },
+ {
+  "key": "喝|hē",
+  "text": "喝，喝",
+  "file": "a0253.m4a"
+ },
+ {
+  "key": "只|zhī",
+  "text": "只，只",
+  "file": "a0254.m4a"
+ },
+ {
+  "key": "处|chù",
+  "text": "处，处",
+  "file": "a0255.m4a"
+ },
+ {
+  "key": "找|zhǎo",
+  "text": "找，找",
+  "file": "a0256.m4a"
+ },
+ {
+  "key": "着|zháo",
+  "text": "着，着急的着",
+  "file": "a0257.m4a"
+ },
+ {
+  "key": "许|xǔ",
+  "text": "许，许",
+  "file": "a0258.m4a"
+ },
+ {
+  "key": "石|shí",
+  "text": "石，石",
+  "file": "a0259.m4a"
+ },
+ {
+  "key": "出|chū",
+  "text": "出，出",
+  "file": "a0260.m4a"
+ },
+ {
+  "key": "法|fǎ",
+  "text": "法，法",
+  "file": "a0261.m4a"
+ },
+ {
+  "key": "放|fàng",
+  "text": "放，放",
+  "file": "a0262.m4a"
+ },
+ {
+  "key": "进|jìn",
+  "text": "进，进",
+  "file": "a0263.m4a"
+ },
+ {
+  "key": "高|gāo",
+  "text": "高，高",
+  "file": "a0264.m4a"
+ },
+ {
+  "key": "点|diǎn",
+  "text": "点，点",
+  "file": "a0265.m4a"
+ },
+ {
+  "key": "数|shǔ",
+  "text": "数，数一数的数",
+  "file": "a0266.m4a"
+ },
+ {
+  "key": "彩|cǎi",
+  "text": "彩，彩",
+  "file": "a0267.m4a"
+ },
+ {
+  "key": "半|bàn",
+  "text": "半，半",
+  "file": "a0268.m4a"
+ },
+ {
+  "key": "空|kōng",
+  "text": "空，空",
+  "file": "a0269.m4a"
+ },
+ {
+  "key": "问|wèn",
+  "text": "问，问",
+  "file": "a0270.m4a"
+ },
+ {
+  "key": "回|huí",
+  "text": "回，回",
+  "file": "a0271.m4a"
+ },
+ {
+  "key": "答|dá",
+  "text": "答，答",
+  "file": "a0272.m4a"
+ },
+ {
+  "key": "方|fāng",
+  "text": "方，方",
+  "file": "a0273.m4a"
+ },
+ {
+  "key": "久|jiǔ",
+  "text": "久，久",
+  "file": "a0274.m4a"
+ },
+ {
+  "key": "更|gèng",
+  "text": "更，更",
+  "file": "a0275.m4a"
+ },
+ {
+  "key": "长|zhǎng",
+  "text": "长，长大的长",
+  "file": "a0276.m4a"
+ },
+ {
+  "key": "牛|niú",
+  "text": "牛，牛",
+  "file": "a0277.m4a"
+ },
+ {
+  "key": "羊|yáng",
+  "text": "羊，羊",
+  "file": "a0278.m4a"
+ },
+ {
+  "key": "爪|zhuǎ",
+  "text": "爪，爪",
+  "file": "a0279.m4a"
+ },
+ {
+  "key": "元|yuán",
+  "text": "元，元",
+  "file": "a0280.m4a"
+ },
+ {
+  "key": "拼|pīn",
+  "text": "拼，拼",
+  "file": "a0281.m4a"
+ },
+ {
+  "key": "音|yīn",
+  "text": "音，音",
+  "file": "a0282.m4a"
+ },
+ {
+  "key": "霜|shuāng",
+  "text": "霜，霜",
+  "file": "a0283.m4a"
+ },
+ {
+  "key": "吹|chuī",
+  "text": "吹，吹",
+  "file": "a0284.m4a"
+ },
+ {
+  "key": "落|luò",
+  "text": "落，落",
+  "file": "a0285.m4a"
+ },
+ {
+  "key": "降|jiàng",
+  "text": "降，降",
+  "file": "a0286.m4a"
+ },
+ {
+  "key": "飘|piāo",
+  "text": "飘，飘",
+  "file": "a0287.m4a"
+ },
+ {
+  "key": "游|yóu",
+  "text": "游，游",
+  "file": "a0288.m4a"
+ },
+ {
+  "key": "池|chí",
+  "text": "池，池",
+  "file": "a0289.m4a"
+ },
+ {
+  "key": "入|rù",
+  "text": "入，入",
+  "file": "a0290.m4a"
+ },
+ {
+  "key": "氏|shì",
+  "text": "氏，氏",
+  "file": "a0291.m4a"
+ },
+ {
+  "key": "什|shén",
+  "text": "什，什",
+  "file": "a0292.m4a"
+ },
+ {
+  "key": "李|lǐ",
+  "text": "李，李",
+  "file": "a0293.m4a"
+ },
+ {
+  "key": "张|zhāng",
+  "text": "张，张",
+  "file": "a0294.m4a"
+ },
+ {
+  "key": "弓|gōng",
+  "text": "弓，弓",
+  "file": "a0295.m4a"
+ },
+ {
+  "key": "古|gǔ",
+  "text": "古，古",
+  "file": "a0296.m4a"
+ },
+ {
+  "key": "胡|hú",
+  "text": "胡，胡",
+  "file": "a0297.m4a"
+ },
+ {
+  "key": "吴|wú",
+  "text": "吴，吴",
+  "file": "a0298.m4a"
+ },
+ {
+  "key": "言|yán",
+  "text": "言，言",
+  "file": "a0299.m4a"
+ },
+ {
+  "key": "孙|sūn",
+  "text": "孙，孙",
+  "file": "a0300.m4a"
+ },
+ {
+  "key": "河|hé",
+  "text": "河，河",
+  "file": "a0301.m4a"
+ },
+ {
+  "key": "晴|qíng",
+  "text": "晴，晴",
+  "file": "a0302.m4a"
+ },
+ {
+  "key": "眼|yǎn",
+  "text": "眼，眼",
+  "file": "a0303.m4a"
+ },
+ {
+  "key": "睛|jīng",
+  "text": "睛，睛",
+  "file": "a0304.m4a"
+ },
+ {
+  "key": "保|bǎo",
+  "text": "保，保",
+  "file": "a0305.m4a"
+ },
+ {
+  "key": "护|hù",
+  "text": "护，护",
+  "file": "a0306.m4a"
+ },
+ {
+  "key": "苗|miáo",
+  "text": "苗，苗",
+  "file": "a0307.m4a"
+ },
+ {
+  "key": "吃|chī",
+  "text": "吃，吃",
+  "file": "a0308.m4a"
+ },
+ {
+  "key": "事|shì",
+  "text": "事，事",
+  "file": "a0309.m4a"
+ },
+ {
+  "key": "情|qíng",
+  "text": "情，情",
+  "file": "a0310.m4a"
+ },
+ {
+  "key": "请|qǐng",
+  "text": "请，请",
+  "file": "a0311.m4a"
+ },
+ {
+  "key": "让|ràng",
+  "text": "让，让",
+  "file": "a0312.m4a"
+ },
+ {
+  "key": "猜|cāi",
+  "text": "猜，猜",
+  "file": "a0313.m4a"
+ },
+ {
+  "key": "边|biān",
+  "text": "边，边",
+  "file": "a0314.m4a"
+ },
+ {
+  "key": "凉|liáng",
+  "text": "凉，凉",
+  "file": "a0315.m4a"
+ },
+ {
+  "key": "喜|xǐ",
+  "text": "喜，喜",
+  "file": "a0316.m4a"
+ },
+ {
+  "key": "欢|huān",
+  "text": "欢，欢",
+  "file": "a0317.m4a"
+ },
+ {
+  "key": "时|shí",
+  "text": "时，时",
+  "file": "a0318.m4a"
+ },
+ {
+  "key": "怕|pà",
+  "text": "怕，怕",
+  "file": "a0319.m4a"
+ },
+ {
+  "key": "攻|gōng",
+  "text": "攻，攻",
+  "file": "a0320.m4a"
+ },
+ {
+  "key": "令|lìng",
+  "text": "令，令",
+  "file": "a0321.m4a"
+ },
+ {
+  "key": "感|gǎn",
+  "text": "感，感",
+  "file": "a0322.m4a"
+ },
+ {
+  "key": "动|dòng",
+  "text": "动，动",
+  "file": "a0323.m4a"
+ },
+ {
+  "key": "万|wàn",
+  "text": "万，万",
+  "file": "a0324.m4a"
+ },
+ {
+  "key": "无|wú",
+  "text": "无，无",
+  "file": "a0325.m4a"
+ },
+ {
+  "key": "识|shí",
+  "text": "识，识",
+  "file": "a0326.m4a"
+ },
+ {
+  "key": "组|zǔ",
+  "text": "组，组",
+  "file": "a0327.m4a"
+ },
+ {
+  "key": "计|jì",
+  "text": "计，计",
+  "file": "a0328.m4a"
+ },
+ {
+  "key": "算|suàn",
+  "text": "算，算",
+  "file": "a0329.m4a"
+ },
+ {
+  "key": "减|jiǎn",
+  "text": "减，减",
+  "file": "a0330.m4a"
+ },
+ {
+  "key": "式|shì",
+  "text": "式，式",
+  "file": "a0331.m4a"
+ },
+ {
+  "key": "图|tú",
+  "text": "图，图",
+  "file": "a0332.m4a"
+ },
+ {
+  "key": "形|xíng",
+  "text": "形，形",
+  "file": "a0333.m4a"
+ },
+ {
+  "key": "卡|kǎ",
+  "text": "卡，卡",
+  "file": "a0334.m4a"
+ },
+ {
+  "key": "合|hé",
+  "text": "合，合",
+  "file": "a0335.m4a"
+ },
+ {
+  "key": "唱|chàng",
+  "text": "唱，唱",
+  "file": "a0336.m4a"
+ },
+ {
+  "key": "团|tuán",
+  "text": "团，团",
+  "file": "a0337.m4a"
+ },
+ {
+  "key": "热|rè",
+  "text": "热，热",
+  "file": "a0338.m4a"
+ },
+ {
+  "key": "爱|ài",
+  "text": "爱，爱",
+  "file": "a0339.m4a"
+ },
+ {
+  "key": "共|gòng",
+  "text": "共，共",
+  "file": "a0340.m4a"
+ },
+ {
+  "key": "产|chǎn",
+  "text": "产，产",
+  "file": "a0341.m4a"
+ },
+ {
+  "key": "党|dǎng",
+  "text": "党，党",
+  "file": "a0342.m4a"
+ },
+ {
+  "key": "太|tài",
+  "text": "太，太",
+  "file": "a0343.m4a"
+ },
+ {
+  "key": "阳|yáng",
+  "text": "阳，阳",
+  "file": "a0344.m4a"
+ },
+ {
+  "key": "光|guāng",
+  "text": "光，光",
+  "file": "a0345.m4a"
+ },
+ {
+  "key": "怀|huái",
+  "text": "怀，怀",
+  "file": "a0346.m4a"
+ },
+ {
+  "key": "抱|bào",
+  "text": "抱，抱",
+  "file": "a0347.m4a"
+ },
+ {
+  "key": "幸|xìng",
+  "text": "幸，幸",
+  "file": "a0348.m4a"
+ },
+ {
+  "key": "福|fú",
+  "text": "福，福",
+  "file": "a0349.m4a"
+ },
+ {
+  "key": "成|chéng",
+  "text": "成，成",
+  "file": "a0350.m4a"
+ },
+ {
+  "key": "井|jǐng",
+  "text": "井，井",
+  "file": "a0351.m4a"
+ },
+ {
+  "key": "城|chéng",
+  "text": "城，城",
+  "file": "a0352.m4a"
+ },
+ {
+  "key": "村|cūn",
+  "text": "村，村",
+  "file": "a0353.m4a"
+ },
+ {
+  "key": "毛|máo",
+  "text": "毛，毛",
+  "file": "a0354.m4a"
+ },
+ {
+  "key": "主|zhǔ",
+  "text": "主，主",
+  "file": "a0355.m4a"
+ },
+ {
+  "key": "席|xí",
+  "text": "席，席",
+  "file": "a0356.m4a"
+ },
+ {
+  "key": "住|zhù",
+  "text": "住，住",
+  "file": "a0357.m4a"
+ },
+ {
+  "key": "乡|xiāng",
+  "text": "乡，乡",
+  "file": "a0358.m4a"
+ },
+ {
+  "key": "亲|qīn",
+  "text": "亲，亲",
+  "file": "a0359.m4a"
+ },
+ {
+  "key": "战|zhàn",
+  "text": "战，战",
+  "file": "a0360.m4a"
+ },
+ {
+  "key": "士|shì",
+  "text": "士，士",
+  "file": "a0361.m4a"
+ },
+ {
+  "key": "想|xiǎng",
+  "text": "想，想",
+  "file": "a0362.m4a"
+ },
+ {
+  "key": "念|niàn",
+  "text": "念，念",
+  "file": "a0363.m4a"
+ },
+ {
+  "key": "告|gào",
+  "text": "告，告",
+  "file": "a0364.m4a"
+ },
+ {
+  "key": "诉|sù",
+  "text": "诉，诉",
+  "file": "a0365.m4a"
+ },
+ {
+  "key": "走|zǒu",
+  "text": "走，走",
+  "file": "a0366.m4a"
+ },
+ {
+  "key": "京|jīng",
+  "text": "京，京",
+  "file": "a0367.m4a"
+ },
+ {
+  "key": "座|zuò",
+  "text": "座，座",
+  "file": "a0368.m4a"
+ },
+ {
+  "key": "安|ān",
+  "text": "安，安",
+  "file": "a0369.m4a"
+ },
+ {
+  "key": "广|guǎng",
+  "text": "广，广",
+  "file": "a0370.m4a"
+ },
+ {
+  "key": "场|chǎng",
+  "text": "场，场",
+  "file": "a0371.m4a"
+ },
+ {
+  "key": "非|fēi",
+  "text": "非，非",
+  "file": "a0372.m4a"
+ },
+ {
+  "key": "宽|kuān",
+  "text": "宽，宽",
+  "file": "a0373.m4a"
+ },
+ {
+  "key": "丽|lì",
+  "text": "丽，丽",
+  "file": "a0374.m4a"
+ },
+ {
+  "key": "洁|jié",
+  "text": "洁，洁",
+  "file": "a0375.m4a"
+ },
+ {
+  "key": "认|rèn",
+  "text": "认，认",
+  "file": "a0376.m4a"
+ },
+ {
+  "key": "连|lián",
+  "text": "连，连",
+  "file": "a0377.m4a"
+ },
+ {
+  "key": "选|xuǎn",
+  "text": "选，选",
+  "file": "a0378.m4a"
+ },
+ {
+  "key": "圈|quān",
+  "text": "圈，圈",
+  "file": "a0379.m4a"
+ },
+ {
+  "key": "涂|tú",
+  "text": "涂，涂",
+  "file": "a0380.m4a"
+ },
+ {
+  "key": "填|tián",
+  "text": "填，填",
+  "file": "a0381.m4a"
+ },
+ {
+  "key": "试|shì",
+  "text": "试，试",
+  "file": "a0382.m4a"
+ },
+ {
+  "key": "练|liàn",
+  "text": "练，练",
+  "file": "a0383.m4a"
+ },
+ {
+  "key": "玩|wán",
+  "text": "玩，玩",
+  "file": "a0384.m4a"
+ },
+ {
+  "key": "得|de",
+  "text": "得，跑得快的得",
+  "file": "a0385.m4a"
+ },
+ {
+  "key": "急|jí",
+  "text": "急，急",
+  "file": "a0386.m4a"
+ },
+ {
+  "key": "直|zhí",
+  "text": "直，直",
+  "file": "a0387.m4a"
+ },
+ {
+  "key": "哭|kū",
+  "text": "哭，哭",
+  "file": "a0388.m4a"
+ },
+ {
+  "key": "跟|gēn",
+  "text": "跟，跟",
+  "file": "a0389.m4a"
+ },
+ {
+  "key": "忽|hū",
+  "text": "忽，忽",
+  "file": "a0390.m4a"
+ },
+ {
+  "key": "然|rán",
+  "text": "然，然",
+  "file": "a0391.m4a"
+ },
+ {
+  "key": "听|tīng",
+  "text": "听，听",
+  "file": "a0392.m4a"
+ },
+ {
+  "key": "喊|hǎn",
+  "text": "喊，喊",
+  "file": "a0393.m4a"
+ },
+ {
+  "key": "快|kuài",
+  "text": "快，快",
+  "file": "a0394.m4a"
+ },
+ {
+  "key": "己|jǐ",
+  "text": "己，己",
+  "file": "a0395.m4a"
+ },
+ {
+  "key": "背|bèi",
+  "text": "背，背",
+  "file": "a0396.m4a"
+ },
+ {
+  "key": "很|hěn",
+  "text": "很，很",
+  "file": "a0397.m4a"
+ },
+ {
+  "key": "孤|gū",
+  "text": "孤，孤",
+  "file": "a0398.m4a"
+ },
+ {
+  "key": "单|dān",
+  "text": "单，单",
+  "file": "a0399.m4a"
+ },
+ {
+  "key": "种|zhòng",
+  "text": "种，种树的种",
+  "file": "a0400.m4a"
+ },
+ {
+  "key": "每|měi",
+  "text": "每，每",
+  "file": "a0401.m4a"
+ },
+ {
+  "key": "都|dōu",
+  "text": "都，都",
+  "file": "a0402.m4a"
+ },
+ {
+  "key": "邻|lín",
+  "text": "邻，邻",
+  "file": "a0403.m4a"
+ },
+ {
+  "key": "居|jū",
+  "text": "居，居",
+  "file": "a0404.m4a"
+ },
+ {
+  "key": "叫|jiào",
+  "text": "叫，叫",
+  "file": "a0405.m4a"
+ },
+ {
+  "key": "招|zhāo",
+  "text": "招，招",
+  "file": "a0406.m4a"
+ },
+ {
+  "key": "呼|hū",
+  "text": "呼，呼",
+  "file": "a0407.m4a"
+ },
+ {
+  "key": "乐|lè",
+  "text": "乐，乐",
+  "file": "a0408.m4a"
+ },
+ {
+  "key": "怎|zěn",
+  "text": "怎，怎",
+  "file": "a0409.m4a"
+ },
+ {
+  "key": "独|dú",
+  "text": "独，独",
+  "file": "a0410.m4a"
+ },
+ {
+  "key": "跳|tiào",
+  "text": "跳，跳",
+  "file": "a0411.m4a"
+ },
+ {
+  "key": "绳|shéng",
+  "text": "绳，绳",
+  "file": "a0412.m4a"
+ },
+ {
+  "key": "当|dāng",
+  "text": "当，当",
+  "file": "a0413.m4a"
+ },
+ {
+  "key": "还|hái",
+  "text": "还，还",
+  "file": "a0414.m4a"
+ },
+ {
+  "key": "得|dé",
+  "text": "得，得",
+  "file": "a0415.m4a"
+ },
+ {
+  "key": "羽|yǔ",
+  "text": "羽，羽",
+  "file": "a0416.m4a"
+ },
+ {
+  "key": "球|qiú",
+  "text": "球，球",
+  "file": "a0417.m4a"
+ },
+ {
+  "key": "劲|jìn",
+  "text": "劲，劲",
+  "file": "a0418.m4a"
+ },
+ {
+  "key": "轮|lún",
+  "text": "轮，轮",
+  "file": "a0419.m4a"
+ },
+ {
+  "key": "排|pái",
+  "text": "排，排",
+  "file": "a0420.m4a"
+ },
+ {
+  "key": "母|mǔ",
+  "text": "母，母",
+  "file": "a0421.m4a"
+ },
+ {
+  "key": "页|yè",
+  "text": "页，页",
+  "file": "a0422.m4a"
+ },
+ {
+  "key": "止|zhǐ",
+  "text": "止，止",
+  "file": "a0423.m4a"
+ },
+ {
+  "key": "斤|jīn",
+  "text": "斤，斤",
+  "file": "a0424.m4a"
+ },
+ {
+  "key": "寸|cùn",
+  "text": "寸，寸",
+  "file": "a0425.m4a"
+ },
+ {
+  "key": "丁|dīng",
+  "text": "丁，丁",
+  "file": "a0426.m4a"
+ },
+ {
+  "key": "千|qiān",
+  "text": "千，千",
+  "file": "a0427.m4a"
+ },
+ {
+  "key": "全|quán",
+  "text": "全，全",
+  "file": "a0428.m4a"
+ },
+ {
+  "key": "旦|dàn",
+  "text": "旦，旦",
+  "file": "a0429.m4a"
+ },
+ {
+  "key": "静|jìng",
+  "text": "静，静",
+  "file": "a0430.m4a"
+ },
+ {
+  "key": "思|sī",
+  "text": "思，思",
+  "file": "a0431.m4a"
+ },
+ {
+  "key": "床|chuáng",
+  "text": "床，床",
+  "file": "a0432.m4a"
+ },
+ {
+  "key": "疑|yí",
+  "text": "疑，疑",
+  "file": "a0433.m4a"
+ },
+ {
+  "key": "举|jǔ",
+  "text": "举，举",
+  "file": "a0434.m4a"
+ },
+ {
+  "key": "望|wàng",
+  "text": "望，望",
+  "file": "a0435.m4a"
+ },
+ {
+  "key": "低|dī",
+  "text": "低，低",
+  "file": "a0436.m4a"
+ },
+ {
+  "key": "故|gù",
+  "text": "故，故",
+  "file": "a0437.m4a"
+ },
+ {
+  "key": "胆|dǎn",
+  "text": "胆，胆",
+  "file": "a0438.m4a"
+ },
+ {
+  "key": "敢|gǎn",
+  "text": "敢，敢",
+  "file": "a0439.m4a"
+ },
+ {
+  "key": "勇|yǒng",
+  "text": "勇，勇",
+  "file": "a0440.m4a"
+ },
+ {
+  "key": "讲|jiǎng",
+  "text": "讲，讲",
+  "file": "a0441.m4a"
+ },
+ {
+  "key": "窗|chuāng",
+  "text": "窗，窗",
+  "file": "a0442.m4a"
+ },
+ {
+  "key": "乱|luàn",
+  "text": "乱，乱",
+  "file": "a0443.m4a"
+ },
+ {
+  "key": "拉|lā",
+  "text": "拉，拉",
+  "file": "a0444.m4a"
+ },
+ {
+  "key": "样|yàng",
+  "text": "样，样",
+  "file": "a0445.m4a"
+ },
+ {
+  "key": "笑|xiào",
+  "text": "笑，笑",
+  "file": "a0446.m4a"
+ },
+ {
+  "key": "再|zài",
+  "text": "再，再",
+  "file": "a0447.m4a"
+ },
+ {
+  "key": "睡|shuì",
+  "text": "睡，睡",
+  "file": "a0448.m4a"
+ },
+ {
+  "key": "觉|jiào",
+  "text": "觉，睡觉的觉",
+  "file": "a0449.m4a"
+ },
+ {
+  "key": "端|duān",
+  "text": "端，端",
+  "file": "a0450.m4a"
+ },
+ {
+  "key": "粽|zòng",
+  "text": "粽，粽",
+  "file": "a0451.m4a"
+ },
+ {
+  "key": "节|jié",
+  "text": "节，节",
+  "file": "a0452.m4a"
+ },
+ {
+  "key": "总|zǒng",
+  "text": "总，总",
+  "file": "a0453.m4a"
+ },
+ {
+  "key": "煮|zhǔ",
+  "text": "煮，煮",
+  "file": "a0454.m4a"
+ },
+ {
+  "key": "盼|pàn",
+  "text": "盼，盼",
+  "file": "a0455.m4a"
+ },
+ {
+  "key": "米|mǐ",
+  "text": "米，米",
+  "file": "a0456.m4a"
+ },
+ {
+  "key": "枣|zǎo",
+  "text": "枣，枣",
+  "file": "a0457.m4a"
+ },
+ {
+  "key": "甜|tián",
+  "text": "甜，甜",
+  "file": "a0458.m4a"
+ },
+ {
+  "key": "分|fēn",
+  "text": "分，分",
+  "file": "a0459.m4a"
+ },
+ {
+  "key": "鲜|xiān",
+  "text": "鲜，鲜",
+  "file": "a0460.m4a"
+ },
+ {
+  "key": "肉|ròu",
+  "text": "肉，肉",
+  "file": "a0461.m4a"
+ },
+ {
+  "key": "册|cè",
+  "text": "册，册",
+  "file": "a0462.m4a"
+ },
+ {
+  "key": "支|zhī",
+  "text": "支，支",
+  "file": "a0463.m4a"
+ },
+ {
+  "key": "台|tái",
+  "text": "台，台",
+  "file": "a0464.m4a"
+ },
+ {
+  "key": "电|diàn",
+  "text": "电，电",
+  "file": "a0465.m4a"
+ },
+ {
+  "key": "视|shì",
+  "text": "视，视",
+  "file": "a0466.m4a"
+ },
+ {
+  "key": "部|bù",
+  "text": "部，部",
+  "file": "a0467.m4a"
+ },
+ {
+  "key": "机|jī",
+  "text": "机，机",
+  "file": "a0468.m4a"
+ },
+ {
+  "key": "衣|yī",
+  "text": "衣，衣",
+  "file": "a0469.m4a"
+ },
+ {
+  "key": "裤|kù",
+  "text": "裤，裤",
+  "file": "a0470.m4a"
+ },
+ {
+  "key": "被|bèi",
+  "text": "被，被",
+  "file": "a0471.m4a"
+ },
+ {
+  "key": "物|wù",
+  "text": "物，物",
+  "file": "a0472.m4a"
+ },
+ {
+  "key": "捉|zhuō",
+  "text": "捉，捉",
+  "file": "a0473.m4a"
+ },
+ {
+  "key": "迷|mí",
+  "text": "迷，迷",
+  "file": "a0474.m4a"
+ },
+ {
+  "key": "藏|cáng",
+  "text": "藏，藏",
+  "file": "a0475.m4a"
+ },
+ {
+  "key": "造|zào",
+  "text": "造，造",
+  "file": "a0476.m4a"
+ },
+ {
+  "key": "蚂|mǎ",
+  "text": "蚂，蚂",
+  "file": "a0477.m4a"
+ },
+ {
+  "key": "蚁|yǐ",
+  "text": "蚁，蚁",
+  "file": "a0478.m4a"
+ },
+ {
+  "key": "运|yùn",
+  "text": "运，运",
+  "file": "a0479.m4a"
+ },
+ {
+  "key": "食|shí",
+  "text": "食，食",
+  "file": "a0480.m4a"
+ },
+ {
+  "key": "粮|liáng",
+  "text": "粮，粮",
+  "file": "a0481.m4a"
+ },
+ {
+  "key": "房|fáng",
+  "text": "房，房",
+  "file": "a0482.m4a"
+ },
+ {
+  "key": "结|jié",
+  "text": "结，结",
+  "file": "a0483.m4a"
+ },
+ {
+  "key": "网|wǎng",
+  "text": "网，网",
+  "file": "a0484.m4a"
+ },
+ {
+  "key": "圆|yuán",
+  "text": "圆，圆",
+  "file": "a0485.m4a"
+ },
+ {
+  "key": "严|yán",
+  "text": "严，严",
+  "file": "a0486.m4a"
+ },
+ {
+  "key": "寒|hán",
+  "text": "寒，寒",
+  "file": "a0487.m4a"
+ },
+ {
+  "key": "酷|kù",
+  "text": "酷，酷",
+  "file": "a0488.m4a"
+ },
+ {
+  "key": "暑|shǔ",
+  "text": "暑，暑",
+  "file": "a0489.m4a"
+ },
+ {
+  "key": "暖|nuǎn",
+  "text": "暖，暖",
+  "file": "a0490.m4a"
+ },
+ {
+  "key": "晨|chén",
+  "text": "晨，晨",
+  "file": "a0491.m4a"
+ },
+ {
+  "key": "细|xì",
+  "text": "细，细",
+  "file": "a0492.m4a"
+ },
+ {
+  "key": "朝|zhāo",
+  "text": "朝，朝霞的朝",
+  "file": "a0493.m4a"
+ },
+ {
+  "key": "霞|xiá",
+  "text": "霞，霞",
+  "file": "a0494.m4a"
+ },
+ {
+  "key": "夕|xī",
+  "text": "夕，夕",
+  "file": "a0495.m4a"
+ },
+ {
+  "key": "杨|yáng",
+  "text": "杨，杨",
+  "file": "a0496.m4a"
+ },
+ {
+  "key": "香|xiāng",
+  "text": "香，香",
+  "file": "a0497.m4a"
+ },
+ {
+  "key": "操|cāo",
+  "text": "操，操",
+  "file": "a0498.m4a"
+ },
+ {
+  "key": "拔|bá",
+  "text": "拔，拔",
+  "file": "a0499.m4a"
+ },
+ {
+  "key": "拍|pāi",
+  "text": "拍，拍",
+  "file": "a0500.m4a"
+ },
+ {
+  "key": "跑|pǎo",
+  "text": "跑，跑",
+  "file": "a0501.m4a"
+ },
+ {
+  "key": "踢|tī",
+  "text": "踢，踢",
+  "file": "a0502.m4a"
+ },
+ {
+  "key": "铃|líng",
+  "text": "铃，铃",
+  "file": "a0503.m4a"
+ },
+ {
+  "key": "真|zhēn",
+  "text": "真，真",
+  "file": "a0504.m4a"
+ },
+ {
+  "key": "闹|nào",
+  "text": "闹，闹",
+  "file": "a0505.m4a"
+ },
+ {
+  "key": "丢|diū",
+  "text": "丢，丢",
+  "file": "a0506.m4a"
+ },
+ {
+  "key": "沙|shā",
+  "text": "沙，沙",
+  "file": "a0507.m4a"
+ },
+ {
+  "key": "身|shēn",
+  "text": "身，身",
+  "file": "a0508.m4a"
+ },
+ {
+  "key": "体|tǐ",
+  "text": "体，体",
+  "file": "a0509.m4a"
+ },
+ {
+  "key": "之|zhī",
+  "text": "之，之",
+  "file": "a0510.m4a"
+ },
+ {
+  "key": "初|chū",
+  "text": "初，初",
+  "file": "a0511.m4a"
+ },
+ {
+  "key": "相|xiāng",
+  "text": "相，相",
+  "file": "a0512.m4a"
+ },
+ {
+  "key": "近|jìn",
+  "text": "近，近",
+  "file": "a0513.m4a"
+ },
+ {
+  "key": "习|xí",
+  "text": "习，习",
+  "file": "a0514.m4a"
+ },
+ {
+  "key": "远|yuǎn",
+  "text": "远，远",
+  "file": "a0515.m4a"
+ },
+ {
+  "key": "教|jiào",
+  "text": "教，教",
+  "file": "a0516.m4a"
+ },
+ {
+  "key": "道|dào",
+  "text": "道，道",
+  "file": "a0517.m4a"
+ },
+ {
+  "key": "专|zhuān",
+  "text": "专，专",
+  "file": "a0518.m4a"
+ },
+ {
+  "key": "幼|yòu",
+  "text": "幼，幼",
+  "file": "a0519.m4a"
+ },
+ {
+  "key": "玉|yù",
+  "text": "玉，玉",
+  "file": "a0520.m4a"
+ },
+ {
+  "key": "知|zhī",
+  "text": "知，知",
+  "file": "a0521.m4a"
+ },
+ {
+  "key": "义|yì",
+  "text": "义，义",
+  "file": "a0522.m4a"
+ },
+ {
+  "key": "饭|fàn",
+  "text": "饭，饭",
+  "file": "a0523.m4a"
+ },
+ {
+  "key": "饱|bǎo",
+  "text": "饱，饱",
+  "file": "a0524.m4a"
+ },
+ {
+  "key": "茶|chá",
+  "text": "茶，茶",
+  "file": "a0525.m4a"
+ },
+ {
+  "key": "泡|pào",
+  "text": "泡，泡",
+  "file": "a0526.m4a"
+ },
+ {
+  "key": "轻|qīng",
+  "text": "轻，轻",
+  "file": "a0527.m4a"
+ },
+ {
+  "key": "穿|chuān",
+  "text": "穿，穿",
+  "file": "a0528.m4a"
+ },
+ {
+  "key": "袍|páo",
+  "text": "袍，袍",
+  "file": "a0529.m4a"
+ },
+ {
+  "key": "鞭|biān",
+  "text": "鞭，鞭",
+  "file": "a0530.m4a"
+ },
+ {
+  "key": "炮|pào",
+  "text": "炮，炮",
+  "file": "a0531.m4a"
+ },
+ {
+  "key": "诗|shī",
+  "text": "诗，诗",
+  "file": "a0532.m4a"
+ },
+ {
+  "key": "首|shǒu",
+  "text": "首，首",
+  "file": "a0533.m4a"
+ },
+ {
+  "key": "偷|tōu",
+  "text": "偷，偷",
+  "file": "a0534.m4a"
+ },
+ {
+  "key": "浮|fú",
+  "text": "浮，浮",
+  "file": "a0535.m4a"
+ },
+ {
+  "key": "萍|píng",
+  "text": "萍，萍",
+  "file": "a0536.m4a"
+ },
+ {
+  "key": "泉|quán",
+  "text": "泉，泉",
+  "file": "a0537.m4a"
+ },
+ {
+  "key": "惜|xī",
+  "text": "惜，惜",
+  "file": "a0538.m4a"
+ },
+ {
+  "key": "照|zhào",
+  "text": "照，照",
+  "file": "a0539.m4a"
+ },
+ {
+  "key": "柔|róu",
+  "text": "柔，柔",
+  "file": "a0540.m4a"
+ },
+ {
+  "key": "荷|hé",
+  "text": "荷，荷",
+  "file": "a0541.m4a"
+ },
+ {
+  "key": "露|lù",
+  "text": "露，露",
+  "file": "a0542.m4a"
+ },
+ {
+  "key": "角|jiǎo",
+  "text": "角，角",
+  "file": "a0543.m4a"
+ },
+ {
+  "key": "浪|làng",
+  "text": "浪，浪",
+  "file": "a0544.m4a"
+ },
+ {
+  "key": "迈|mài",
+  "text": "迈，迈",
+  "file": "a0545.m4a"
+ },
+ {
+  "key": "悄|qiāo",
+  "text": "悄，悄",
+  "file": "a0546.m4a"
+ },
+ {
+  "key": "泪|lèi",
+  "text": "泪，泪",
+  "file": "a0547.m4a"
+ },
+ {
+  "key": "次|cì",
+  "text": "次，次",
+  "file": "a0548.m4a"
+ },
+ {
+  "key": "给|gěi",
+  "text": "给，给",
+  "file": "a0549.m4a"
+ },
+ {
+  "key": "壳|ké",
+  "text": "壳，壳",
+  "file": "a0550.m4a"
+ },
+ {
+  "key": "虾|xiā",
+  "text": "虾，虾",
+  "file": "a0551.m4a"
+ },
+ {
+  "key": "装|zhuāng",
+  "text": "装，装",
+  "file": "a0552.m4a"
+ },
+ {
+  "key": "像|xiàng",
+  "text": "像，像",
+  "file": "a0553.m4a"
+ },
+ {
+  "key": "淘|táo",
+  "text": "淘，淘",
+  "file": "a0554.m4a"
+ },
+ {
+  "key": "娃|wá",
+  "text": "娃，娃",
+  "file": "a0555.m4a"
+ },
+ {
+  "key": "息|xī",
+  "text": "息，息",
+  "file": "a0556.m4a"
+ },
+ {
+  "key": "珠|zhū",
+  "text": "珠，珠",
+  "file": "a0557.m4a"
+ },
+ {
+  "key": "摇|yáo",
+  "text": "摇，摇",
+  "file": "a0558.m4a"
+ },
+ {
+  "key": "篮|lán",
+  "text": "篮，篮",
+  "file": "a0559.m4a"
+ },
+ {
+  "key": "亮|liàng",
+  "text": "亮，亮",
+  "file": "a0560.m4a"
+ },
+ {
+  "key": "晶|jīng",
+  "text": "晶，晶",
+  "file": "a0561.m4a"
+ },
+ {
+  "key": "停|tíng",
+  "text": "停，停",
+  "file": "a0562.m4a"
+ },
+ {
+  "key": "坪|píng",
+  "text": "坪，坪",
+  "file": "a0563.m4a"
+ },
+ {
+  "key": "展|zhǎn",
+  "text": "展，展",
+  "file": "a0564.m4a"
+ },
+ {
+  "key": "透|tòu",
+  "text": "透，透",
+  "file": "a0565.m4a"
+ },
+ {
+  "key": "翅|chì",
+  "text": "翅，翅",
+  "file": "a0566.m4a"
+ },
+ {
+  "key": "膀|bǎng",
+  "text": "膀，膀",
+  "file": "a0567.m4a"
+ },
+ {
+  "key": "朵|duǒ",
+  "text": "朵，朵",
+  "file": "a0568.m4a"
+ },
+ {
+  "key": "要|yào",
+  "text": "要，要",
+  "file": "a0569.m4a"
+ },
+ {
+  "key": "腰|yāo",
+  "text": "腰，腰",
+  "file": "a0570.m4a"
+ },
+ {
+  "key": "阴|yīn",
+  "text": "阴，阴",
+  "file": "a0571.m4a"
+ },
+ {
+  "key": "沉|chén",
+  "text": "沉，沉",
+  "file": "a0572.m4a"
+ },
+ {
+  "key": "呀|ya",
+  "text": "呀，呀",
+  "file": "a0573.m4a"
+ },
+ {
+  "key": "忙|máng",
+  "text": "忙，忙",
+  "file": "a0574.m4a"
+ },
+ {
+  "key": "呢|ne",
+  "text": "呢，呢",
+  "file": "a0575.m4a"
+ },
+ {
+  "key": "吗|ma",
+  "text": "吗，吗",
+  "file": "a0576.m4a"
+ },
+ {
+  "key": "面|miàn",
+  "text": "面，面",
+  "file": "a0577.m4a"
+ },
+ {
+  "key": "闷|mēn",
+  "text": "闷，闷",
+  "file": "a0578.m4a"
+ },
+ {
+  "key": "吧|ba",
+  "text": "吧，吧",
+  "file": "a0579.m4a"
+ },
+ {
+  "key": "消|xiāo",
+  "text": "消，消",
+  "file": "a0580.m4a"
+ },
+ {
+  "key": "棍|gùn",
+  "text": "棍，棍",
+  "file": "a0581.m4a"
+ },
+ {
+  "key": "豆|dòu",
+  "text": "豆，豆",
+  "file": "a0582.m4a"
+ },
+ {
+  "key": "汤|tāng",
+  "text": "汤，汤",
+  "file": "a0583.m4a"
+ },
+ {
+  "key": "蚊|wén",
+  "text": "蚊，蚊",
+  "file": "a0584.m4a"
+ },
+ {
+  "key": "扇|shàn",
+  "text": "扇，扇",
+  "file": "a0585.m4a"
+ },
+ {
+  "key": "椅|yǐ",
+  "text": "椅，椅",
+  "file": "a0586.m4a"
+ },
+ {
+  "key": "牵|qiān",
+  "text": "牵，牵",
+  "file": "a0587.m4a"
+ },
+ {
+  "key": "织|zhī",
+  "text": "织，织",
+  "file": "a0588.m4a"
+ },
+ {
+  "key": "斗|dòu",
+  "text": "斗，斗",
+  "file": "a0589.m4a"
+ },
+ {
+  "key": "具|jù",
+  "text": "具，具",
+  "file": "a0590.m4a"
+ },
+ {
+  "key": "铅|qiān",
+  "text": "铅，铅",
+  "file": "a0591.m4a"
+ },
+ {
+  "key": "新|xīn",
+  "text": "新，新",
+  "file": "a0592.m4a"
+ },
+ {
+  "key": "平|píng",
+  "text": "平，平",
+  "file": "a0593.m4a"
+ },
+ {
+  "key": "盒|hé",
+  "text": "盒，盒",
+  "file": "a0594.m4a"
+ },
+ {
+  "key": "些|xiē",
+  "text": "些，些",
+  "file": "a0595.m4a"
+ },
+ {
+  "key": "此|cǐ",
+  "text": "此，此",
+  "file": "a0596.m4a"
+ },
+ {
+  "key": "仔|zǐ",
+  "text": "仔，仔细的仔",
+  "file": "a0597.m4a"
+ },
+ {
+  "key": "检|jiǎn",
+  "text": "检，检",
+  "file": "a0598.m4a"
+ },
+ {
+  "key": "查|chá",
+  "text": "查，查",
+  "file": "a0599.m4a"
+ },
+ {
+  "key": "所|suǒ",
+  "text": "所，所",
+  "file": "a0600.m4a"
+ },
+ {
+  "key": "伙|huǒ",
+  "text": "伙，伙",
+  "file": "a0601.m4a"
+ },
+ {
+  "key": "伴|bàn",
+  "text": "伴，伴",
+  "file": "a0602.m4a"
+ },
+ {
+  "key": "钟|zhōng",
+  "text": "钟，钟",
+  "file": "a0603.m4a"
+ },
+ {
+  "key": "迟|chí",
+  "text": "迟，迟",
+  "file": "a0604.m4a"
+ },
+ {
+  "key": "灯|dēng",
+  "text": "灯，灯",
+  "file": "a0605.m4a"
+ },
+ {
+  "key": "等|děng",
+  "text": "等，等",
+  "file": "a0606.m4a"
+ },
+ {
+  "key": "啊|a",
+  "text": "啊，啊",
+  "file": "a0607.m4a"
+ },
+ {
+  "key": "决|jué",
+  "text": "决，决",
+  "file": "a0608.m4a"
+ },
+ {
+  "key": "定|dìng",
+  "text": "定，定",
+  "file": "a0609.m4a"
+ },
+ {
+  "key": "已|yǐ",
+  "text": "已，已",
+  "file": "a0610.m4a"
+ },
+ {
+  "key": "经|jīng",
+  "text": "经，经",
+  "file": "a0611.m4a"
+ },
+ {
+  "key": "位|wèi",
+  "text": "位，位",
+  "file": "a0612.m4a"
+ },
+ {
+  "key": "表|biǎo",
+  "text": "表，表",
+  "file": "a0613.m4a"
+ },
+ {
+  "key": "虎|hǔ",
+  "text": "虎，虎",
+  "file": "a0614.m4a"
+ },
+ {
+  "key": "熊|xióng",
+  "text": "熊，熊",
+  "file": "a0615.m4a"
+ },
+ {
+  "key": "通|tōng",
+  "text": "通，通",
+  "file": "a0616.m4a"
+ },
+ {
+  "key": "注|zhù",
+  "text": "注，注",
+  "file": "a0617.m4a"
+ },
+ {
+  "key": "意|yì",
+  "text": "意，意",
+  "file": "a0618.m4a"
+ },
+ {
+  "key": "遍|biàn",
+  "text": "遍，遍",
+  "file": "a0619.m4a"
+ },
+ {
+  "key": "百|bǎi",
+  "text": "百，百",
+  "file": "a0620.m4a"
+ },
+ {
+  "key": "为|wèi",
+  "text": "为，为",
+  "file": "a0621.m4a"
+ },
+ {
+  "key": "因|yīn",
+  "text": "因，因",
+  "file": "a0622.m4a"
+ },
+ {
+  "key": "舌|shé",
+  "text": "舌，舌",
+  "file": "a0623.m4a"
+ },
+ {
+  "key": "理|lǐ",
+  "text": "理，理",
+  "file": "a0624.m4a"
+ },
+ {
+  "key": "忘|wàng",
+  "text": "忘，忘",
+  "file": "a0625.m4a"
+ },
+ {
+  "key": "第|dì",
+  "text": "第，第",
+  "file": "a0626.m4a"
+ },
+ {
+  "key": "猴|hóu",
+  "text": "猴，猴",
+  "file": "a0627.m4a"
+ },
+ {
+  "key": "块|kuài",
+  "text": "块，块",
+  "file": "a0628.m4a"
+ },
+ {
+  "key": "结|jiē",
+  "text": "结，结果的结",
+  "file": "a0629.m4a"
+ },
+ {
+  "key": "兴|xīng",
+  "text": "兴，兴",
+  "file": "a0630.m4a"
+ },
+ {
+  "key": "掰|bāi",
+  "text": "掰，掰",
+  "file": "a0631.m4a"
+ },
+ {
+  "key": "扛|káng",
+  "text": "扛，扛",
+  "file": "a0632.m4a"
+ },
+ {
+  "key": "往|wǎng",
+  "text": "往，往",
+  "file": "a0633.m4a"
+ },
+ {
+  "key": "棵|kē",
+  "text": "棵，棵",
+  "file": "a0634.m4a"
+ },
+ {
+  "key": "满|mǎn",
+  "text": "满，满",
+  "file": "a0635.m4a"
+ },
+ {
+  "key": "扔|rēng",
+  "text": "扔，扔",
+  "file": "a0636.m4a"
+ },
+ {
+  "key": "摘|zhāi",
+  "text": "摘，摘",
+  "file": "a0637.m4a"
+ },
+ {
+  "key": "捧|pěng",
+  "text": "捧，捧",
+  "file": "a0638.m4a"
+ },
+ {
+  "key": "追|zhuī",
+  "text": "追，追",
+  "file": "a0639.m4a"
+ },
+ {
+  "key": "刷|shuā",
+  "text": "刷，刷",
+  "file": "a0640.m4a"
+ },
+ {
+  "key": "梳|shū",
+  "text": "梳，梳",
+  "file": "a0641.m4a"
+ },
+ {
+  "key": "巾|jīn",
+  "text": "巾，巾",
+  "file": "a0642.m4a"
+ },
+ {
+  "key": "皂|zào",
+  "text": "皂，皂",
+  "file": "a0643.m4a"
+ },
+ {
+  "key": "洗|xǐ",
+  "text": "洗，洗",
+  "file": "a0644.m4a"
+ },
+ {
+  "key": "澡|zǎo",
+  "text": "澡，澡",
+  "file": "a0645.m4a"
+ },
+ {
+  "key": "脸|liǎn",
+  "text": "脸，脸",
+  "file": "a0646.m4a"
+ },
+ {
+  "key": "盆|pén",
+  "text": "盆，盆",
+  "file": "a0647.m4a"
+ },
+ {
+  "key": "棉|mián",
+  "text": "棉，棉",
+  "file": "a0648.m4a"
+ },
+ {
+  "key": "姑|gū",
+  "text": "姑，姑",
+  "file": "a0649.m4a"
+ },
+ {
+  "key": "娘|niáng",
+  "text": "娘，娘",
+  "file": "a0650.m4a"
+ },
+ {
+  "key": "病|bìng",
+  "text": "病，病",
+  "file": "a0651.m4a"
+ },
+ {
+  "key": "她|tā",
+  "text": "她，她",
+  "file": "a0652.m4a"
+ },
+ {
+  "key": "治|zhì",
+  "text": "治，治",
+  "file": "a0653.m4a"
+ },
+ {
+  "key": "燕|yàn",
+  "text": "燕，燕",
+  "file": "a0654.m4a"
+ },
+ {
+  "key": "帮|bāng",
+  "text": "帮，帮",
+  "file": "a0655.m4a"
+ },
+ {
+  "key": "害|hài",
+  "text": "害，害",
+  "file": "a0656.m4a"
+ },
+ {
+  "key": "别|bié",
+  "text": "别，别",
+  "file": "a0657.m4a"
+ },
+ {
+  "key": "干|gàn",
+  "text": "干，树干的干",
+  "file": "a0658.m4a"
+ },
+ {
+  "key": "惊|jīng",
+  "text": "惊，惊",
+  "file": "a0659.m4a"
+ },
+ {
+  "key": "奇|qí",
+  "text": "奇，奇",
+  "file": "a0660.m4a"
+ },
+ {
+  "key": "咕|gū",
+  "text": "咕，咕",
+  "file": "a0661.m4a"
+ },
+ {
+  "key": "咚|dōng",
+  "text": "咚，咚",
+  "file": "a0662.m4a"
+ },
+ {
+  "key": "熟|shú",
+  "text": "熟，熟",
+  "file": "a0663.m4a"
+ },
+ {
+  "key": "掉|diào",
+  "text": "掉，掉",
+  "file": "a0664.m4a"
+ },
+ {
+  "key": "湖|hú",
+  "text": "湖，湖",
+  "file": "a0665.m4a"
+ },
+ {
+  "key": "吓|xià",
+  "text": "吓，吓",
+  "file": "a0666.m4a"
+ },
+ {
+  "key": "啦|lā",
+  "text": "啦，啦",
+  "file": "a0667.m4a"
+ },
+ {
+  "key": "鹿|lù",
+  "text": "鹿，鹿",
+  "file": "a0668.m4a"
+ },
+ {
+  "key": "象|xiàng",
+  "text": "象，象",
+  "file": "a0669.m4a"
+ },
+ {
+  "key": "野|yě",
+  "text": "野，野",
+  "file": "a0670.m4a"
+ },
+ {
+  "key": "拦|lán",
+  "text": "拦，拦",
+  "file": "a0671.m4a"
+ },
+ {
+  "key": "哪|nǎ",
+  "text": "哪，哪",
+  "file": "a0672.m4a"
+ },
+ {
+  "key": "那|nà",
+  "text": "那，那",
+  "file": "a0673.m4a"
+ },
+ {
+  "key": "领|lǐng",
+  "text": "领，领",
+  "file": "a0674.m4a"
+ },
+ {
+  "key": "壁|bì",
+  "text": "壁，壁",
+  "file": "a0675.m4a"
+ },
+ {
+  "key": "借|jiè",
+  "text": "借，借",
+  "file": "a0676.m4a"
+ },
+ {
+  "key": "咬|yǎo",
+  "text": "咬，咬",
+  "file": "a0677.m4a"
+ },
+ {
+  "key": "难|nán",
+  "text": "难，难",
+  "file": "a0678.m4a"
+ },
+ {
+  "key": "爬|pá",
+  "text": "爬，爬",
+  "file": "a0679.m4a"
+ },
+ {
+  "key": "您|nín",
+  "text": "您，您",
+  "file": "a0680.m4a"
+ },
+ {
+  "key": "拨|bō",
+  "text": "拨，拨",
+  "file": "a0681.m4a"
+ },
+ {
+  "key": "赶|gǎn",
+  "text": "赶，赶",
+  "file": "a0682.m4a"
+ },
+ {
+  "key": "摆|bǎi",
+  "text": "摆，摆",
+  "file": "a0683.m4a"
+ },
+ {
+  "key": "过|guò",
+  "text": "过，过",
+  "file": "a0684.m4a"
+ },
+ {
+  "key": "孩|hái",
+  "text": "孩，孩",
+  "file": "a0685.m4a"
+ },
+ {
+  "key": "转|zhuǎn",
+  "text": "转，转",
+  "file": "a0686.m4a"
+ },
+ {
+  "key": "吵|chǎo",
+  "text": "吵，吵",
+  "file": "a0687.m4a"
+ },
+ {
+  "key": "现|xiàn",
+  "text": "现，现",
+  "file": "a0688.m4a"
+ },
+ {
+  "key": "顶|dǐng",
+  "text": "顶，顶",
+  "file": "a0689.m4a"
+ },
+ {
+  "key": "胖|pàng",
+  "text": "胖，胖",
+  "file": "a0690.m4a"
+ },
+ {
+  "key": "票|piào",
+  "text": "票，票",
+  "file": "a0691.m4a"
+ },
+ {
+  "key": "户|hù",
+  "text": "户，户",
+  "file": "a0692.m4a"
+ },
+ {
+  "key": "交|jiāo",
+  "text": "交，交",
+  "file": "a0693.m4a"
+ },
+ {
+  "key": "父|fù",
+  "text": "父，父",
+  "file": "a0694.m4a"
+ },
+ {
+  "key": "math|数一数",
+  "text": "数一数",
+  "file": "a0695.m4a"
+ },
+ {
+  "key": "math|比一比",
+  "text": "比一比",
+  "file": "a0696.m4a"
+ },
+ {
+  "key": "math|圈一圈",
+  "text": "圈一圈",
+  "file": "a0697.m4a"
+ },
+ {
+  "key": "math|画一画",
+  "text": "画一画",
+  "file": "a0698.m4a"
+ },
+ {
+  "key": "math|填一填",
+  "text": "填一填",
+  "file": "a0699.m4a"
+ },
+ {
+  "key": "math|连一连",
+  "text": "连一连",
+  "file": "a0700.m4a"
+ },
+ {
+  "key": "math|写一写",
+  "text": "写一写",
+  "file": "a0701.m4a"
+ },
+ {
+  "key": "math|算一算",
+  "text": "算一算",
+  "file": "a0702.m4a"
+ },
+ {
+  "key": "math|涂一涂",
+  "text": "涂一涂",
+  "file": "a0703.m4a"
+ },
+ {
+  "key": "math|找一找",
+  "text": "找一找",
+  "file": "a0704.m4a"
+ },
+ {
+  "key": "math|分一分",
+  "text": "分一分",
+  "file": "a0705.m4a"
+ },
+ {
+  "key": "math|排一排",
+  "text": "排一排",
+  "file": "a0706.m4a"
+ },
+ {
+  "key": "math|照样子",
+  "text": "照样子",
+  "file": "a0707.m4a"
+ },
+ {
+  "key": "math|按顺序",
+  "text": "按顺序",
+  "file": "a0708.m4a"
+ },
+ {
+  "key": "math|几个",
+  "text": "几个",
+  "file": "a0709.m4a"
+ },
+ {
+  "key": "math|第几",
+  "text": "第几",
+  "file": "a0710.m4a"
+ },
+ {
+  "key": "math|一共",
+  "text": "一共",
+  "file": "a0711.m4a"
+ },
+ {
+  "key": "math|还剩",
+  "text": "还剩",
+  "file": "a0712.m4a"
+ },
+ {
+  "key": "math|原来",
+  "text": "原来",
+  "file": "a0713.m4a"
+ },
+ {
+  "key": "math|还有",
+  "text": "还有",
+  "file": "a0714.m4a"
+ },
+ {
+  "key": "math|多少",
+  "text": "多少",
+  "file": "a0715.m4a"
+ },
+ {
+  "key": "math|一半",
+  "text": "一半",
+  "file": "a0716.m4a"
+ },
+ {
+  "key": "math|全部",
+  "text": "全部",
+  "file": "a0717.m4a"
+ },
+ {
+  "key": "math|同样多",
+  "text": "同样多",
+  "file": "a0718.m4a"
+ },
+ {
+  "key": "math|大",
+  "text": "大",
+  "file": "a0719.m4a"
+ },
+ {
+  "key": "math|小",
+  "text": "小",
+  "file": "a0720.m4a"
+ },
+ {
+  "key": "math|多",
+  "text": "多",
+  "file": "a0721.m4a"
+ },
+ {
+  "key": "math|少",
+  "text": "少",
+  "file": "a0722.m4a"
+ },
+ {
+  "key": "math|高",
+  "text": "高",
+  "file": "a0723.m4a"
+ },
+ {
+  "key": "math|矮",
+  "text": "矮",
+  "file": "a0724.m4a"
+ },
+ {
+  "key": "math|长",
+  "text": "长",
+  "file": "a0725.m4a"
+ },
+ {
+  "key": "math|短",
+  "text": "短",
+  "file": "a0726.m4a"
+ },
+ {
+  "key": "math|最多",
+  "text": "最多",
+  "file": "a0727.m4a"
+ },
+ {
+  "key": "math|最少",
+  "text": "最少",
+  "file": "a0728.m4a"
+ },
+ {
+  "key": "math|更大",
+  "text": "更大",
+  "file": "a0729.m4a"
+ },
+ {
+  "key": "math|更小",
+  "text": "更小",
+  "file": "a0730.m4a"
+ },
+ {
+  "key": "math|一样",
+  "text": "一样",
+  "file": "a0731.m4a"
+ },
+ {
+  "key": "math|加",
+  "text": "加",
+  "file": "a0732.m4a"
+ },
+ {
+  "key": "math|减",
+  "text": "减",
+  "file": "a0733.m4a"
+ },
+ {
+  "key": "math|加法",
+  "text": "加法",
+  "file": "a0734.m4a"
+ },
+ {
+  "key": "math|减法",
+  "text": "减法",
+  "file": "a0735.m4a"
+ },
+ {
+  "key": "math|和",
+  "text": "和",
+  "file": "a0736.m4a"
+ },
+ {
+  "key": "math|差",
+  "text": "差",
+  "file": "a0737.m4a"
+ },
+ {
+  "key": "math|得数",
+  "text": "得数",
+  "file": "a0738.m4a"
+ },
+ {
+  "key": "math|算式",
+  "text": "算式",
+  "file": "a0739.m4a"
+ },
+ {
+  "key": "math|又来了",
+  "text": "又来了",
+  "file": "a0740.m4a"
+ },
+ {
+  "key": "math|拿走了",
+  "text": "拿走了",
+  "file": "a0741.m4a"
+ },
+ {
+  "key": "math|飞走了",
+  "text": "飞走了",
+  "file": "a0742.m4a"
+ },
+ {
+  "key": "math|合起来",
+  "text": "合起来",
+  "file": "a0743.m4a"
+ },
+ {
+  "key": "math|分成",
+  "text": "分成",
+  "file": "a0744.m4a"
+ },
+ {
+  "key": "math|上",
+  "text": "上",
+  "file": "a0745.m4a"
+ },
+ {
+  "key": "math|下",
+  "text": "下",
+  "file": "a0746.m4a"
+ },
+ {
+  "key": "math|左",
+  "text": "左",
+  "file": "a0747.m4a"
+ },
+ {
+  "key": "math|右",
+  "text": "右",
+  "file": "a0748.m4a"
+ },
+ {
+  "key": "math|前",
+  "text": "前",
+  "file": "a0749.m4a"
+ },
+ {
+  "key": "math|后",
+  "text": "后",
+  "file": "a0750.m4a"
+ },
+ {
+  "key": "math|里",
+  "text": "里",
+  "file": "a0751.m4a"
+ },
+ {
+  "key": "math|外",
+  "text": "外",
+  "file": "a0752.m4a"
+ },
+ {
+  "key": "math|中间",
+  "text": "中间",
+  "file": "a0753.m4a"
+ },
+ {
+  "key": "math|旁边",
+  "text": "旁边",
+  "file": "a0754.m4a"
+ },
+ {
+  "key": "math|相邻",
+  "text": "相邻",
+  "file": "a0755.m4a"
+ },
+ {
+  "key": "math|前面",
+  "text": "前面",
+  "file": "a0756.m4a"
+ },
+ {
+  "key": "math|后面",
+  "text": "后面",
+  "file": "a0757.m4a"
+ },
+ {
+  "key": "math|上面",
+  "text": "上面",
+  "file": "a0758.m4a"
+ },
+ {
+  "key": "math|下面",
+  "text": "下面",
+  "file": "a0759.m4a"
+ },
+ {
+  "key": "math|从左往右",
+  "text": "从左往右",
+  "file": "a0760.m4a"
+ },
+ {
+  "key": "math|从右往左",
+  "text": "从右往左",
+  "file": "a0761.m4a"
+ },
+ {
+  "key": "math|从前往后",
+  "text": "从前往后",
+  "file": "a0762.m4a"
+ },
+ {
+  "key": "math|图形",
+  "text": "图形",
+  "file": "a0763.m4a"
+ },
+ {
+  "key": "math|圆形",
+  "text": "圆形",
+  "file": "a0764.m4a"
+ },
+ {
+  "key": "math|正方形",
+  "text": "正方形",
+  "file": "a0765.m4a"
+ },
+ {
+  "key": "math|三角形",
+  "text": "三角形",
+  "file": "a0766.m4a"
+ },
+ {
+  "key": "math|长方体",
+  "text": "长方体",
+  "file": "a0767.m4a"
+ },
+ {
+  "key": "math|正方体",
+  "text": "正方体",
+  "file": "a0768.m4a"
+ },
+ {
+  "key": "math|圆柱",
+  "text": "圆柱",
+  "file": "a0769.m4a"
+ },
+ {
+  "key": "math|球",
+  "text": "球",
+  "file": "a0770.m4a"
+ },
+ {
+  "key": "math|个",
+  "text": "个",
+  "file": "a0771.m4a"
+ },
+ {
+  "key": "math|只",
+  "text": "只",
+  "file": "a0772.m4a"
+ },
+ {
+  "key": "math|条",
+  "text": "条",
+  "file": "a0773.m4a"
+ },
+ {
+  "key": "math|张",
+  "text": "张",
+  "file": "a0774.m4a"
+ },
+ {
+  "key": "math|本",
+  "text": "本",
+  "file": "a0775.m4a"
+ },
+ {
+  "key": "math|支",
+  "text": "支",
+  "file": "a0776.m4a"
+ },
+ {
+  "key": "math|朵",
+  "text": "朵",
+  "file": "a0777.m4a"
+ },
+ {
+  "key": "math|棵",
+  "text": "棵",
+  "file": "a0778.m4a"
+ },
+ {
+  "key": "math|块",
+  "text": "块",
+  "file": "a0779.m4a"
+ },
+ {
+  "key": "math|片",
+  "text": "片",
+  "file": "a0780.m4a"
+ },
+ {
+  "key": "math|瓶",
+  "text": "瓶",
+  "file": "a0781.m4a"
+ },
+ {
+  "key": "math|头",
+  "text": "头",
+  "file": "a0782.m4a"
+ },
+ {
+  "key": "math|匹",
+  "text": "匹",
+  "file": "a0783.m4a"
+ },
+ {
+  "key": "math|辆",
+  "text": "辆",
+  "file": "a0784.m4a"
+ }
+]

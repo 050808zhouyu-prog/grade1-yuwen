@@ -1,0 +1,6564 @@
+{
+ "volumes": [
+  {
+   "id": "v1",
+   "name": "一年级上册",
+   "units": [
+    {
+     "unit": 1,
+     "name": "第一单元 · 识字",
+     "lessons": [
+      {
+       "id": "v1-u1-l1",
+       "key": "识字1",
+       "title": "天地人",
+       "chars": [
+        {
+         "c": "天",
+         "p": "tiān",
+         "write": false,
+         "read": true,
+         "audio": "a0000.m4a"
+        },
+        {
+         "c": "地",
+         "p": "dì",
+         "write": false,
+         "read": true,
+         "audio": "a0001.m4a"
+        },
+        {
+         "c": "人",
+         "p": "rén",
+         "write": false,
+         "read": true,
+         "audio": "a0002.m4a"
+        },
+        {
+         "c": "你",
+         "p": "nǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0003.m4a"
+        },
+        {
+         "c": "我",
+         "p": "wǒ",
+         "write": false,
+         "read": true,
+         "audio": "a0004.m4a"
+        },
+        {
+         "c": "他",
+         "p": "tā",
+         "write": false,
+         "read": true,
+         "audio": "a0005.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u1-l2",
+       "key": "识字2",
+       "title": "金木水火土",
+       "chars": [
+        {
+         "c": "一",
+         "p": "yī",
+         "write": true,
+         "read": true,
+         "audio": "a0006.m4a"
+        },
+        {
+         "c": "二",
+         "p": "èr",
+         "write": true,
+         "read": true,
+         "audio": "a0007.m4a"
+        },
+        {
+         "c": "三",
+         "p": "sān",
+         "write": true,
+         "read": true,
+         "audio": "a0008.m4a"
+        },
+        {
+         "c": "四",
+         "p": "sì",
+         "write": false,
+         "read": true,
+         "audio": "a0009.m4a"
+        },
+        {
+         "c": "五",
+         "p": "wǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0010.m4a"
+        },
+        {
+         "c": "上",
+         "p": "shàng",
+         "write": true,
+         "read": true,
+         "audio": "a0011.m4a"
+        },
+        {
+         "c": "下",
+         "p": "xià",
+         "write": false,
+         "read": true,
+         "audio": "a0012.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u1-l3",
+       "key": "识字3",
+       "title": "口耳目手足",
+       "chars": [
+        {
+         "c": "口",
+         "p": "kǒu",
+         "write": true,
+         "read": true,
+         "audio": "a0013.m4a"
+        },
+        {
+         "c": "耳",
+         "p": "ěr",
+         "write": true,
+         "read": true,
+         "audio": "a0014.m4a"
+        },
+        {
+         "c": "目",
+         "p": "mù",
+         "write": true,
+         "read": true,
+         "audio": "a0015.m4a"
+        },
+        {
+         "c": "手",
+         "p": "shǒu",
+         "write": true,
+         "read": true,
+         "audio": "a0016.m4a"
+        },
+        {
+         "c": "足",
+         "p": "zú",
+         "write": false,
+         "read": true,
+         "audio": "a0017.m4a"
+        },
+        {
+         "c": "站",
+         "p": "zhàn",
+         "write": false,
+         "read": true,
+         "audio": "a0018.m4a"
+        },
+        {
+         "c": "坐",
+         "p": "zuò",
+         "write": false,
+         "read": true,
+         "audio": "a0019.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u1-l4",
+       "key": "识字4",
+       "title": "日月山川",
+       "chars": [
+        {
+         "c": "日",
+         "p": "rì",
+         "write": true,
+         "read": true,
+         "audio": "a0020.m4a"
+        },
+        {
+         "c": "月",
+         "p": "yuè",
+         "write": false,
+         "read": true,
+         "audio": "a0021.m4a"
+        },
+        {
+         "c": "山",
+         "p": "shān",
+         "write": false,
+         "read": true,
+         "audio": "a0022.m4a"
+        },
+        {
+         "c": "川",
+         "p": "chuān",
+         "write": false,
+         "read": true,
+         "audio": "a0023.m4a"
+        },
+        {
+         "c": "水",
+         "p": "shuǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0024.m4a"
+        },
+        {
+         "c": "火",
+         "p": "huǒ",
+         "write": true,
+         "read": true,
+         "audio": "a0025.m4a"
+        },
+        {
+         "c": "田",
+         "p": "tián",
+         "write": true,
+         "read": true,
+         "audio": "a0026.m4a"
+        },
+        {
+         "c": "禾",
+         "p": "hé",
+         "write": true,
+         "read": true,
+         "audio": "a0027.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u1-l5",
+       "key": "园地一",
+       "title": "语文园地一",
+       "chars": [
+        {
+         "c": "六",
+         "p": "liù",
+         "write": true,
+         "read": true,
+         "audio": "a0028.m4a"
+        },
+        {
+         "c": "七",
+         "p": "qī",
+         "write": true,
+         "read": true,
+         "audio": "a0029.m4a"
+        },
+        {
+         "c": "八",
+         "p": "bā",
+         "write": true,
+         "read": true,
+         "audio": "a0030.m4a"
+        },
+        {
+         "c": "九",
+         "p": "jiǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0031.m4a"
+        },
+        {
+         "c": "十",
+         "p": "shí",
+         "write": true,
+         "read": true,
+         "audio": "a0032.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 2,
+     "name": "第二单元 · 汉语拼音",
+     "lessons": [
+      {
+       "id": "v1-u2-l1",
+       "key": "拼音1",
+       "title": "a o e",
+       "chars": []
+      },
+      {
+       "id": "v1-u2-l2",
+       "key": "拼音2",
+       "title": "i u ü",
+       "chars": []
+      },
+      {
+       "id": "v1-u2-l3",
+       "key": "拼音3",
+       "title": "b p m f",
+       "chars": [
+        {
+         "c": "爸",
+         "p": "bà",
+         "write": false,
+         "read": true,
+         "audio": "a0033.m4a"
+        },
+        {
+         "c": "妈",
+         "p": "mā",
+         "write": false,
+         "read": true,
+         "audio": "a0034.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u2-l4",
+       "key": "拼音4",
+       "title": "d t n l",
+       "chars": [
+        {
+         "c": "大",
+         "p": "dà",
+         "write": false,
+         "read": true,
+         "audio": "a0035.m4a"
+        },
+        {
+         "c": "马",
+         "p": "mǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0036.m4a"
+        },
+        {
+         "c": "路",
+         "p": "lù",
+         "write": false,
+         "read": true,
+         "audio": "a0037.m4a"
+        },
+        {
+         "c": "土",
+         "p": "tǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0038.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u2-l5",
+       "key": "园地二",
+       "title": "语文园地二",
+       "chars": [
+        {
+         "c": "本",
+         "p": "běn",
+         "write": false,
+         "read": true,
+         "audio": "a0039.m4a"
+        },
+        {
+         "c": "学",
+         "p": "xué",
+         "write": false,
+         "read": true,
+         "audio": "a0040.m4a"
+        },
+        {
+         "c": "校",
+         "p": "xiào",
+         "write": false,
+         "read": true,
+         "audio": "a0041.m4a"
+        },
+        {
+         "c": "班",
+         "p": "bān",
+         "write": false,
+         "read": true,
+         "audio": "a0042.m4a"
+        },
+        {
+         "c": "级",
+         "p": "jí",
+         "write": false,
+         "read": true,
+         "audio": "a0043.m4a"
+        },
+        {
+         "c": "姓",
+         "p": "xìng",
+         "write": false,
+         "read": true,
+         "audio": "a0044.m4a"
+        },
+        {
+         "c": "名",
+         "p": "míng",
+         "write": false,
+         "read": true,
+         "audio": "a0045.m4a"
+        },
+        {
+         "c": "王",
+         "p": "wáng",
+         "write": true,
+         "read": true,
+         "audio": "a0046.m4a"
+        },
+        {
+         "c": "九",
+         "p": "jiǔ",
+         "write": true,
+         "read": false,
+         "audio": "a0031.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 3,
+     "name": "第三单元 · 汉语拼音",
+     "lessons": [
+      {
+       "id": "v1-u3-l1",
+       "key": "拼音5",
+       "title": "g k h",
+       "chars": [
+        {
+         "c": "哥",
+         "p": "gē",
+         "write": false,
+         "read": true,
+         "audio": "a0047.m4a"
+        },
+        {
+         "c": "弟",
+         "p": "dì",
+         "write": false,
+         "read": true,
+         "audio": "a0048.m4a"
+        },
+        {
+         "c": "画",
+         "p": "huà",
+         "write": false,
+         "read": true,
+         "audio": "a0049.m4a"
+        },
+        {
+         "c": "花",
+         "p": "huā",
+         "write": false,
+         "read": true,
+         "audio": "a0050.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u3-l2",
+       "key": "拼音6",
+       "title": "j q x",
+       "chars": [
+        {
+         "c": "打",
+         "p": "dǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0051.m4a"
+        },
+        {
+         "c": "棋",
+         "p": "qí",
+         "write": false,
+         "read": true,
+         "audio": "a0052.m4a"
+        },
+        {
+         "c": "积",
+         "p": "jī",
+         "write": false,
+         "read": true,
+         "audio": "a0053.m4a"
+        },
+        {
+         "c": "木",
+         "p": "mù",
+         "write": false,
+         "read": true,
+         "audio": "a0054.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u3-l3",
+       "key": "拼音7",
+       "title": "z c s",
+       "chars": [
+        {
+         "c": "字",
+         "p": "zì",
+         "write": false,
+         "read": true,
+         "audio": "a0055.m4a"
+        },
+        {
+         "c": "词",
+         "p": "cí",
+         "write": false,
+         "read": true,
+         "audio": "a0056.m4a"
+        },
+        {
+         "c": "句",
+         "p": "jù",
+         "write": false,
+         "read": true,
+         "audio": "a0057.m4a"
+        },
+        {
+         "c": "子",
+         "p": "zǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0058.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u3-l4",
+       "key": "拼音8",
+       "title": "zh ch sh r",
+       "chars": [
+        {
+         "c": "桌",
+         "p": "zhuō",
+         "write": false,
+         "read": true,
+         "audio": "a0059.m4a"
+        },
+        {
+         "c": "纸",
+         "p": "zhǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0060.m4a"
+        },
+        {
+         "c": "读",
+         "p": "dú",
+         "write": false,
+         "read": true,
+         "audio": "a0061.m4a"
+        },
+        {
+         "c": "书",
+         "p": "shū",
+         "write": false,
+         "read": true,
+         "audio": "a0062.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u3-l5",
+       "key": "拼音9",
+       "title": "y w",
+       "chars": [
+        {
+         "c": "鱼",
+         "p": "yú",
+         "write": false,
+         "read": true,
+         "audio": "a0063.m4a"
+        },
+        {
+         "c": "鸭",
+         "p": "yā",
+         "write": false,
+         "read": true,
+         "audio": "a0064.m4a"
+        },
+        {
+         "c": "乌",
+         "p": "wū",
+         "write": false,
+         "read": true,
+         "audio": "a0065.m4a"
+        },
+        {
+         "c": "鸦",
+         "p": "yā",
+         "write": false,
+         "read": true,
+         "audio": "a0066.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u3-l6",
+       "key": "园地三",
+       "title": "语文园地三",
+       "chars": [
+        {
+         "c": "午",
+         "p": "wǔ",
+         "write": true,
+         "read": true,
+         "audio": "a0067.m4a"
+        },
+        {
+         "c": "星",
+         "p": "xīng",
+         "write": false,
+         "read": true,
+         "audio": "a0068.m4a"
+        },
+        {
+         "c": "期",
+         "p": "qī",
+         "write": false,
+         "read": true,
+         "audio": "a0069.m4a"
+        },
+        {
+         "c": "语",
+         "p": "yǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0070.m4a"
+        },
+        {
+         "c": "文",
+         "p": "wén",
+         "write": false,
+         "read": true,
+         "audio": "a0071.m4a"
+        },
+        {
+         "c": "数",
+         "p": "shù",
+         "write": false,
+         "read": true,
+         "audio": "a0072.m4a"
+        },
+        {
+         "c": "写",
+         "p": "xiě",
+         "write": false,
+         "read": true,
+         "audio": "a0073.m4a"
+        },
+        {
+         "c": "会",
+         "p": "huì",
+         "write": false,
+         "read": true,
+         "audio": "a0074.m4a"
+        },
+        {
+         "c": "下",
+         "p": "xià",
+         "write": true,
+         "read": false,
+         "audio": "a0012.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 4,
+     "name": "第四单元 · 汉语拼音",
+     "lessons": [
+      {
+       "id": "v1-u4-l1",
+       "key": "拼音10",
+       "title": "ai ei ui",
+       "chars": [
+        {
+         "c": "白",
+         "p": "bái",
+         "write": false,
+         "read": true,
+         "audio": "a0075.m4a"
+        },
+        {
+         "c": "菜",
+         "p": "cài",
+         "write": false,
+         "read": true,
+         "audio": "a0076.m4a"
+        },
+        {
+         "c": "西",
+         "p": "xī",
+         "write": false,
+         "read": true,
+         "audio": "a0077.m4a"
+        },
+        {
+         "c": "瓜",
+         "p": "guā",
+         "write": false,
+         "read": true,
+         "audio": "a0078.m4a"
+        },
+        {
+         "c": "果",
+         "p": "guǒ",
+         "write": false,
+         "read": true,
+         "audio": "a0079.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u4-l2",
+       "key": "拼音11",
+       "title": "ao ou iu",
+       "chars": [
+        {
+         "c": "小",
+         "p": "xiǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0080.m4a"
+        },
+        {
+         "c": "桥",
+         "p": "qiáo",
+         "write": false,
+         "read": true,
+         "audio": "a0081.m4a"
+        },
+        {
+         "c": "流",
+         "p": "liú",
+         "write": false,
+         "read": true,
+         "audio": "a0082.m4a"
+        },
+        {
+         "c": "柳",
+         "p": "liǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0083.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u4-l3",
+       "key": "拼音12",
+       "title": "ie üe er",
+       "chars": [
+        {
+         "c": "开",
+         "p": "kāi",
+         "write": false,
+         "read": true,
+         "audio": "a0084.m4a"
+        },
+        {
+         "c": "雪",
+         "p": "xuě",
+         "write": false,
+         "read": true,
+         "audio": "a0085.m4a"
+        },
+        {
+         "c": "夜",
+         "p": "yè",
+         "write": false,
+         "read": true,
+         "audio": "a0086.m4a"
+        },
+        {
+         "c": "色",
+         "p": "sè",
+         "write": false,
+         "read": true,
+         "audio": "a0087.m4a"
+        },
+        {
+         "c": "美",
+         "p": "měi",
+         "write": false,
+         "read": true,
+         "audio": "a0088.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u4-l4",
+       "key": "拼音13",
+       "title": "an en in un ün",
+       "chars": [
+        {
+         "c": "蓝",
+         "p": "lán",
+         "write": false,
+         "read": true,
+         "audio": "a0089.m4a"
+        },
+        {
+         "c": "云",
+         "p": "yún",
+         "write": false,
+         "read": true,
+         "audio": "a0090.m4a"
+        },
+        {
+         "c": "草",
+         "p": "cǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0091.m4a"
+        },
+        {
+         "c": "原",
+         "p": "yuán",
+         "write": false,
+         "read": true,
+         "audio": "a0092.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u4-l5",
+       "key": "拼音14",
+       "title": "ang eng ing ong",
+       "chars": [
+        {
+         "c": "冰",
+         "p": "bīng",
+         "write": false,
+         "read": true,
+         "audio": "a0093.m4a"
+        },
+        {
+         "c": "自",
+         "p": "zì",
+         "write": false,
+         "read": true,
+         "audio": "a0094.m4a"
+        },
+        {
+         "c": "行",
+         "p": "xíng",
+         "write": false,
+         "read": true,
+         "audio": "a0095.m4a"
+        },
+        {
+         "c": "车",
+         "p": "chē",
+         "write": false,
+         "read": true,
+         "audio": "a0096.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u4-l6",
+       "key": "园地四",
+       "title": "语文园地四",
+       "chars": [
+        {
+         "c": "晚",
+         "p": "wǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0097.m4a"
+        },
+        {
+         "c": "昨",
+         "p": "zuó",
+         "write": false,
+         "read": true,
+         "audio": "a0098.m4a"
+        },
+        {
+         "c": "今",
+         "p": "jīn",
+         "write": false,
+         "read": true,
+         "audio": "a0099.m4a"
+        },
+        {
+         "c": "明",
+         "p": "míng",
+         "write": false,
+         "read": true,
+         "audio": "a0100.m4a"
+        },
+        {
+         "c": "个",
+         "p": "gè",
+         "write": true,
+         "read": true,
+         "audio": "a0101.m4a"
+        },
+        {
+         "c": "这",
+         "p": "zhè",
+         "write": false,
+         "read": true,
+         "audio": "a0102.m4a"
+        },
+        {
+         "c": "去",
+         "p": "qù",
+         "write": true,
+         "read": true,
+         "audio": "a0103.m4a"
+        },
+        {
+         "c": "年",
+         "p": "nián",
+         "write": false,
+         "read": true,
+         "audio": "a0104.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 5,
+     "name": "第五单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v1-u5-l1",
+       "key": "阅读1",
+       "title": "秋天",
+       "chars": [
+        {
+         "c": "秋",
+         "p": "qiū",
+         "write": false,
+         "read": true,
+         "audio": "a0105.m4a"
+        },
+        {
+         "c": "气",
+         "p": "qì",
+         "write": false,
+         "read": true,
+         "audio": "a0106.m4a"
+        },
+        {
+         "c": "了",
+         "p": "le",
+         "write": true,
+         "read": true,
+         "audio": "a0107.m4a"
+        },
+        {
+         "c": "树",
+         "p": "shù",
+         "write": false,
+         "read": true,
+         "audio": "a0108.m4a"
+        },
+        {
+         "c": "叶",
+         "p": "yè",
+         "write": false,
+         "read": true,
+         "audio": "a0109.m4a"
+        },
+        {
+         "c": "黄",
+         "p": "huáng",
+         "write": false,
+         "read": true,
+         "audio": "a0110.m4a"
+        },
+        {
+         "c": "片",
+         "p": "piàn",
+         "write": false,
+         "read": true,
+         "audio": "a0111.m4a"
+        },
+        {
+         "c": "从",
+         "p": "cóng",
+         "write": false,
+         "read": true,
+         "audio": "a0112.m4a"
+        },
+        {
+         "c": "来",
+         "p": "lái",
+         "write": false,
+         "read": true,
+         "audio": "a0113.m4a"
+        },
+        {
+         "c": "飞",
+         "p": "fēi",
+         "write": false,
+         "read": true,
+         "audio": "a0114.m4a"
+        },
+        {
+         "c": "子",
+         "p": "zǐ",
+         "write": true,
+         "read": false,
+         "audio": "a0058.m4a"
+        },
+        {
+         "c": "大",
+         "p": "dà",
+         "write": true,
+         "read": false,
+         "audio": "a0035.m4a"
+        },
+        {
+         "c": "人",
+         "p": "rén",
+         "write": true,
+         "read": false,
+         "audio": "a0002.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u5-l2",
+       "key": "阅读2",
+       "title": "江南",
+       "chars": [
+        {
+         "c": "江",
+         "p": "jiāng",
+         "write": false,
+         "read": true,
+         "audio": "a0115.m4a"
+        },
+        {
+         "c": "南",
+         "p": "nán",
+         "write": false,
+         "read": true,
+         "audio": "a0116.m4a"
+        },
+        {
+         "c": "可",
+         "p": "kě",
+         "write": true,
+         "read": true,
+         "audio": "a0117.m4a"
+        },
+        {
+         "c": "采",
+         "p": "cǎi",
+         "write": false,
+         "read": true,
+         "audio": "a0118.m4a"
+        },
+        {
+         "c": "莲",
+         "p": "lián",
+         "write": false,
+         "read": true,
+         "audio": "a0119.m4a"
+        },
+        {
+         "c": "戏",
+         "p": "xì",
+         "write": false,
+         "read": true,
+         "audio": "a0120.m4a"
+        },
+        {
+         "c": "间",
+         "p": "jiān",
+         "write": false,
+         "read": true,
+         "audio": "a0121.m4a"
+        },
+        {
+         "c": "东",
+         "p": "dōng",
+         "write": true,
+         "read": true,
+         "audio": "a0122.m4a"
+        },
+        {
+         "c": "北",
+         "p": "běi",
+         "write": false,
+         "read": true,
+         "audio": "a0123.m4a"
+        },
+        {
+         "c": "叶",
+         "p": "yè",
+         "write": true,
+         "read": false,
+         "audio": "a0109.m4a"
+        },
+        {
+         "c": "西",
+         "p": "xī",
+         "write": true,
+         "read": false,
+         "audio": "a0077.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u5-l3",
+       "key": "阅读3",
+       "title": "雪地里的小画家",
+       "chars": [
+        {
+         "c": "的",
+         "p": "de",
+         "write": false,
+         "read": true,
+         "audio": "a0124.m4a"
+        },
+        {
+         "c": "家",
+         "p": "jiā",
+         "write": false,
+         "read": true,
+         "audio": "a0125.m4a"
+        },
+        {
+         "c": "鸡",
+         "p": "jī",
+         "write": false,
+         "read": true,
+         "audio": "a0126.m4a"
+        },
+        {
+         "c": "竹",
+         "p": "zhú",
+         "write": true,
+         "read": true,
+         "audio": "a0127.m4a"
+        },
+        {
+         "c": "牙",
+         "p": "yá",
+         "write": true,
+         "read": true,
+         "audio": "a0128.m4a"
+        },
+        {
+         "c": "用",
+         "p": "yòng",
+         "write": true,
+         "read": true,
+         "audio": "a0129.m4a"
+        },
+        {
+         "c": "几",
+         "p": "jǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0130.m4a"
+        },
+        {
+         "c": "步",
+         "p": "bù",
+         "write": false,
+         "read": true,
+         "audio": "a0131.m4a"
+        },
+        {
+         "c": "没",
+         "p": "méi",
+         "write": false,
+         "read": true,
+         "audio": "a0132.m4a"
+        },
+        {
+         "c": "参",
+         "p": "cān",
+         "write": false,
+         "read": true,
+         "audio": "a0133.m4a"
+        },
+        {
+         "c": "加",
+         "p": "jiā",
+         "write": false,
+         "read": true,
+         "audio": "a0134.m4a"
+        },
+        {
+         "c": "马",
+         "p": "mǎ",
+         "write": true,
+         "read": false,
+         "audio": "a0036.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u5-l4",
+       "key": "阅读4",
+       "title": "四季",
+       "chars": [
+        {
+         "c": "鸟",
+         "p": "niǎo",
+         "write": true,
+         "read": true,
+         "audio": "a0135.m4a"
+        },
+        {
+         "c": "说",
+         "p": "shuō",
+         "write": false,
+         "read": true,
+         "audio": "a0136.m4a"
+        },
+        {
+         "c": "是",
+         "p": "shì",
+         "write": true,
+         "read": true,
+         "audio": "a0137.m4a"
+        },
+        {
+         "c": "春",
+         "p": "chūn",
+         "write": false,
+         "read": true,
+         "audio": "a0138.m4a"
+        },
+        {
+         "c": "青",
+         "p": "qīng",
+         "write": false,
+         "read": true,
+         "audio": "a0139.m4a"
+        },
+        {
+         "c": "蛙",
+         "p": "wā",
+         "write": false,
+         "read": true,
+         "audio": "a0140.m4a"
+        },
+        {
+         "c": "夏",
+         "p": "xià",
+         "write": false,
+         "read": true,
+         "audio": "a0141.m4a"
+        },
+        {
+         "c": "着",
+         "p": "zhe",
+         "write": false,
+         "read": true,
+         "audio": "a0142.m4a"
+        },
+        {
+         "c": "皮",
+         "p": "pí",
+         "write": false,
+         "read": true,
+         "audio": "a0143.m4a"
+        },
+        {
+         "c": "地",
+         "p": "dì",
+         "write": false,
+         "read": true,
+         "audio": "a0001.m4a"
+        },
+        {
+         "c": "就",
+         "p": "jiù",
+         "write": false,
+         "read": true,
+         "audio": "a0144.m4a"
+        },
+        {
+         "c": "冬",
+         "p": "dōng",
+         "write": false,
+         "read": true,
+         "audio": "a0145.m4a"
+        },
+        {
+         "c": "四",
+         "p": "sì",
+         "write": true,
+         "read": false,
+         "audio": "a0009.m4a"
+        },
+        {
+         "c": "小",
+         "p": "xiǎo",
+         "write": true,
+         "read": false,
+         "audio": "a0080.m4a"
+        },
+        {
+         "c": "天",
+         "p": "tiān",
+         "write": true,
+         "read": false,
+         "audio": "a0000.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u5-l5",
+       "key": "园地五",
+       "title": "语文园地五",
+       "chars": [
+        {
+         "c": "男",
+         "p": "nán",
+         "write": false,
+         "read": true,
+         "audio": "a0146.m4a"
+        },
+        {
+         "c": "女",
+         "p": "nǚ",
+         "write": true,
+         "read": true,
+         "audio": "a0147.m4a"
+        },
+        {
+         "c": "关",
+         "p": "guān",
+         "write": true,
+         "read": true,
+         "audio": "a0148.m4a"
+        },
+        {
+         "c": "正",
+         "p": "zhèng",
+         "write": false,
+         "read": true,
+         "audio": "a0149.m4a"
+        },
+        {
+         "c": "反",
+         "p": "fǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0150.m4a"
+        },
+        {
+         "c": "先",
+         "p": "xiān",
+         "write": true,
+         "read": true,
+         "audio": "a0151.m4a"
+        },
+        {
+         "c": "后",
+         "p": "hòu",
+         "write": false,
+         "read": true,
+         "audio": "a0152.m4a"
+        },
+        {
+         "c": "内",
+         "p": "nèi",
+         "write": false,
+         "read": true,
+         "audio": "a0153.m4a"
+        },
+        {
+         "c": "外",
+         "p": "wài",
+         "write": false,
+         "read": true,
+         "audio": "a0154.m4a"
+        },
+        {
+         "c": "开",
+         "p": "kāi",
+         "write": true,
+         "read": false,
+         "audio": "a0084.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 6,
+     "name": "第六单元 · 识字",
+     "lessons": [
+      {
+       "id": "v1-u6-l1",
+       "key": "识字5",
+       "title": "对韵歌",
+       "chars": [
+        {
+         "c": "对",
+         "p": "duì",
+         "write": false,
+         "read": true,
+         "audio": "a0155.m4a"
+        },
+        {
+         "c": "歌",
+         "p": "gē",
+         "write": false,
+         "read": true,
+         "audio": "a0156.m4a"
+        },
+        {
+         "c": "雨",
+         "p": "yǔ",
+         "write": true,
+         "read": true,
+         "audio": "a0157.m4a"
+        },
+        {
+         "c": "风",
+         "p": "fēng",
+         "write": false,
+         "read": true,
+         "audio": "a0158.m4a"
+        },
+        {
+         "c": "虫",
+         "p": "chóng",
+         "write": true,
+         "read": true,
+         "audio": "a0159.m4a"
+        },
+        {
+         "c": "清",
+         "p": "qīng",
+         "write": false,
+         "read": true,
+         "audio": "a0160.m4a"
+        },
+        {
+         "c": "绿",
+         "p": "lǜ",
+         "write": false,
+         "read": true,
+         "audio": "a0161.m4a"
+        },
+        {
+         "c": "桃",
+         "p": "táo",
+         "write": false,
+         "read": true,
+         "audio": "a0162.m4a"
+        },
+        {
+         "c": "红",
+         "p": "hóng",
+         "write": false,
+         "read": true,
+         "audio": "a0163.m4a"
+        },
+        {
+         "c": "云",
+         "p": "yún",
+         "write": true,
+         "read": false,
+         "audio": "a0090.m4a"
+        },
+        {
+         "c": "山",
+         "p": "shān",
+         "write": true,
+         "read": false,
+         "audio": "a0022.m4a"
+        },
+        {
+         "c": "水",
+         "p": "shuǐ",
+         "write": true,
+         "read": false,
+         "audio": "a0024.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u6-l2",
+       "key": "识字6",
+       "title": "日月明",
+       "chars": [
+        {
+         "c": "力",
+         "p": "lì",
+         "write": true,
+         "read": true,
+         "audio": "a0164.m4a"
+        },
+        {
+         "c": "尖",
+         "p": "jiān",
+         "write": false,
+         "read": true,
+         "audio": "a0165.m4a"
+        },
+        {
+         "c": "尘",
+         "p": "chén",
+         "write": false,
+         "read": true,
+         "audio": "a0166.m4a"
+        },
+        {
+         "c": "众",
+         "p": "zhòng",
+         "write": false,
+         "read": true,
+         "audio": "a0167.m4a"
+        },
+        {
+         "c": "双",
+         "p": "shuāng",
+         "write": false,
+         "read": true,
+         "audio": "a0168.m4a"
+        },
+        {
+         "c": "林",
+         "p": "lín",
+         "write": false,
+         "read": true,
+         "audio": "a0169.m4a"
+        },
+        {
+         "c": "森",
+         "p": "sēn",
+         "write": false,
+         "read": true,
+         "audio": "a0170.m4a"
+        },
+        {
+         "c": "不",
+         "p": "bù",
+         "write": false,
+         "read": true,
+         "audio": "a0171.m4a"
+        },
+        {
+         "c": "条",
+         "p": "tiáo",
+         "write": false,
+         "read": true,
+         "audio": "a0172.m4a"
+        },
+        {
+         "c": "心",
+         "p": "xīn",
+         "write": true,
+         "read": true,
+         "audio": "a0173.m4a"
+        },
+        {
+         "c": "金",
+         "p": "jīn",
+         "write": false,
+         "read": true,
+         "audio": "a0174.m4a"
+        },
+        {
+         "c": "男",
+         "p": "nán",
+         "write": true,
+         "read": false,
+         "audio": "a0146.m4a"
+        },
+        {
+         "c": "土",
+         "p": "tǔ",
+         "write": true,
+         "read": false,
+         "audio": "a0038.m4a"
+        },
+        {
+         "c": "木",
+         "p": "mù",
+         "write": true,
+         "read": false,
+         "audio": "a0054.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u6-l3",
+       "key": "识字7",
+       "title": "小书包",
+       "chars": [
+        {
+         "c": "包",
+         "p": "bāo",
+         "write": false,
+         "read": true,
+         "audio": "a0175.m4a"
+        },
+        {
+         "c": "尺",
+         "p": "chǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0176.m4a"
+        },
+        {
+         "c": "作",
+         "p": "zuò",
+         "write": false,
+         "read": true,
+         "audio": "a0177.m4a"
+        },
+        {
+         "c": "业",
+         "p": "yè",
+         "write": false,
+         "read": true,
+         "audio": "a0178.m4a"
+        },
+        {
+         "c": "笔",
+         "p": "bǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0179.m4a"
+        },
+        {
+         "c": "刀",
+         "p": "dāo",
+         "write": true,
+         "read": true,
+         "audio": "a0180.m4a"
+        },
+        {
+         "c": "宝",
+         "p": "bǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0181.m4a"
+        },
+        {
+         "c": "贝",
+         "p": "bèi",
+         "write": false,
+         "read": true,
+         "audio": "a0182.m4a"
+        },
+        {
+         "c": "少",
+         "p": "shǎo",
+         "write": true,
+         "read": true,
+         "audio": "a0183.m4a"
+        },
+        {
+         "c": "课",
+         "p": "kè",
+         "write": false,
+         "read": true,
+         "audio": "a0184.m4a"
+        },
+        {
+         "c": "早",
+         "p": "zǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0185.m4a"
+        },
+        {
+         "c": "本",
+         "p": "běn",
+         "write": true,
+         "read": false,
+         "audio": "a0039.m4a"
+        },
+        {
+         "c": "不",
+         "p": "bù",
+         "write": true,
+         "read": false,
+         "audio": "a0171.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u6-l4",
+       "key": "识字8",
+       "title": "升国旗",
+       "chars": [
+        {
+         "c": "升",
+         "p": "shēng",
+         "write": false,
+         "read": true,
+         "audio": "a0186.m4a"
+        },
+        {
+         "c": "国",
+         "p": "guó",
+         "write": false,
+         "read": true,
+         "audio": "a0187.m4a"
+        },
+        {
+         "c": "旗",
+         "p": "qí",
+         "write": false,
+         "read": true,
+         "audio": "a0188.m4a"
+        },
+        {
+         "c": "中",
+         "p": "zhōng",
+         "write": true,
+         "read": true,
+         "audio": "a0189.m4a"
+        },
+        {
+         "c": "们",
+         "p": "men",
+         "write": false,
+         "read": true,
+         "audio": "a0190.m4a"
+        },
+        {
+         "c": "声",
+         "p": "shēng",
+         "write": false,
+         "read": true,
+         "audio": "a0191.m4a"
+        },
+        {
+         "c": "起",
+         "p": "qǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0192.m4a"
+        },
+        {
+         "c": "多",
+         "p": "duō",
+         "write": false,
+         "read": true,
+         "audio": "a0193.m4a"
+        },
+        {
+         "c": "么",
+         "p": "me",
+         "write": false,
+         "read": true,
+         "audio": "a0194.m4a"
+        },
+        {
+         "c": "向",
+         "p": "xiàng",
+         "write": false,
+         "read": true,
+         "audio": "a0195.m4a"
+        },
+        {
+         "c": "立",
+         "p": "lì",
+         "write": true,
+         "read": true,
+         "audio": "a0196.m4a"
+        },
+        {
+         "c": "五",
+         "p": "wǔ",
+         "write": true,
+         "read": false,
+         "audio": "a0010.m4a"
+        },
+        {
+         "c": "风",
+         "p": "fēng",
+         "write": true,
+         "read": false,
+         "audio": "a0158.m4a"
+        },
+        {
+         "c": "正",
+         "p": "zhèng",
+         "write": true,
+         "read": false,
+         "audio": "a0149.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u6-l5",
+       "key": "园地六",
+       "title": "语文园地六",
+       "chars": [
+        {
+         "c": "老",
+         "p": "lǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0197.m4a"
+        },
+        {
+         "c": "师",
+         "p": "shī",
+         "write": false,
+         "read": true,
+         "audio": "a0198.m4a"
+        },
+        {
+         "c": "工",
+         "p": "gōng",
+         "write": true,
+         "read": true,
+         "audio": "a0199.m4a"
+        },
+        {
+         "c": "厂",
+         "p": "chǎng",
+         "write": true,
+         "read": true,
+         "audio": "a0200.m4a"
+        },
+        {
+         "c": "医",
+         "p": "yī",
+         "write": false,
+         "read": true,
+         "audio": "a0201.m4a"
+        },
+        {
+         "c": "院",
+         "p": "yuàn",
+         "write": false,
+         "read": true,
+         "audio": "a0202.m4a"
+        },
+        {
+         "c": "生",
+         "p": "shēng",
+         "write": false,
+         "read": true,
+         "audio": "a0203.m4a"
+        },
+        {
+         "c": "门",
+         "p": "mén",
+         "write": true,
+         "read": true,
+         "audio": "a0204.m4a"
+        },
+        {
+         "c": "卫",
+         "p": "wèi",
+         "write": true,
+         "read": true,
+         "audio": "a0205.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 7,
+     "name": "第七单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v1-u7-l1",
+       "key": "阅读5",
+       "title": "小小的船",
+       "chars": [
+        {
+         "c": "船",
+         "p": "chuán",
+         "write": false,
+         "read": true,
+         "audio": "a0206.m4a"
+        },
+        {
+         "c": "弯",
+         "p": "wān",
+         "write": false,
+         "read": true,
+         "audio": "a0207.m4a"
+        },
+        {
+         "c": "儿",
+         "p": "ér",
+         "write": true,
+         "read": true,
+         "audio": "a0208.m4a"
+        },
+        {
+         "c": "两",
+         "p": "liǎng",
+         "write": false,
+         "read": true,
+         "audio": "a0209.m4a"
+        },
+        {
+         "c": "头",
+         "p": "tóu",
+         "write": true,
+         "read": true,
+         "audio": "a0210.m4a"
+        },
+        {
+         "c": "在",
+         "p": "zài",
+         "write": false,
+         "read": true,
+         "audio": "a0211.m4a"
+        },
+        {
+         "c": "里",
+         "p": "lǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0212.m4a"
+        },
+        {
+         "c": "看",
+         "p": "kàn",
+         "write": false,
+         "read": true,
+         "audio": "a0213.m4a"
+        },
+        {
+         "c": "见",
+         "p": "jiàn",
+         "write": true,
+         "read": true,
+         "audio": "a0214.m4a"
+        },
+        {
+         "c": "闪",
+         "p": "shǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0215.m4a"
+        },
+        {
+         "c": "月",
+         "p": "yuè",
+         "write": true,
+         "read": false,
+         "audio": "a0021.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u7-l2",
+       "key": "阅读6",
+       "title": "影子",
+       "chars": [
+        {
+         "c": "影",
+         "p": "yǐng",
+         "write": false,
+         "read": true,
+         "audio": "a0216.m4a"
+        },
+        {
+         "c": "前",
+         "p": "qián",
+         "write": false,
+         "read": true,
+         "audio": "a0217.m4a"
+        },
+        {
+         "c": "常",
+         "p": "cháng",
+         "write": false,
+         "read": true,
+         "audio": "a0218.m4a"
+        },
+        {
+         "c": "黑",
+         "p": "hēi",
+         "write": false,
+         "read": true,
+         "audio": "a0219.m4a"
+        },
+        {
+         "c": "狗",
+         "p": "gǒu",
+         "write": false,
+         "read": true,
+         "audio": "a0220.m4a"
+        },
+        {
+         "c": "左",
+         "p": "zuǒ",
+         "write": true,
+         "read": true,
+         "audio": "a0221.m4a"
+        },
+        {
+         "c": "右",
+         "p": "yòu",
+         "write": true,
+         "read": true,
+         "audio": "a0222.m4a"
+        },
+        {
+         "c": "它",
+         "p": "tā",
+         "write": false,
+         "read": true,
+         "audio": "a0223.m4a"
+        },
+        {
+         "c": "好",
+         "p": "hǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0224.m4a"
+        },
+        {
+         "c": "朋",
+         "p": "péng",
+         "write": false,
+         "read": true,
+         "audio": "a0225.m4a"
+        },
+        {
+         "c": "友",
+         "p": "yǒu",
+         "write": false,
+         "read": true,
+         "audio": "a0226.m4a"
+        },
+        {
+         "c": "在",
+         "p": "zài",
+         "write": true,
+         "read": false,
+         "audio": "a0211.m4a"
+        },
+        {
+         "c": "我",
+         "p": "wǒ",
+         "write": true,
+         "read": false,
+         "audio": "a0004.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u7-l3",
+       "key": "阅读7",
+       "title": "两件宝",
+       "chars": [
+        {
+         "c": "件",
+         "p": "jiàn",
+         "write": false,
+         "read": true,
+         "audio": "a0227.m4a"
+        },
+        {
+         "c": "有",
+         "p": "yǒu",
+         "write": false,
+         "read": true,
+         "audio": "a0228.m4a"
+        },
+        {
+         "c": "和",
+         "p": "hé",
+         "write": true,
+         "read": true,
+         "audio": "a0229.m4a"
+        },
+        {
+         "c": "做",
+         "p": "zuò",
+         "write": false,
+         "read": true,
+         "audio": "a0230.m4a"
+        },
+        {
+         "c": "也",
+         "p": "yě",
+         "write": true,
+         "read": true,
+         "audio": "a0231.m4a"
+        },
+        {
+         "c": "办",
+         "p": "bàn",
+         "write": false,
+         "read": true,
+         "audio": "a0232.m4a"
+        },
+        {
+         "c": "到",
+         "p": "dào",
+         "write": false,
+         "read": true,
+         "audio": "a0233.m4a"
+        },
+        {
+         "c": "又",
+         "p": "yòu",
+         "write": true,
+         "read": true,
+         "audio": "a0234.m4a"
+        },
+        {
+         "c": "才",
+         "p": "cái",
+         "write": true,
+         "read": true,
+         "audio": "a0235.m4a"
+        },
+        {
+         "c": "能",
+         "p": "néng",
+         "write": false,
+         "read": true,
+         "audio": "a0236.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u7-l4",
+       "key": "园地七",
+       "title": "语文园地七",
+       "chars": [
+        {
+         "c": "爷",
+         "p": "yé",
+         "write": false,
+         "read": true,
+         "audio": "a0237.m4a"
+        },
+        {
+         "c": "奶",
+         "p": "nǎi",
+         "write": false,
+         "read": true,
+         "audio": "a0238.m4a"
+        },
+        {
+         "c": "叔",
+         "p": "shū",
+         "write": false,
+         "read": true,
+         "audio": "a0239.m4a"
+        },
+        {
+         "c": "姐",
+         "p": "jiě",
+         "write": false,
+         "read": true,
+         "audio": "a0240.m4a"
+        },
+        {
+         "c": "妹",
+         "p": "mèi",
+         "write": false,
+         "read": true,
+         "audio": "a0241.m4a"
+        },
+        {
+         "c": "爸",
+         "p": "bà",
+         "write": true,
+         "read": false,
+         "audio": "a0033.m4a"
+        },
+        {
+         "c": "妈",
+         "p": "mā",
+         "write": true,
+         "read": false,
+         "audio": "a0034.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 8,
+     "name": "第八单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v1-u8-l1",
+       "key": "阅读8",
+       "title": "比尾巴",
+       "chars": [
+        {
+         "c": "比",
+         "p": "bǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0242.m4a"
+        },
+        {
+         "c": "尾",
+         "p": "wěi",
+         "write": false,
+         "read": true,
+         "audio": "a0243.m4a"
+        },
+        {
+         "c": "巴",
+         "p": "bā",
+         "write": true,
+         "read": true,
+         "audio": "a0244.m4a"
+        },
+        {
+         "c": "谁",
+         "p": "shuí",
+         "write": false,
+         "read": true,
+         "audio": "a0245.m4a"
+        },
+        {
+         "c": "长",
+         "p": "cháng",
+         "write": true,
+         "read": true,
+         "audio": "a0246.m4a"
+        },
+        {
+         "c": "短",
+         "p": "duǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0247.m4a"
+        },
+        {
+         "c": "把",
+         "p": "bǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0248.m4a"
+        },
+        {
+         "c": "伞",
+         "p": "sǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0249.m4a"
+        },
+        {
+         "c": "兔",
+         "p": "tù",
+         "write": false,
+         "read": true,
+         "audio": "a0250.m4a"
+        },
+        {
+         "c": "最",
+         "p": "zuì",
+         "write": false,
+         "read": true,
+         "audio": "a0251.m4a"
+        },
+        {
+         "c": "公",
+         "p": "gōng",
+         "write": true,
+         "read": true,
+         "audio": "a0252.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u8-l2",
+       "key": "阅读9",
+       "title": "乌鸦喝水",
+       "chars": [
+        {
+         "c": "喝",
+         "p": "hē",
+         "write": false,
+         "read": true,
+         "audio": "a0253.m4a"
+        },
+        {
+         "c": "只",
+         "p": "zhī",
+         "write": true,
+         "read": true,
+         "audio": "a0254.m4a"
+        },
+        {
+         "c": "处",
+         "p": "chù",
+         "write": false,
+         "read": true,
+         "audio": "a0255.m4a"
+        },
+        {
+         "c": "找",
+         "p": "zhǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0256.m4a"
+        },
+        {
+         "c": "着",
+         "p": "zháo",
+         "write": false,
+         "read": true,
+         "audio": "a0257.m4a"
+        },
+        {
+         "c": "许",
+         "p": "xǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0258.m4a"
+        },
+        {
+         "c": "石",
+         "p": "shí",
+         "write": true,
+         "read": true,
+         "audio": "a0259.m4a"
+        },
+        {
+         "c": "出",
+         "p": "chū",
+         "write": true,
+         "read": true,
+         "audio": "a0260.m4a"
+        },
+        {
+         "c": "法",
+         "p": "fǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0261.m4a"
+        },
+        {
+         "c": "放",
+         "p": "fàng",
+         "write": false,
+         "read": true,
+         "audio": "a0262.m4a"
+        },
+        {
+         "c": "进",
+         "p": "jìn",
+         "write": false,
+         "read": true,
+         "audio": "a0263.m4a"
+        },
+        {
+         "c": "高",
+         "p": "gāo",
+         "write": false,
+         "read": true,
+         "audio": "a0264.m4a"
+        },
+        {
+         "c": "多",
+         "p": "duō",
+         "write": true,
+         "read": false,
+         "audio": "a0193.m4a"
+        },
+        {
+         "c": "办",
+         "p": "bàn",
+         "write": true,
+         "read": false,
+         "audio": "a0232.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u8-l3",
+       "key": "阅读10",
+       "title": "雨点儿",
+       "chars": [
+        {
+         "c": "点",
+         "p": "diǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0265.m4a"
+        },
+        {
+         "c": "数",
+         "p": "shǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0266.m4a"
+        },
+        {
+         "c": "彩",
+         "p": "cǎi",
+         "write": false,
+         "read": true,
+         "audio": "a0267.m4a"
+        },
+        {
+         "c": "半",
+         "p": "bàn",
+         "write": true,
+         "read": true,
+         "audio": "a0268.m4a"
+        },
+        {
+         "c": "空",
+         "p": "kōng",
+         "write": false,
+         "read": true,
+         "audio": "a0269.m4a"
+        },
+        {
+         "c": "问",
+         "p": "wèn",
+         "write": false,
+         "read": true,
+         "audio": "a0270.m4a"
+        },
+        {
+         "c": "回",
+         "p": "huí",
+         "write": false,
+         "read": true,
+         "audio": "a0271.m4a"
+        },
+        {
+         "c": "答",
+         "p": "dá",
+         "write": false,
+         "read": true,
+         "audio": "a0272.m4a"
+        },
+        {
+         "c": "方",
+         "p": "fāng",
+         "write": false,
+         "read": true,
+         "audio": "a0273.m4a"
+        },
+        {
+         "c": "久",
+         "p": "jiǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0274.m4a"
+        },
+        {
+         "c": "更",
+         "p": "gèng",
+         "write": false,
+         "read": true,
+         "audio": "a0275.m4a"
+        },
+        {
+         "c": "长",
+         "p": "zhǎng",
+         "write": false,
+         "read": true,
+         "audio": "a0276.m4a"
+        },
+        {
+         "c": "来",
+         "p": "lái",
+         "write": true,
+         "read": false,
+         "audio": "a0113.m4a"
+        },
+        {
+         "c": "你",
+         "p": "nǐ",
+         "write": true,
+         "read": false,
+         "audio": "a0003.m4a"
+        },
+        {
+         "c": "有",
+         "p": "yǒu",
+         "write": true,
+         "read": false,
+         "audio": "a0228.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v1-u8-l4",
+       "key": "园地八",
+       "title": "语文园地八",
+       "chars": [
+        {
+         "c": "牛",
+         "p": "niú",
+         "write": true,
+         "read": true,
+         "audio": "a0277.m4a"
+        },
+        {
+         "c": "羊",
+         "p": "yáng",
+         "write": true,
+         "read": true,
+         "audio": "a0278.m4a"
+        },
+        {
+         "c": "爪",
+         "p": "zhuǎ",
+         "write": true,
+         "read": true,
+         "audio": "a0279.m4a"
+        },
+        {
+         "c": "元",
+         "p": "yuán",
+         "write": false,
+         "read": true,
+         "audio": "a0280.m4a"
+        },
+        {
+         "c": "拼",
+         "p": "pīn",
+         "write": false,
+         "read": true,
+         "audio": "a0281.m4a"
+        },
+        {
+         "c": "音",
+         "p": "yīn",
+         "write": false,
+         "read": true,
+         "audio": "a0282.m4a"
+        },
+        {
+         "c": "白",
+         "p": "bái",
+         "write": true,
+         "read": false,
+         "audio": "a0075.m4a"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "name": "一年级下册",
+   "units": [
+    {
+     "unit": 1,
+     "name": "第一单元 · 识字",
+     "lessons": [
+      {
+       "id": "v2-u1-l1",
+       "key": "识字1",
+       "title": "春夏秋冬",
+       "chars": [
+        {
+         "c": "霜",
+         "p": "shuāng",
+         "write": false,
+         "read": true,
+         "audio": "a0283.m4a"
+        },
+        {
+         "c": "吹",
+         "p": "chuī",
+         "write": true,
+         "read": true,
+         "audio": "a0284.m4a"
+        },
+        {
+         "c": "落",
+         "p": "luò",
+         "write": false,
+         "read": true,
+         "audio": "a0285.m4a"
+        },
+        {
+         "c": "降",
+         "p": "jiàng",
+         "write": false,
+         "read": true,
+         "audio": "a0286.m4a"
+        },
+        {
+         "c": "飘",
+         "p": "piāo",
+         "write": false,
+         "read": true,
+         "audio": "a0287.m4a"
+        },
+        {
+         "c": "游",
+         "p": "yóu",
+         "write": false,
+         "read": true,
+         "audio": "a0288.m4a"
+        },
+        {
+         "c": "池",
+         "p": "chí",
+         "write": false,
+         "read": true,
+         "audio": "a0289.m4a"
+        },
+        {
+         "c": "入",
+         "p": "rù",
+         "write": true,
+         "read": true,
+         "audio": "a0290.m4a"
+        },
+        {
+         "c": "春",
+         "p": "chūn",
+         "write": true,
+         "read": false,
+         "audio": "a0138.m4a"
+        },
+        {
+         "c": "冬",
+         "p": "dōng",
+         "write": true,
+         "read": false,
+         "audio": "a0145.m4a"
+        },
+        {
+         "c": "花",
+         "p": "huā",
+         "write": true,
+         "read": false,
+         "audio": "a0050.m4a"
+        },
+        {
+         "c": "飞",
+         "p": "fēi",
+         "write": true,
+         "read": false,
+         "audio": "a0114.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u1-l2",
+       "key": "识字2",
+       "title": "姓氏歌",
+       "chars": [
+        {
+         "c": "氏",
+         "p": "shì",
+         "write": false,
+         "read": true,
+         "audio": "a0291.m4a"
+        },
+        {
+         "c": "什",
+         "p": "shén",
+         "write": true,
+         "read": true,
+         "audio": "a0292.m4a"
+        },
+        {
+         "c": "李",
+         "p": "lǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0293.m4a"
+        },
+        {
+         "c": "张",
+         "p": "zhāng",
+         "write": false,
+         "read": true,
+         "audio": "a0294.m4a"
+        },
+        {
+         "c": "弓",
+         "p": "gōng",
+         "write": false,
+         "read": true,
+         "audio": "a0295.m4a"
+        },
+        {
+         "c": "古",
+         "p": "gǔ",
+         "write": true,
+         "read": true,
+         "audio": "a0296.m4a"
+        },
+        {
+         "c": "胡",
+         "p": "hú",
+         "write": true,
+         "read": true,
+         "audio": "a0297.m4a"
+        },
+        {
+         "c": "吴",
+         "p": "wú",
+         "write": false,
+         "read": true,
+         "audio": "a0298.m4a"
+        },
+        {
+         "c": "言",
+         "p": "yán",
+         "write": true,
+         "read": true,
+         "audio": "a0299.m4a"
+        },
+        {
+         "c": "孙",
+         "p": "sūn",
+         "write": false,
+         "read": true,
+         "audio": "a0300.m4a"
+        },
+        {
+         "c": "么",
+         "p": "me",
+         "write": true,
+         "read": false,
+         "audio": "a0194.m4a"
+        },
+        {
+         "c": "双",
+         "p": "shuāng",
+         "write": true,
+         "read": false,
+         "audio": "a0168.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u1-l3",
+       "key": "识字3",
+       "title": "小青蛙",
+       "chars": [
+        {
+         "c": "河",
+         "p": "hé",
+         "write": false,
+         "read": true,
+         "audio": "a0301.m4a"
+        },
+        {
+         "c": "晴",
+         "p": "qíng",
+         "write": true,
+         "read": true,
+         "audio": "a0302.m4a"
+        },
+        {
+         "c": "眼",
+         "p": "yǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0303.m4a"
+        },
+        {
+         "c": "睛",
+         "p": "jīng",
+         "write": false,
+         "read": true,
+         "audio": "a0304.m4a"
+        },
+        {
+         "c": "保",
+         "p": "bǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0305.m4a"
+        },
+        {
+         "c": "护",
+         "p": "hù",
+         "write": false,
+         "read": true,
+         "audio": "a0306.m4a"
+        },
+        {
+         "c": "苗",
+         "p": "miáo",
+         "write": true,
+         "read": true,
+         "audio": "a0307.m4a"
+        },
+        {
+         "c": "吃",
+         "p": "chī",
+         "write": false,
+         "read": true,
+         "audio": "a0308.m4a"
+        },
+        {
+         "c": "事",
+         "p": "shì",
+         "write": false,
+         "read": true,
+         "audio": "a0309.m4a"
+        },
+        {
+         "c": "情",
+         "p": "qíng",
+         "write": false,
+         "read": true,
+         "audio": "a0310.m4a"
+        },
+        {
+         "c": "请",
+         "p": "qǐng",
+         "write": true,
+         "read": true,
+         "audio": "a0311.m4a"
+        },
+        {
+         "c": "让",
+         "p": "ràng",
+         "write": false,
+         "read": true,
+         "audio": "a0312.m4a"
+        },
+        {
+         "c": "青",
+         "p": "qīng",
+         "write": true,
+         "read": false,
+         "audio": "a0139.m4a"
+        },
+        {
+         "c": "清",
+         "p": "qīng",
+         "write": true,
+         "read": false,
+         "audio": "a0160.m4a"
+        },
+        {
+         "c": "生",
+         "p": "shēng",
+         "write": true,
+         "read": false,
+         "audio": "a0203.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u1-l4",
+       "key": "识字4",
+       "title": "猜字谜",
+       "chars": [
+        {
+         "c": "猜",
+         "p": "cāi",
+         "write": false,
+         "read": true,
+         "audio": "a0313.m4a"
+        },
+        {
+         "c": "边",
+         "p": "biān",
+         "write": false,
+         "read": true,
+         "audio": "a0314.m4a"
+        },
+        {
+         "c": "凉",
+         "p": "liáng",
+         "write": false,
+         "read": true,
+         "audio": "a0315.m4a"
+        },
+        {
+         "c": "喜",
+         "p": "xǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0316.m4a"
+        },
+        {
+         "c": "欢",
+         "p": "huān",
+         "write": false,
+         "read": true,
+         "audio": "a0317.m4a"
+        },
+        {
+         "c": "时",
+         "p": "shí",
+         "write": false,
+         "read": true,
+         "audio": "a0318.m4a"
+        },
+        {
+         "c": "怕",
+         "p": "pà",
+         "write": false,
+         "read": true,
+         "audio": "a0319.m4a"
+        },
+        {
+         "c": "攻",
+         "p": "gōng",
+         "write": false,
+         "read": true,
+         "audio": "a0320.m4a"
+        },
+        {
+         "c": "令",
+         "p": "lìng",
+         "write": false,
+         "read": true,
+         "audio": "a0321.m4a"
+        },
+        {
+         "c": "感",
+         "p": "gǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0322.m4a"
+        },
+        {
+         "c": "动",
+         "p": "dòng",
+         "write": true,
+         "read": true,
+         "audio": "a0323.m4a"
+        },
+        {
+         "c": "万",
+         "p": "wàn",
+         "write": true,
+         "read": true,
+         "audio": "a0324.m4a"
+        },
+        {
+         "c": "无",
+         "p": "wú",
+         "write": true,
+         "read": true,
+         "audio": "a0325.m4a"
+        },
+        {
+         "c": "字",
+         "p": "zì",
+         "write": true,
+         "read": false,
+         "audio": "a0055.m4a"
+        },
+        {
+         "c": "红",
+         "p": "hóng",
+         "write": true,
+         "read": false,
+         "audio": "a0163.m4a"
+        },
+        {
+         "c": "明",
+         "p": "míng",
+         "write": true,
+         "read": false,
+         "audio": "a0100.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u1-l5",
+       "key": "园地一",
+       "title": "语文园地一",
+       "chars": [
+        {
+         "c": "识",
+         "p": "shí",
+         "write": false,
+         "read": true,
+         "audio": "a0326.m4a"
+        },
+        {
+         "c": "组",
+         "p": "zǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0327.m4a"
+        },
+        {
+         "c": "计",
+         "p": "jì",
+         "write": false,
+         "read": true,
+         "audio": "a0328.m4a"
+        },
+        {
+         "c": "算",
+         "p": "suàn",
+         "write": false,
+         "read": true,
+         "audio": "a0329.m4a"
+        },
+        {
+         "c": "减",
+         "p": "jiǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0330.m4a"
+        },
+        {
+         "c": "式",
+         "p": "shì",
+         "write": false,
+         "read": true,
+         "audio": "a0331.m4a"
+        },
+        {
+         "c": "图",
+         "p": "tú",
+         "write": false,
+         "read": true,
+         "audio": "a0332.m4a"
+        },
+        {
+         "c": "形",
+         "p": "xíng",
+         "write": false,
+         "read": true,
+         "audio": "a0333.m4a"
+        },
+        {
+         "c": "卡",
+         "p": "kǎ",
+         "write": true,
+         "read": true,
+         "audio": "a0334.m4a"
+        },
+        {
+         "c": "合",
+         "p": "hé",
+         "write": true,
+         "read": true,
+         "audio": "a0335.m4a"
+        },
+        {
+         "c": "唱",
+         "p": "chàng",
+         "write": false,
+         "read": true,
+         "audio": "a0336.m4a"
+        },
+        {
+         "c": "团",
+         "p": "tuán",
+         "write": false,
+         "read": true,
+         "audio": "a0337.m4a"
+        },
+        {
+         "c": "文",
+         "p": "wén",
+         "write": true,
+         "read": false,
+         "audio": "a0071.m4a"
+        },
+        {
+         "c": "片",
+         "p": "piàn",
+         "write": true,
+         "read": false,
+         "audio": "a0111.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 2,
+     "name": "第二单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v2-u2-l1",
+       "key": "阅读1",
+       "title": "热爱中国共产党",
+       "chars": [
+        {
+         "c": "热",
+         "p": "rè",
+         "write": false,
+         "read": true,
+         "audio": "a0338.m4a"
+        },
+        {
+         "c": "爱",
+         "p": "ài",
+         "write": false,
+         "read": true,
+         "audio": "a0339.m4a"
+        },
+        {
+         "c": "共",
+         "p": "gòng",
+         "write": true,
+         "read": true,
+         "audio": "a0340.m4a"
+        },
+        {
+         "c": "产",
+         "p": "chǎn",
+         "write": true,
+         "read": true,
+         "audio": "a0341.m4a"
+        },
+        {
+         "c": "党",
+         "p": "dǎng",
+         "write": true,
+         "read": true,
+         "audio": "a0342.m4a"
+        },
+        {
+         "c": "太",
+         "p": "tài",
+         "write": true,
+         "read": true,
+         "audio": "a0343.m4a"
+        },
+        {
+         "c": "阳",
+         "p": "yáng",
+         "write": true,
+         "read": true,
+         "audio": "a0344.m4a"
+        },
+        {
+         "c": "光",
+         "p": "guāng",
+         "write": true,
+         "read": true,
+         "audio": "a0345.m4a"
+        },
+        {
+         "c": "怀",
+         "p": "huái",
+         "write": false,
+         "read": true,
+         "audio": "a0346.m4a"
+        },
+        {
+         "c": "抱",
+         "p": "bào",
+         "write": false,
+         "read": true,
+         "audio": "a0347.m4a"
+        },
+        {
+         "c": "幸",
+         "p": "xìng",
+         "write": false,
+         "read": true,
+         "audio": "a0348.m4a"
+        },
+        {
+         "c": "福",
+         "p": "fú",
+         "write": false,
+         "read": true,
+         "audio": "a0349.m4a"
+        },
+        {
+         "c": "成",
+         "p": "chéng",
+         "write": false,
+         "read": true,
+         "audio": "a0350.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u2-l2",
+       "key": "阅读2",
+       "title": "吃水不忘挖井人",
+       "chars": [
+        {
+         "c": "井",
+         "p": "jǐng",
+         "write": true,
+         "read": true,
+         "audio": "a0351.m4a"
+        },
+        {
+         "c": "城",
+         "p": "chéng",
+         "write": false,
+         "read": true,
+         "audio": "a0352.m4a"
+        },
+        {
+         "c": "村",
+         "p": "cūn",
+         "write": false,
+         "read": true,
+         "audio": "a0353.m4a"
+        },
+        {
+         "c": "毛",
+         "p": "máo",
+         "write": false,
+         "read": true,
+         "audio": "a0354.m4a"
+        },
+        {
+         "c": "主",
+         "p": "zhǔ",
+         "write": true,
+         "read": true,
+         "audio": "a0355.m4a"
+        },
+        {
+         "c": "席",
+         "p": "xí",
+         "write": false,
+         "read": true,
+         "audio": "a0356.m4a"
+        },
+        {
+         "c": "住",
+         "p": "zhù",
+         "write": true,
+         "read": true,
+         "audio": "a0357.m4a"
+        },
+        {
+         "c": "乡",
+         "p": "xiāng",
+         "write": false,
+         "read": true,
+         "audio": "a0358.m4a"
+        },
+        {
+         "c": "亲",
+         "p": "qīn",
+         "write": false,
+         "read": true,
+         "audio": "a0359.m4a"
+        },
+        {
+         "c": "战",
+         "p": "zhàn",
+         "write": false,
+         "read": true,
+         "audio": "a0360.m4a"
+        },
+        {
+         "c": "士",
+         "p": "shì",
+         "write": false,
+         "read": true,
+         "audio": "a0361.m4a"
+        },
+        {
+         "c": "想",
+         "p": "xiǎng",
+         "write": false,
+         "read": true,
+         "audio": "a0362.m4a"
+        },
+        {
+         "c": "念",
+         "p": "niàn",
+         "write": false,
+         "read": true,
+         "audio": "a0363.m4a"
+        },
+        {
+         "c": "江",
+         "p": "jiāng",
+         "write": true,
+         "read": false,
+         "audio": "a0115.m4a"
+        },
+        {
+         "c": "方",
+         "p": "fāng",
+         "write": true,
+         "read": false,
+         "audio": "a0273.m4a"
+        },
+        {
+         "c": "后",
+         "p": "hòu",
+         "write": true,
+         "read": false,
+         "audio": "a0152.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u2-l3",
+       "key": "阅读3",
+       "title": "我多想去看看",
+       "chars": [
+        {
+         "c": "告",
+         "p": "gào",
+         "write": true,
+         "read": true,
+         "audio": "a0364.m4a"
+        },
+        {
+         "c": "诉",
+         "p": "sù",
+         "write": false,
+         "read": true,
+         "audio": "a0365.m4a"
+        },
+        {
+         "c": "走",
+         "p": "zǒu",
+         "write": false,
+         "read": true,
+         "audio": "a0366.m4a"
+        },
+        {
+         "c": "京",
+         "p": "jīng",
+         "write": true,
+         "read": true,
+         "audio": "a0367.m4a"
+        },
+        {
+         "c": "座",
+         "p": "zuò",
+         "write": false,
+         "read": true,
+         "audio": "a0368.m4a"
+        },
+        {
+         "c": "安",
+         "p": "ān",
+         "write": false,
+         "read": true,
+         "audio": "a0369.m4a"
+        },
+        {
+         "c": "广",
+         "p": "guǎng",
+         "write": true,
+         "read": true,
+         "audio": "a0370.m4a"
+        },
+        {
+         "c": "场",
+         "p": "chǎng",
+         "write": false,
+         "read": true,
+         "audio": "a0371.m4a"
+        },
+        {
+         "c": "非",
+         "p": "fēi",
+         "write": false,
+         "read": true,
+         "audio": "a0372.m4a"
+        },
+        {
+         "c": "宽",
+         "p": "kuān",
+         "write": false,
+         "read": true,
+         "audio": "a0373.m4a"
+        },
+        {
+         "c": "丽",
+         "p": "lì",
+         "write": false,
+         "read": true,
+         "audio": "a0374.m4a"
+        },
+        {
+         "c": "洁",
+         "p": "jié",
+         "write": false,
+         "read": true,
+         "audio": "a0375.m4a"
+        },
+        {
+         "c": "的",
+         "p": "de",
+         "write": true,
+         "read": false,
+         "audio": "a0124.m4a"
+        },
+        {
+         "c": "会",
+         "p": "huì",
+         "write": true,
+         "read": false,
+         "audio": "a0074.m4a"
+        },
+        {
+         "c": "北",
+         "p": "běi",
+         "write": true,
+         "read": false,
+         "audio": "a0123.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u2-l4",
+       "key": "园地二",
+       "title": "语文园地二",
+       "chars": [
+        {
+         "c": "认",
+         "p": "rèn",
+         "write": true,
+         "read": true,
+         "audio": "a0376.m4a"
+        },
+        {
+         "c": "连",
+         "p": "lián",
+         "write": false,
+         "read": true,
+         "audio": "a0377.m4a"
+        },
+        {
+         "c": "选",
+         "p": "xuǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0378.m4a"
+        },
+        {
+         "c": "圈",
+         "p": "quān",
+         "write": false,
+         "read": true,
+         "audio": "a0379.m4a"
+        },
+        {
+         "c": "涂",
+         "p": "tú",
+         "write": false,
+         "read": true,
+         "audio": "a0380.m4a"
+        },
+        {
+         "c": "填",
+         "p": "tián",
+         "write": false,
+         "read": true,
+         "audio": "a0381.m4a"
+        },
+        {
+         "c": "试",
+         "p": "shì",
+         "write": false,
+         "read": true,
+         "audio": "a0382.m4a"
+        },
+        {
+         "c": "练",
+         "p": "liàn",
+         "write": false,
+         "read": true,
+         "audio": "a0383.m4a"
+        },
+        {
+         "c": "写",
+         "p": "xiě",
+         "write": true,
+         "read": false,
+         "audio": "a0073.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 3,
+     "name": "第三单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v2-u3-l1",
+       "key": "阅读4",
+       "title": "小公鸡和小鸭子",
+       "chars": [
+        {
+         "c": "玩",
+         "p": "wán",
+         "write": false,
+         "read": true,
+         "audio": "a0384.m4a"
+        },
+        {
+         "c": "得",
+         "p": "de",
+         "write": false,
+         "read": true,
+         "audio": "a0385.m4a"
+        },
+        {
+         "c": "急",
+         "p": "jí",
+         "write": false,
+         "read": true,
+         "audio": "a0386.m4a"
+        },
+        {
+         "c": "直",
+         "p": "zhí",
+         "write": false,
+         "read": true,
+         "audio": "a0387.m4a"
+        },
+        {
+         "c": "哭",
+         "p": "kū",
+         "write": false,
+         "read": true,
+         "audio": "a0388.m4a"
+        },
+        {
+         "c": "跟",
+         "p": "gēn",
+         "write": false,
+         "read": true,
+         "audio": "a0389.m4a"
+        },
+        {
+         "c": "忽",
+         "p": "hū",
+         "write": false,
+         "read": true,
+         "audio": "a0390.m4a"
+        },
+        {
+         "c": "然",
+         "p": "rán",
+         "write": false,
+         "read": true,
+         "audio": "a0391.m4a"
+        },
+        {
+         "c": "听",
+         "p": "tīng",
+         "write": false,
+         "read": true,
+         "audio": "a0392.m4a"
+        },
+        {
+         "c": "喊",
+         "p": "hǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0393.m4a"
+        },
+        {
+         "c": "快",
+         "p": "kuài",
+         "write": false,
+         "read": true,
+         "audio": "a0394.m4a"
+        },
+        {
+         "c": "己",
+         "p": "jǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0395.m4a"
+        },
+        {
+         "c": "背",
+         "p": "bèi",
+         "write": false,
+         "read": true,
+         "audio": "a0396.m4a"
+        },
+        {
+         "c": "走",
+         "p": "zǒu",
+         "write": true,
+         "read": false,
+         "audio": "a0366.m4a"
+        },
+        {
+         "c": "河",
+         "p": "hé",
+         "write": true,
+         "read": false,
+         "audio": "a0301.m4a"
+        },
+        {
+         "c": "说",
+         "p": "shuō",
+         "write": true,
+         "read": false,
+         "audio": "a0136.m4a"
+        },
+        {
+         "c": "让",
+         "p": "ràng",
+         "write": true,
+         "read": false,
+         "audio": "a0312.m4a"
+        },
+        {
+         "c": "自",
+         "p": "zì",
+         "write": true,
+         "read": false,
+         "audio": "a0094.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u3-l2",
+       "key": "阅读5",
+       "title": "树和喜鹊",
+       "chars": [
+        {
+         "c": "只",
+         "p": "zhī",
+         "write": false,
+         "read": true,
+         "audio": "a0254.m4a"
+        },
+        {
+         "c": "很",
+         "p": "hěn",
+         "write": false,
+         "read": true,
+         "audio": "a0397.m4a"
+        },
+        {
+         "c": "孤",
+         "p": "gū",
+         "write": false,
+         "read": true,
+         "audio": "a0398.m4a"
+        },
+        {
+         "c": "单",
+         "p": "dān",
+         "write": false,
+         "read": true,
+         "audio": "a0399.m4a"
+        },
+        {
+         "c": "种",
+         "p": "zhòng",
+         "write": false,
+         "read": true,
+         "audio": "a0400.m4a"
+        },
+        {
+         "c": "每",
+         "p": "měi",
+         "write": false,
+         "read": true,
+         "audio": "a0401.m4a"
+        },
+        {
+         "c": "都",
+         "p": "dōu",
+         "write": false,
+         "read": true,
+         "audio": "a0402.m4a"
+        },
+        {
+         "c": "邻",
+         "p": "lín",
+         "write": false,
+         "read": true,
+         "audio": "a0403.m4a"
+        },
+        {
+         "c": "居",
+         "p": "jū",
+         "write": false,
+         "read": true,
+         "audio": "a0404.m4a"
+        },
+        {
+         "c": "叫",
+         "p": "jiào",
+         "write": true,
+         "read": true,
+         "audio": "a0405.m4a"
+        },
+        {
+         "c": "招",
+         "p": "zhāo",
+         "write": false,
+         "read": true,
+         "audio": "a0406.m4a"
+        },
+        {
+         "c": "呼",
+         "p": "hū",
+         "write": false,
+         "read": true,
+         "audio": "a0407.m4a"
+        },
+        {
+         "c": "乐",
+         "p": "lè",
+         "write": false,
+         "read": true,
+         "audio": "a0408.m4a"
+        },
+        {
+         "c": "从",
+         "p": "cóng",
+         "write": true,
+         "read": false,
+         "audio": "a0112.m4a"
+        },
+        {
+         "c": "好",
+         "p": "hǎo",
+         "write": true,
+         "read": false,
+         "audio": "a0224.m4a"
+        },
+        {
+         "c": "们",
+         "p": "men",
+         "write": true,
+         "read": false,
+         "audio": "a0190.m4a"
+        },
+        {
+         "c": "他",
+         "p": "tā",
+         "write": true,
+         "read": false,
+         "audio": "a0005.m4a"
+        },
+        {
+         "c": "回",
+         "p": "huí",
+         "write": true,
+         "read": false,
+         "audio": "a0271.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u3-l3",
+       "key": "阅读6",
+       "title": "怎么都快乐",
+       "chars": [
+        {
+         "c": "怎",
+         "p": "zěn",
+         "write": false,
+         "read": true,
+         "audio": "a0409.m4a"
+        },
+        {
+         "c": "独",
+         "p": "dú",
+         "write": false,
+         "read": true,
+         "audio": "a0410.m4a"
+        },
+        {
+         "c": "跳",
+         "p": "tiào",
+         "write": false,
+         "read": true,
+         "audio": "a0411.m4a"
+        },
+        {
+         "c": "绳",
+         "p": "shéng",
+         "write": false,
+         "read": true,
+         "audio": "a0412.m4a"
+        },
+        {
+         "c": "当",
+         "p": "dāng",
+         "write": true,
+         "read": true,
+         "audio": "a0413.m4a"
+        },
+        {
+         "c": "还",
+         "p": "hái",
+         "write": false,
+         "read": true,
+         "audio": "a0414.m4a"
+        },
+        {
+         "c": "乐",
+         "p": "lè",
+         "write": true,
+         "read": true,
+         "audio": "a0408.m4a"
+        },
+        {
+         "c": "得",
+         "p": "dé",
+         "write": false,
+         "read": true,
+         "audio": "a0415.m4a"
+        },
+        {
+         "c": "羽",
+         "p": "yǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0416.m4a"
+        },
+        {
+         "c": "球",
+         "p": "qiú",
+         "write": false,
+         "read": true,
+         "audio": "a0417.m4a"
+        },
+        {
+         "c": "劲",
+         "p": "jìn",
+         "write": false,
+         "read": true,
+         "audio": "a0418.m4a"
+        },
+        {
+         "c": "轮",
+         "p": "lún",
+         "write": false,
+         "read": true,
+         "audio": "a0419.m4a"
+        },
+        {
+         "c": "排",
+         "p": "pái",
+         "write": false,
+         "read": true,
+         "audio": "a0420.m4a"
+        },
+        {
+         "c": "快",
+         "p": "kuài",
+         "write": true,
+         "read": false,
+         "audio": "a0394.m4a"
+        },
+        {
+         "c": "书",
+         "p": "shū",
+         "write": true,
+         "read": false,
+         "audio": "a0062.m4a"
+        },
+        {
+         "c": "画",
+         "p": "huà",
+         "write": true,
+         "read": false,
+         "audio": "a0049.m4a"
+        },
+        {
+         "c": "毛",
+         "p": "máo",
+         "write": true,
+         "read": false,
+         "audio": "a0354.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u3-l4",
+       "key": "园地三",
+       "title": "语文园地三",
+       "chars": [
+        {
+         "c": "母",
+         "p": "mǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0421.m4a"
+        },
+        {
+         "c": "页",
+         "p": "yè",
+         "write": false,
+         "read": true,
+         "audio": "a0422.m4a"
+        },
+        {
+         "c": "止",
+         "p": "zhǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0423.m4a"
+        },
+        {
+         "c": "斤",
+         "p": "jīn",
+         "write": true,
+         "read": true,
+         "audio": "a0424.m4a"
+        },
+        {
+         "c": "寸",
+         "p": "cùn",
+         "write": true,
+         "read": true,
+         "audio": "a0425.m4a"
+        },
+        {
+         "c": "丁",
+         "p": "dīng",
+         "write": true,
+         "read": true,
+         "audio": "a0426.m4a"
+        },
+        {
+         "c": "千",
+         "p": "qiān",
+         "write": true,
+         "read": true,
+         "audio": "a0427.m4a"
+        },
+        {
+         "c": "全",
+         "p": "quán",
+         "write": false,
+         "read": true,
+         "audio": "a0428.m4a"
+        },
+        {
+         "c": "旦",
+         "p": "dàn",
+         "write": true,
+         "read": true,
+         "audio": "a0429.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 4,
+     "name": "第四单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v2-u4-l1",
+       "key": "阅读7",
+       "title": "静夜思",
+       "chars": [
+        {
+         "c": "静",
+         "p": "jìng",
+         "write": false,
+         "read": true,
+         "audio": "a0430.m4a"
+        },
+        {
+         "c": "思",
+         "p": "sī",
+         "write": true,
+         "read": true,
+         "audio": "a0431.m4a"
+        },
+        {
+         "c": "床",
+         "p": "chuáng",
+         "write": true,
+         "read": true,
+         "audio": "a0432.m4a"
+        },
+        {
+         "c": "疑",
+         "p": "yí",
+         "write": false,
+         "read": true,
+         "audio": "a0433.m4a"
+        },
+        {
+         "c": "举",
+         "p": "jǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0434.m4a"
+        },
+        {
+         "c": "望",
+         "p": "wàng",
+         "write": false,
+         "read": true,
+         "audio": "a0435.m4a"
+        },
+        {
+         "c": "低",
+         "p": "dī",
+         "write": false,
+         "read": true,
+         "audio": "a0436.m4a"
+        },
+        {
+         "c": "故",
+         "p": "gù",
+         "write": true,
+         "read": true,
+         "audio": "a0437.m4a"
+        },
+        {
+         "c": "前",
+         "p": "qián",
+         "write": true,
+         "read": false,
+         "audio": "a0217.m4a"
+        },
+        {
+         "c": "地",
+         "p": "dì",
+         "write": true,
+         "read": false,
+         "audio": "a0001.m4a"
+        },
+        {
+         "c": "乡",
+         "p": "xiāng",
+         "write": true,
+         "read": false,
+         "audio": "a0358.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u4-l2",
+       "key": "阅读8",
+       "title": "夜色",
+       "chars": [
+        {
+         "c": "胆",
+         "p": "dǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0438.m4a"
+        },
+        {
+         "c": "敢",
+         "p": "gǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0439.m4a"
+        },
+        {
+         "c": "勇",
+         "p": "yǒng",
+         "write": false,
+         "read": true,
+         "audio": "a0440.m4a"
+        },
+        {
+         "c": "讲",
+         "p": "jiǎng",
+         "write": true,
+         "read": true,
+         "audio": "a0441.m4a"
+        },
+        {
+         "c": "窗",
+         "p": "chuāng",
+         "write": false,
+         "read": true,
+         "audio": "a0442.m4a"
+        },
+        {
+         "c": "乱",
+         "p": "luàn",
+         "write": false,
+         "read": true,
+         "audio": "a0443.m4a"
+        },
+        {
+         "c": "拉",
+         "p": "lā",
+         "write": false,
+         "read": true,
+         "audio": "a0444.m4a"
+        },
+        {
+         "c": "样",
+         "p": "yàng",
+         "write": true,
+         "read": true,
+         "audio": "a0445.m4a"
+        },
+        {
+         "c": "笑",
+         "p": "xiào",
+         "write": true,
+         "read": true,
+         "audio": "a0446.m4a"
+        },
+        {
+         "c": "再",
+         "p": "zài",
+         "write": true,
+         "read": true,
+         "audio": "a0447.m4a"
+        },
+        {
+         "c": "睡",
+         "p": "shuì",
+         "write": false,
+         "read": true,
+         "audio": "a0448.m4a"
+        },
+        {
+         "c": "觉",
+         "p": "jiào",
+         "write": false,
+         "read": true,
+         "audio": "a0449.m4a"
+        },
+        {
+         "c": "色",
+         "p": "sè",
+         "write": true,
+         "read": false,
+         "audio": "a0087.m4a"
+        },
+        {
+         "c": "把",
+         "p": "bǎ",
+         "write": true,
+         "read": false,
+         "audio": "a0248.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u4-l3",
+       "key": "阅读9",
+       "title": "端午粽",
+       "chars": [
+        {
+         "c": "端",
+         "p": "duān",
+         "write": false,
+         "read": true,
+         "audio": "a0450.m4a"
+        },
+        {
+         "c": "粽",
+         "p": "zòng",
+         "write": false,
+         "read": true,
+         "audio": "a0451.m4a"
+        },
+        {
+         "c": "节",
+         "p": "jié",
+         "write": true,
+         "read": true,
+         "audio": "a0452.m4a"
+        },
+        {
+         "c": "总",
+         "p": "zǒng",
+         "write": false,
+         "read": true,
+         "audio": "a0453.m4a"
+        },
+        {
+         "c": "煮",
+         "p": "zhǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0454.m4a"
+        },
+        {
+         "c": "盼",
+         "p": "pàn",
+         "write": false,
+         "read": true,
+         "audio": "a0455.m4a"
+        },
+        {
+         "c": "米",
+         "p": "mǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0456.m4a"
+        },
+        {
+         "c": "枣",
+         "p": "zǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0457.m4a"
+        },
+        {
+         "c": "甜",
+         "p": "tián",
+         "write": false,
+         "read": true,
+         "audio": "a0458.m4a"
+        },
+        {
+         "c": "分",
+         "p": "fēn",
+         "write": true,
+         "read": true,
+         "audio": "a0459.m4a"
+        },
+        {
+         "c": "鲜",
+         "p": "xiān",
+         "write": false,
+         "read": true,
+         "audio": "a0460.m4a"
+        },
+        {
+         "c": "肉",
+         "p": "ròu",
+         "write": true,
+         "read": true,
+         "audio": "a0461.m4a"
+        },
+        {
+         "c": "了",
+         "p": "le",
+         "write": false,
+         "read": true,
+         "audio": "a0107.m4a"
+        },
+        {
+         "c": "间",
+         "p": "jiān",
+         "write": true,
+         "read": false,
+         "audio": "a0121.m4a"
+        },
+        {
+         "c": "吃",
+         "p": "chī",
+         "write": true,
+         "read": false,
+         "audio": "a0308.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u4-l4",
+       "key": "园地四",
+       "title": "语文园地四",
+       "chars": [
+        {
+         "c": "册",
+         "p": "cè",
+         "write": true,
+         "read": true,
+         "audio": "a0462.m4a"
+        },
+        {
+         "c": "支",
+         "p": "zhī",
+         "write": true,
+         "read": true,
+         "audio": "a0463.m4a"
+        },
+        {
+         "c": "台",
+         "p": "tái",
+         "write": false,
+         "read": true,
+         "audio": "a0464.m4a"
+        },
+        {
+         "c": "电",
+         "p": "diàn",
+         "write": true,
+         "read": true,
+         "audio": "a0465.m4a"
+        },
+        {
+         "c": "视",
+         "p": "shì",
+         "write": false,
+         "read": true,
+         "audio": "a0466.m4a"
+        },
+        {
+         "c": "部",
+         "p": "bù",
+         "write": false,
+         "read": true,
+         "audio": "a0467.m4a"
+        },
+        {
+         "c": "机",
+         "p": "jī",
+         "write": false,
+         "read": true,
+         "audio": "a0468.m4a"
+        },
+        {
+         "c": "衣",
+         "p": "yī",
+         "write": true,
+         "read": true,
+         "audio": "a0469.m4a"
+        },
+        {
+         "c": "裤",
+         "p": "kù",
+         "write": false,
+         "read": true,
+         "audio": "a0470.m4a"
+        },
+        {
+         "c": "被",
+         "p": "bèi",
+         "write": false,
+         "read": true,
+         "audio": "a0471.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 5,
+     "name": "第五单元 · 识字",
+     "lessons": [
+      {
+       "id": "v2-u5-l1",
+       "key": "识字5",
+       "title": "动物儿歌",
+       "chars": [
+        {
+         "c": "物",
+         "p": "wù",
+         "write": true,
+         "read": true,
+         "audio": "a0472.m4a"
+        },
+        {
+         "c": "捉",
+         "p": "zhuō",
+         "write": false,
+         "read": true,
+         "audio": "a0473.m4a"
+        },
+        {
+         "c": "迷",
+         "p": "mí",
+         "write": false,
+         "read": true,
+         "audio": "a0474.m4a"
+        },
+        {
+         "c": "藏",
+         "p": "cáng",
+         "write": false,
+         "read": true,
+         "audio": "a0475.m4a"
+        },
+        {
+         "c": "造",
+         "p": "zào",
+         "write": true,
+         "read": true,
+         "audio": "a0476.m4a"
+        },
+        {
+         "c": "蚂",
+         "p": "mǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0477.m4a"
+        },
+        {
+         "c": "蚁",
+         "p": "yǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0478.m4a"
+        },
+        {
+         "c": "运",
+         "p": "yùn",
+         "write": true,
+         "read": true,
+         "audio": "a0479.m4a"
+        },
+        {
+         "c": "食",
+         "p": "shí",
+         "write": false,
+         "read": true,
+         "audio": "a0480.m4a"
+        },
+        {
+         "c": "粮",
+         "p": "liáng",
+         "write": false,
+         "read": true,
+         "audio": "a0481.m4a"
+        },
+        {
+         "c": "房",
+         "p": "fáng",
+         "write": true,
+         "read": true,
+         "audio": "a0482.m4a"
+        },
+        {
+         "c": "结",
+         "p": "jié",
+         "write": false,
+         "read": true,
+         "audio": "a0483.m4a"
+        },
+        {
+         "c": "网",
+         "p": "wǎng",
+         "write": true,
+         "read": true,
+         "audio": "a0484.m4a"
+        },
+        {
+         "c": "欢",
+         "p": "huān",
+         "write": true,
+         "read": false,
+         "audio": "a0317.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u5-l2",
+       "key": "识字6",
+       "title": "古对今",
+       "chars": [
+        {
+         "c": "圆",
+         "p": "yuán",
+         "write": false,
+         "read": true,
+         "audio": "a0485.m4a"
+        },
+        {
+         "c": "严",
+         "p": "yán",
+         "write": false,
+         "read": true,
+         "audio": "a0486.m4a"
+        },
+        {
+         "c": "寒",
+         "p": "hán",
+         "write": false,
+         "read": true,
+         "audio": "a0487.m4a"
+        },
+        {
+         "c": "酷",
+         "p": "kù",
+         "write": false,
+         "read": true,
+         "audio": "a0488.m4a"
+        },
+        {
+         "c": "暑",
+         "p": "shǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0489.m4a"
+        },
+        {
+         "c": "暖",
+         "p": "nuǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0490.m4a"
+        },
+        {
+         "c": "晨",
+         "p": "chén",
+         "write": false,
+         "read": true,
+         "audio": "a0491.m4a"
+        },
+        {
+         "c": "细",
+         "p": "xì",
+         "write": true,
+         "read": true,
+         "audio": "a0492.m4a"
+        },
+        {
+         "c": "朝",
+         "p": "zhāo",
+         "write": false,
+         "read": true,
+         "audio": "a0493.m4a"
+        },
+        {
+         "c": "霞",
+         "p": "xiá",
+         "write": false,
+         "read": true,
+         "audio": "a0494.m4a"
+        },
+        {
+         "c": "夕",
+         "p": "xī",
+         "write": true,
+         "read": true,
+         "audio": "a0495.m4a"
+        },
+        {
+         "c": "杨",
+         "p": "yáng",
+         "write": false,
+         "read": true,
+         "audio": "a0496.m4a"
+        },
+        {
+         "c": "香",
+         "p": "xiāng",
+         "write": false,
+         "read": true,
+         "audio": "a0497.m4a"
+        },
+        {
+         "c": "对",
+         "p": "duì",
+         "write": true,
+         "read": false,
+         "audio": "a0155.m4a"
+        },
+        {
+         "c": "今",
+         "p": "jīn",
+         "write": true,
+         "read": false,
+         "audio": "a0099.m4a"
+        },
+        {
+         "c": "雪",
+         "p": "xuě",
+         "write": true,
+         "read": false,
+         "audio": "a0085.m4a"
+        },
+        {
+         "c": "语",
+         "p": "yǔ",
+         "write": true,
+         "read": false,
+         "audio": "a0070.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u5-l3",
+       "key": "识字7",
+       "title": "操场上",
+       "chars": [
+        {
+         "c": "操",
+         "p": "cāo",
+         "write": false,
+         "read": true,
+         "audio": "a0498.m4a"
+        },
+        {
+         "c": "拔",
+         "p": "bá",
+         "write": false,
+         "read": true,
+         "audio": "a0499.m4a"
+        },
+        {
+         "c": "拍",
+         "p": "pāi",
+         "write": false,
+         "read": true,
+         "audio": "a0500.m4a"
+        },
+        {
+         "c": "跑",
+         "p": "pǎo",
+         "write": true,
+         "read": true,
+         "audio": "a0501.m4a"
+        },
+        {
+         "c": "踢",
+         "p": "tī",
+         "write": false,
+         "read": true,
+         "audio": "a0502.m4a"
+        },
+        {
+         "c": "铃",
+         "p": "líng",
+         "write": false,
+         "read": true,
+         "audio": "a0503.m4a"
+        },
+        {
+         "c": "真",
+         "p": "zhēn",
+         "write": false,
+         "read": true,
+         "audio": "a0504.m4a"
+        },
+        {
+         "c": "闹",
+         "p": "nào",
+         "write": false,
+         "read": true,
+         "audio": "a0505.m4a"
+        },
+        {
+         "c": "丢",
+         "p": "diū",
+         "write": false,
+         "read": true,
+         "audio": "a0506.m4a"
+        },
+        {
+         "c": "沙",
+         "p": "shā",
+         "write": true,
+         "read": true,
+         "audio": "a0507.m4a"
+        },
+        {
+         "c": "身",
+         "p": "shēn",
+         "write": false,
+         "read": true,
+         "audio": "a0508.m4a"
+        },
+        {
+         "c": "体",
+         "p": "tǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0509.m4a"
+        },
+        {
+         "c": "打",
+         "p": "dǎ",
+         "write": true,
+         "read": false,
+         "audio": "a0051.m4a"
+        },
+        {
+         "c": "皮",
+         "p": "pí",
+         "write": true,
+         "read": false,
+         "audio": "a0143.m4a"
+        },
+        {
+         "c": "足",
+         "p": "zú",
+         "write": true,
+         "read": false,
+         "audio": "a0017.m4a"
+        },
+        {
+         "c": "包",
+         "p": "bāo",
+         "write": true,
+         "read": false,
+         "audio": "a0175.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u5-l4",
+       "key": "识字8",
+       "title": "人之初",
+       "chars": [
+        {
+         "c": "之",
+         "p": "zhī",
+         "write": false,
+         "read": true,
+         "audio": "a0510.m4a"
+        },
+        {
+         "c": "初",
+         "p": "chū",
+         "write": false,
+         "read": true,
+         "audio": "a0511.m4a"
+        },
+        {
+         "c": "相",
+         "p": "xiāng",
+         "write": false,
+         "read": true,
+         "audio": "a0512.m4a"
+        },
+        {
+         "c": "近",
+         "p": "jìn",
+         "write": true,
+         "read": true,
+         "audio": "a0513.m4a"
+        },
+        {
+         "c": "习",
+         "p": "xí",
+         "write": true,
+         "read": true,
+         "audio": "a0514.m4a"
+        },
+        {
+         "c": "远",
+         "p": "yuǎn",
+         "write": true,
+         "read": true,
+         "audio": "a0515.m4a"
+        },
+        {
+         "c": "教",
+         "p": "jiào",
+         "write": false,
+         "read": true,
+         "audio": "a0516.m4a"
+        },
+        {
+         "c": "道",
+         "p": "dào",
+         "write": false,
+         "read": true,
+         "audio": "a0517.m4a"
+        },
+        {
+         "c": "专",
+         "p": "zhuān",
+         "write": false,
+         "read": true,
+         "audio": "a0518.m4a"
+        },
+        {
+         "c": "幼",
+         "p": "yòu",
+         "write": false,
+         "read": true,
+         "audio": "a0519.m4a"
+        },
+        {
+         "c": "玉",
+         "p": "yù",
+         "write": true,
+         "read": true,
+         "audio": "a0520.m4a"
+        },
+        {
+         "c": "知",
+         "p": "zhī",
+         "write": false,
+         "read": true,
+         "audio": "a0521.m4a"
+        },
+        {
+         "c": "义",
+         "p": "yì",
+         "write": true,
+         "read": true,
+         "audio": "a0522.m4a"
+        },
+        {
+         "c": "学",
+         "p": "xué",
+         "write": true,
+         "read": false,
+         "audio": "a0040.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u5-l5",
+       "key": "园地五",
+       "title": "语文园地五",
+       "chars": [
+        {
+         "c": "饭",
+         "p": "fàn",
+         "write": false,
+         "read": true,
+         "audio": "a0523.m4a"
+        },
+        {
+         "c": "饱",
+         "p": "bǎo",
+         "write": true,
+         "read": true,
+         "audio": "a0524.m4a"
+        },
+        {
+         "c": "茶",
+         "p": "chá",
+         "write": false,
+         "read": true,
+         "audio": "a0525.m4a"
+        },
+        {
+         "c": "泡",
+         "p": "pào",
+         "write": false,
+         "read": true,
+         "audio": "a0526.m4a"
+        },
+        {
+         "c": "轻",
+         "p": "qīng",
+         "write": false,
+         "read": true,
+         "audio": "a0527.m4a"
+        },
+        {
+         "c": "穿",
+         "p": "chuān",
+         "write": false,
+         "read": true,
+         "audio": "a0528.m4a"
+        },
+        {
+         "c": "袍",
+         "p": "páo",
+         "write": false,
+         "read": true,
+         "audio": "a0529.m4a"
+        },
+        {
+         "c": "鞭",
+         "p": "biān",
+         "write": false,
+         "read": true,
+         "audio": "a0530.m4a"
+        },
+        {
+         "c": "炮",
+         "p": "pào",
+         "write": false,
+         "read": true,
+         "audio": "a0531.m4a"
+        },
+        {
+         "c": "抱",
+         "p": "bào",
+         "write": true,
+         "read": false,
+         "audio": "a0347.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 6,
+     "name": "第六单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v2-u6-l1",
+       "key": "阅读10",
+       "title": "古诗二首（池上 · 小池）",
+       "chars": [
+        {
+         "c": "诗",
+         "p": "shī",
+         "write": false,
+         "read": true,
+         "audio": "a0532.m4a"
+        },
+        {
+         "c": "首",
+         "p": "shǒu",
+         "write": true,
+         "read": true,
+         "audio": "a0533.m4a"
+        },
+        {
+         "c": "偷",
+         "p": "tōu",
+         "write": false,
+         "read": true,
+         "audio": "a0534.m4a"
+        },
+        {
+         "c": "浮",
+         "p": "fú",
+         "write": false,
+         "read": true,
+         "audio": "a0535.m4a"
+        },
+        {
+         "c": "萍",
+         "p": "píng",
+         "write": false,
+         "read": true,
+         "audio": "a0536.m4a"
+        },
+        {
+         "c": "泉",
+         "p": "quán",
+         "write": false,
+         "read": true,
+         "audio": "a0537.m4a"
+        },
+        {
+         "c": "惜",
+         "p": "xī",
+         "write": false,
+         "read": true,
+         "audio": "a0538.m4a"
+        },
+        {
+         "c": "照",
+         "p": "zhào",
+         "write": false,
+         "read": true,
+         "audio": "a0539.m4a"
+        },
+        {
+         "c": "柔",
+         "p": "róu",
+         "write": false,
+         "read": true,
+         "audio": "a0540.m4a"
+        },
+        {
+         "c": "荷",
+         "p": "hé",
+         "write": false,
+         "read": true,
+         "audio": "a0541.m4a"
+        },
+        {
+         "c": "露",
+         "p": "lù",
+         "write": false,
+         "read": true,
+         "audio": "a0542.m4a"
+        },
+        {
+         "c": "角",
+         "p": "jiǎo",
+         "write": true,
+         "read": true,
+         "audio": "a0543.m4a"
+        },
+        {
+         "c": "池",
+         "p": "chí",
+         "write": true,
+         "read": false,
+         "audio": "a0289.m4a"
+        },
+        {
+         "c": "采",
+         "p": "cǎi",
+         "write": true,
+         "read": false,
+         "audio": "a0118.m4a"
+        },
+        {
+         "c": "尖",
+         "p": "jiān",
+         "write": true,
+         "read": false,
+         "audio": "a0165.m4a"
+        },
+        {
+         "c": "早",
+         "p": "zǎo",
+         "write": true,
+         "read": false,
+         "audio": "a0185.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u6-l2",
+       "key": "阅读11",
+       "title": "浪花",
+       "chars": [
+        {
+         "c": "浪",
+         "p": "làng",
+         "write": false,
+         "read": true,
+         "audio": "a0544.m4a"
+        },
+        {
+         "c": "迈",
+         "p": "mài",
+         "write": false,
+         "read": true,
+         "audio": "a0545.m4a"
+        },
+        {
+         "c": "悄",
+         "p": "qiāo",
+         "write": false,
+         "read": true,
+         "audio": "a0546.m4a"
+        },
+        {
+         "c": "泪",
+         "p": "lèi",
+         "write": true,
+         "read": true,
+         "audio": "a0547.m4a"
+        },
+        {
+         "c": "次",
+         "p": "cì",
+         "write": false,
+         "read": true,
+         "audio": "a0548.m4a"
+        },
+        {
+         "c": "给",
+         "p": "gěi",
+         "write": false,
+         "read": true,
+         "audio": "a0549.m4a"
+        },
+        {
+         "c": "壳",
+         "p": "ké",
+         "write": false,
+         "read": true,
+         "audio": "a0550.m4a"
+        },
+        {
+         "c": "虾",
+         "p": "xiā",
+         "write": false,
+         "read": true,
+         "audio": "a0551.m4a"
+        },
+        {
+         "c": "装",
+         "p": "zhuāng",
+         "write": false,
+         "read": true,
+         "audio": "a0552.m4a"
+        },
+        {
+         "c": "像",
+         "p": "xiàng",
+         "write": false,
+         "read": true,
+         "audio": "a0553.m4a"
+        },
+        {
+         "c": "淘",
+         "p": "táo",
+         "write": false,
+         "read": true,
+         "audio": "a0554.m4a"
+        },
+        {
+         "c": "娃",
+         "p": "wá",
+         "write": true,
+         "read": true,
+         "audio": "a0555.m4a"
+        },
+        {
+         "c": "息",
+         "p": "xī",
+         "write": false,
+         "read": true,
+         "audio": "a0556.m4a"
+        },
+        {
+         "c": "眼",
+         "p": "yǎn",
+         "write": true,
+         "read": false,
+         "audio": "a0303.m4a"
+        },
+        {
+         "c": "它",
+         "p": "tā",
+         "write": true,
+         "read": false,
+         "audio": "a0223.m4a"
+        },
+        {
+         "c": "贝",
+         "p": "bèi",
+         "write": true,
+         "read": false,
+         "audio": "a0182.m4a"
+        },
+        {
+         "c": "气",
+         "p": "qì",
+         "write": true,
+         "read": false,
+         "audio": "a0106.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u6-l3",
+       "key": "阅读12",
+       "title": "荷叶圆圆",
+       "chars": [
+        {
+         "c": "珠",
+         "p": "zhū",
+         "write": false,
+         "read": true,
+         "audio": "a0557.m4a"
+        },
+        {
+         "c": "摇",
+         "p": "yáo",
+         "write": false,
+         "read": true,
+         "audio": "a0558.m4a"
+        },
+        {
+         "c": "篮",
+         "p": "lán",
+         "write": false,
+         "read": true,
+         "audio": "a0559.m4a"
+        },
+        {
+         "c": "亮",
+         "p": "liàng",
+         "write": false,
+         "read": true,
+         "audio": "a0560.m4a"
+        },
+        {
+         "c": "晶",
+         "p": "jīng",
+         "write": false,
+         "read": true,
+         "audio": "a0561.m4a"
+        },
+        {
+         "c": "停",
+         "p": "tíng",
+         "write": false,
+         "read": true,
+         "audio": "a0562.m4a"
+        },
+        {
+         "c": "坪",
+         "p": "píng",
+         "write": false,
+         "read": true,
+         "audio": "a0563.m4a"
+        },
+        {
+         "c": "展",
+         "p": "zhǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0564.m4a"
+        },
+        {
+         "c": "透",
+         "p": "tòu",
+         "write": false,
+         "read": true,
+         "audio": "a0565.m4a"
+        },
+        {
+         "c": "翅",
+         "p": "chì",
+         "write": false,
+         "read": true,
+         "audio": "a0566.m4a"
+        },
+        {
+         "c": "膀",
+         "p": "bǎng",
+         "write": false,
+         "read": true,
+         "audio": "a0567.m4a"
+        },
+        {
+         "c": "朵",
+         "p": "duǒ",
+         "write": true,
+         "read": true,
+         "audio": "a0568.m4a"
+        },
+        {
+         "c": "机",
+         "p": "jī",
+         "write": true,
+         "read": false,
+         "audio": "a0468.m4a"
+        },
+        {
+         "c": "台",
+         "p": "tái",
+         "write": true,
+         "read": false,
+         "audio": "a0464.m4a"
+        },
+        {
+         "c": "唱",
+         "p": "chàng",
+         "write": true,
+         "read": false,
+         "audio": "a0336.m4a"
+        },
+        {
+         "c": "伞",
+         "p": "sǎn",
+         "write": true,
+         "read": false,
+         "audio": "a0249.m4a"
+        },
+        {
+         "c": "美",
+         "p": "měi",
+         "write": true,
+         "read": false,
+         "audio": "a0088.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u6-l4",
+       "key": "阅读13",
+       "title": "要下雨了",
+       "chars": [
+        {
+         "c": "要",
+         "p": "yào",
+         "write": false,
+         "read": true,
+         "audio": "a0569.m4a"
+        },
+        {
+         "c": "腰",
+         "p": "yāo",
+         "write": false,
+         "read": true,
+         "audio": "a0570.m4a"
+        },
+        {
+         "c": "阴",
+         "p": "yīn",
+         "write": false,
+         "read": true,
+         "audio": "a0571.m4a"
+        },
+        {
+         "c": "沉",
+         "p": "chén",
+         "write": false,
+         "read": true,
+         "audio": "a0572.m4a"
+        },
+        {
+         "c": "呀",
+         "p": "ya",
+         "write": false,
+         "read": true,
+         "audio": "a0573.m4a"
+        },
+        {
+         "c": "忙",
+         "p": "máng",
+         "write": false,
+         "read": true,
+         "audio": "a0574.m4a"
+        },
+        {
+         "c": "呢",
+         "p": "ne",
+         "write": false,
+         "read": true,
+         "audio": "a0575.m4a"
+        },
+        {
+         "c": "吗",
+         "p": "ma",
+         "write": false,
+         "read": true,
+         "audio": "a0576.m4a"
+        },
+        {
+         "c": "面",
+         "p": "miàn",
+         "write": true,
+         "read": true,
+         "audio": "a0577.m4a"
+        },
+        {
+         "c": "空",
+         "p": "kōng",
+         "write": false,
+         "read": true,
+         "audio": "a0269.m4a"
+        },
+        {
+         "c": "闷",
+         "p": "mēn",
+         "write": false,
+         "read": true,
+         "audio": "a0578.m4a"
+        },
+        {
+         "c": "吧",
+         "p": "ba",
+         "write": false,
+         "read": true,
+         "audio": "a0579.m4a"
+        },
+        {
+         "c": "消",
+         "p": "xiāo",
+         "write": false,
+         "read": true,
+         "audio": "a0580.m4a"
+        },
+        {
+         "c": "这",
+         "p": "zhè",
+         "write": true,
+         "read": false,
+         "audio": "a0102.m4a"
+        },
+        {
+         "c": "看",
+         "p": "kàn",
+         "write": true,
+         "read": false,
+         "audio": "a0213.m4a"
+        },
+        {
+         "c": "鱼",
+         "p": "yú",
+         "write": true,
+         "read": false,
+         "audio": "a0063.m4a"
+        },
+        {
+         "c": "问",
+         "p": "wèn",
+         "write": true,
+         "read": false,
+         "audio": "a0270.m4a"
+        },
+        {
+         "c": "加",
+         "p": "jiā",
+         "write": true,
+         "read": false,
+         "audio": "a0134.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u6-l5",
+       "key": "园地六",
+       "title": "语文园地六",
+       "chars": [
+        {
+         "c": "棍",
+         "p": "gùn",
+         "write": false,
+         "read": true,
+         "audio": "a0581.m4a"
+        },
+        {
+         "c": "豆",
+         "p": "dòu",
+         "write": true,
+         "read": true,
+         "audio": "a0582.m4a"
+        },
+        {
+         "c": "汤",
+         "p": "tāng",
+         "write": false,
+         "read": true,
+         "audio": "a0583.m4a"
+        },
+        {
+         "c": "蚊",
+         "p": "wén",
+         "write": false,
+         "read": true,
+         "audio": "a0584.m4a"
+        },
+        {
+         "c": "扇",
+         "p": "shàn",
+         "write": false,
+         "read": true,
+         "audio": "a0585.m4a"
+        },
+        {
+         "c": "椅",
+         "p": "yǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0586.m4a"
+        },
+        {
+         "c": "牵",
+         "p": "qiān",
+         "write": false,
+         "read": true,
+         "audio": "a0587.m4a"
+        },
+        {
+         "c": "织",
+         "p": "zhī",
+         "write": false,
+         "read": true,
+         "audio": "a0588.m4a"
+        },
+        {
+         "c": "斗",
+         "p": "dòu",
+         "write": true,
+         "read": true,
+         "audio": "a0589.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 7,
+     "name": "第七单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v2-u7-l1",
+       "key": "阅读14",
+       "title": "文具的家",
+       "chars": [
+        {
+         "c": "具",
+         "p": "jù",
+         "write": false,
+         "read": true,
+         "audio": "a0590.m4a"
+        },
+        {
+         "c": "铅",
+         "p": "qiān",
+         "write": false,
+         "read": true,
+         "audio": "a0591.m4a"
+        },
+        {
+         "c": "新",
+         "p": "xīn",
+         "write": false,
+         "read": true,
+         "audio": "a0592.m4a"
+        },
+        {
+         "c": "平",
+         "p": "píng",
+         "write": true,
+         "read": true,
+         "audio": "a0593.m4a"
+        },
+        {
+         "c": "盒",
+         "p": "hé",
+         "write": false,
+         "read": true,
+         "audio": "a0594.m4a"
+        },
+        {
+         "c": "些",
+         "p": "xiē",
+         "write": false,
+         "read": true,
+         "audio": "a0595.m4a"
+        },
+        {
+         "c": "此",
+         "p": "cǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0596.m4a"
+        },
+        {
+         "c": "仔",
+         "p": "zǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0597.m4a"
+        },
+        {
+         "c": "检",
+         "p": "jiǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0598.m4a"
+        },
+        {
+         "c": "查",
+         "p": "chá",
+         "write": false,
+         "read": true,
+         "audio": "a0599.m4a"
+        },
+        {
+         "c": "所",
+         "p": "suǒ",
+         "write": false,
+         "read": true,
+         "audio": "a0600.m4a"
+        },
+        {
+         "c": "伙",
+         "p": "huǒ",
+         "write": false,
+         "read": true,
+         "audio": "a0601.m4a"
+        },
+        {
+         "c": "伴",
+         "p": "bàn",
+         "write": false,
+         "read": true,
+         "audio": "a0602.m4a"
+        },
+        {
+         "c": "笔",
+         "p": "bǐ",
+         "write": true,
+         "read": false,
+         "audio": "a0179.m4a"
+        },
+        {
+         "c": "知",
+         "p": "zhī",
+         "write": true,
+         "read": false,
+         "audio": "a0521.m4a"
+        },
+        {
+         "c": "道",
+         "p": "dào",
+         "write": true,
+         "read": false,
+         "audio": "a0517.m4a"
+        },
+        {
+         "c": "放",
+         "p": "fàng",
+         "write": true,
+         "read": false,
+         "audio": "a0262.m4a"
+        },
+        {
+         "c": "安",
+         "p": "ān",
+         "write": true,
+         "read": false,
+         "audio": "a0369.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u7-l2",
+       "key": "阅读15",
+       "title": "一分钟",
+       "chars": [
+        {
+         "c": "钟",
+         "p": "zhōng",
+         "write": false,
+         "read": true,
+         "audio": "a0603.m4a"
+        },
+        {
+         "c": "迟",
+         "p": "chí",
+         "write": false,
+         "read": true,
+         "audio": "a0604.m4a"
+        },
+        {
+         "c": "背",
+         "p": "bèi",
+         "write": false,
+         "read": true,
+         "audio": "a0396.m4a"
+        },
+        {
+         "c": "灯",
+         "p": "dēng",
+         "write": true,
+         "read": true,
+         "audio": "a0605.m4a"
+        },
+        {
+         "c": "等",
+         "p": "děng",
+         "write": false,
+         "read": true,
+         "audio": "a0606.m4a"
+        },
+        {
+         "c": "啊",
+         "p": "a",
+         "write": false,
+         "read": true,
+         "audio": "a0607.m4a"
+        },
+        {
+         "c": "决",
+         "p": "jué",
+         "write": false,
+         "read": true,
+         "audio": "a0608.m4a"
+        },
+        {
+         "c": "定",
+         "p": "dìng",
+         "write": false,
+         "read": true,
+         "audio": "a0609.m4a"
+        },
+        {
+         "c": "已",
+         "p": "yǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0610.m4a"
+        },
+        {
+         "c": "经",
+         "p": "jīng",
+         "write": false,
+         "read": true,
+         "audio": "a0611.m4a"
+        },
+        {
+         "c": "位",
+         "p": "wèi",
+         "write": false,
+         "read": true,
+         "audio": "a0612.m4a"
+        },
+        {
+         "c": "表",
+         "p": "biǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0613.m4a"
+        },
+        {
+         "c": "元",
+         "p": "yuán",
+         "write": true,
+         "read": false,
+         "audio": "a0280.m4a"
+        },
+        {
+         "c": "车",
+         "p": "chē",
+         "write": true,
+         "read": false,
+         "audio": "a0096.m4a"
+        },
+        {
+         "c": "站",
+         "p": "zhàn",
+         "write": true,
+         "read": false,
+         "audio": "a0018.m4a"
+        },
+        {
+         "c": "坐",
+         "p": "zuò",
+         "write": true,
+         "read": false,
+         "audio": "a0019.m4a"
+        },
+        {
+         "c": "老",
+         "p": "lǎo",
+         "write": true,
+         "read": false,
+         "audio": "a0197.m4a"
+        },
+        {
+         "c": "师",
+         "p": "shī",
+         "write": true,
+         "read": false,
+         "audio": "a0198.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u7-l3",
+       "key": "阅读16",
+       "title": "动物王国开大会",
+       "chars": [
+        {
+         "c": "虎",
+         "p": "hǔ",
+         "write": false,
+         "read": true,
+         "audio": "a0614.m4a"
+        },
+        {
+         "c": "熊",
+         "p": "xióng",
+         "write": false,
+         "read": true,
+         "audio": "a0615.m4a"
+        },
+        {
+         "c": "通",
+         "p": "tōng",
+         "write": false,
+         "read": true,
+         "audio": "a0616.m4a"
+        },
+        {
+         "c": "注",
+         "p": "zhù",
+         "write": false,
+         "read": true,
+         "audio": "a0617.m4a"
+        },
+        {
+         "c": "意",
+         "p": "yì",
+         "write": false,
+         "read": true,
+         "audio": "a0618.m4a"
+        },
+        {
+         "c": "遍",
+         "p": "biàn",
+         "write": false,
+         "read": true,
+         "audio": "a0619.m4a"
+        },
+        {
+         "c": "百",
+         "p": "bǎi",
+         "write": true,
+         "read": true,
+         "audio": "a0620.m4a"
+        },
+        {
+         "c": "为",
+         "p": "wèi",
+         "write": false,
+         "read": true,
+         "audio": "a0621.m4a"
+        },
+        {
+         "c": "因",
+         "p": "yīn",
+         "write": false,
+         "read": true,
+         "audio": "a0622.m4a"
+        },
+        {
+         "c": "舌",
+         "p": "shé",
+         "write": false,
+         "read": true,
+         "audio": "a0623.m4a"
+        },
+        {
+         "c": "理",
+         "p": "lǐ",
+         "write": false,
+         "read": true,
+         "audio": "a0624.m4a"
+        },
+        {
+         "c": "呀",
+         "p": "ya",
+         "write": false,
+         "read": true,
+         "audio": "a0573.m4a"
+        },
+        {
+         "c": "忘",
+         "p": "wàng",
+         "write": false,
+         "read": true,
+         "audio": "a0625.m4a"
+        },
+        {
+         "c": "第",
+         "p": "dì",
+         "write": false,
+         "read": true,
+         "audio": "a0626.m4a"
+        },
+        {
+         "c": "国",
+         "p": "guó",
+         "write": true,
+         "read": false,
+         "audio": "a0187.m4a"
+        },
+        {
+         "c": "都",
+         "p": "dōu",
+         "write": true,
+         "read": false,
+         "audio": "a0402.m4a"
+        },
+        {
+         "c": "听",
+         "p": "tīng",
+         "write": true,
+         "read": false,
+         "audio": "a0392.m4a"
+        },
+        {
+         "c": "时",
+         "p": "shí",
+         "write": true,
+         "read": false,
+         "audio": "a0318.m4a"
+        },
+        {
+         "c": "点",
+         "p": "diǎn",
+         "write": true,
+         "read": false,
+         "audio": "a0265.m4a"
+        },
+        {
+         "c": "林",
+         "p": "lín",
+         "write": true,
+         "read": false,
+         "audio": "a0169.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u7-l4",
+       "key": "阅读17",
+       "title": "小猴子下山",
+       "chars": [
+        {
+         "c": "猴",
+         "p": "hóu",
+         "write": false,
+         "read": true,
+         "audio": "a0627.m4a"
+        },
+        {
+         "c": "块",
+         "p": "kuài",
+         "write": false,
+         "read": true,
+         "audio": "a0628.m4a"
+        },
+        {
+         "c": "结",
+         "p": "jiē",
+         "write": false,
+         "read": true,
+         "audio": "a0629.m4a"
+        },
+        {
+         "c": "兴",
+         "p": "xīng",
+         "write": true,
+         "read": true,
+         "audio": "a0630.m4a"
+        },
+        {
+         "c": "掰",
+         "p": "bāi",
+         "write": false,
+         "read": true,
+         "audio": "a0631.m4a"
+        },
+        {
+         "c": "扛",
+         "p": "káng",
+         "write": false,
+         "read": true,
+         "audio": "a0632.m4a"
+        },
+        {
+         "c": "往",
+         "p": "wǎng",
+         "write": true,
+         "read": true,
+         "audio": "a0633.m4a"
+        },
+        {
+         "c": "棵",
+         "p": "kē",
+         "write": false,
+         "read": true,
+         "audio": "a0634.m4a"
+        },
+        {
+         "c": "满",
+         "p": "mǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0635.m4a"
+        },
+        {
+         "c": "扔",
+         "p": "rēng",
+         "write": false,
+         "read": true,
+         "audio": "a0636.m4a"
+        },
+        {
+         "c": "摘",
+         "p": "zhāi",
+         "write": false,
+         "read": true,
+         "audio": "a0637.m4a"
+        },
+        {
+         "c": "捧",
+         "p": "pěng",
+         "write": false,
+         "read": true,
+         "audio": "a0638.m4a"
+        },
+        {
+         "c": "追",
+         "p": "zhuī",
+         "write": false,
+         "read": true,
+         "audio": "a0639.m4a"
+        },
+        {
+         "c": "高",
+         "p": "gāo",
+         "write": true,
+         "read": false,
+         "audio": "a0264.m4a"
+        },
+        {
+         "c": "着",
+         "p": "zhe",
+         "write": true,
+         "read": false,
+         "audio": "a0142.m4a"
+        },
+        {
+         "c": "瓜",
+         "p": "guā",
+         "write": true,
+         "read": false,
+         "audio": "a0078.m4a"
+        },
+        {
+         "c": "兔",
+         "p": "tù",
+         "write": true,
+         "read": false,
+         "audio": "a0250.m4a"
+        },
+        {
+         "c": "进",
+         "p": "jìn",
+         "write": true,
+         "read": false,
+         "audio": "a0263.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u7-l5",
+       "key": "园地七",
+       "title": "语文园地七",
+       "chars": [
+        {
+         "c": "刷",
+         "p": "shuā",
+         "write": false,
+         "read": true,
+         "audio": "a0640.m4a"
+        },
+        {
+         "c": "梳",
+         "p": "shū",
+         "write": false,
+         "read": true,
+         "audio": "a0641.m4a"
+        },
+        {
+         "c": "巾",
+         "p": "jīn",
+         "write": true,
+         "read": true,
+         "audio": "a0642.m4a"
+        },
+        {
+         "c": "皂",
+         "p": "zào",
+         "write": false,
+         "read": true,
+         "audio": "a0643.m4a"
+        },
+        {
+         "c": "洗",
+         "p": "xǐ",
+         "write": true,
+         "read": true,
+         "audio": "a0644.m4a"
+        },
+        {
+         "c": "澡",
+         "p": "zǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0645.m4a"
+        },
+        {
+         "c": "脸",
+         "p": "liǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0646.m4a"
+        },
+        {
+         "c": "盆",
+         "p": "pén",
+         "write": false,
+         "read": true,
+         "audio": "a0647.m4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": 8,
+     "name": "第八单元 · 阅读",
+     "lessons": [
+      {
+       "id": "v2-u8-l1",
+       "key": "阅读18",
+       "title": "棉花姑娘",
+       "chars": [
+        {
+         "c": "棉",
+         "p": "mián",
+         "write": false,
+         "read": true,
+         "audio": "a0648.m4a"
+        },
+        {
+         "c": "姑",
+         "p": "gū",
+         "write": false,
+         "read": true,
+         "audio": "a0649.m4a"
+        },
+        {
+         "c": "娘",
+         "p": "niáng",
+         "write": false,
+         "read": true,
+         "audio": "a0650.m4a"
+        },
+        {
+         "c": "病",
+         "p": "bìng",
+         "write": false,
+         "read": true,
+         "audio": "a0651.m4a"
+        },
+        {
+         "c": "她",
+         "p": "tā",
+         "write": true,
+         "read": true,
+         "audio": "a0652.m4a"
+        },
+        {
+         "c": "治",
+         "p": "zhì",
+         "write": false,
+         "read": true,
+         "audio": "a0653.m4a"
+        },
+        {
+         "c": "燕",
+         "p": "yàn",
+         "write": false,
+         "read": true,
+         "audio": "a0654.m4a"
+        },
+        {
+         "c": "帮",
+         "p": "bāng",
+         "write": false,
+         "read": true,
+         "audio": "a0655.m4a"
+        },
+        {
+         "c": "害",
+         "p": "hài",
+         "write": false,
+         "read": true,
+         "audio": "a0656.m4a"
+        },
+        {
+         "c": "别",
+         "p": "bié",
+         "write": false,
+         "read": true,
+         "audio": "a0657.m4a"
+        },
+        {
+         "c": "干",
+         "p": "gàn",
+         "write": true,
+         "read": true,
+         "audio": "a0658.m4a"
+        },
+        {
+         "c": "惊",
+         "p": "jīng",
+         "write": false,
+         "read": true,
+         "audio": "a0659.m4a"
+        },
+        {
+         "c": "奇",
+         "p": "qí",
+         "write": false,
+         "read": true,
+         "audio": "a0660.m4a"
+        },
+        {
+         "c": "空",
+         "p": "kōng",
+         "write": true,
+         "read": false,
+         "audio": "a0269.m4a"
+        },
+        {
+         "c": "还",
+         "p": "hái",
+         "write": true,
+         "read": false,
+         "audio": "a0414.m4a"
+        },
+        {
+         "c": "身",
+         "p": "shēn",
+         "write": true,
+         "read": false,
+         "audio": "a0508.m4a"
+        },
+        {
+         "c": "星",
+         "p": "xīng",
+         "write": true,
+         "read": false,
+         "audio": "a0068.m4a"
+        },
+        {
+         "c": "久",
+         "p": "jiǔ",
+         "write": true,
+         "read": false,
+         "audio": "a0274.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u8-l2",
+       "key": "阅读19",
+       "title": "咕咚",
+       "chars": [
+        {
+         "c": "咕",
+         "p": "gū",
+         "write": false,
+         "read": true,
+         "audio": "a0661.m4a"
+        },
+        {
+         "c": "咚",
+         "p": "dōng",
+         "write": false,
+         "read": true,
+         "audio": "a0662.m4a"
+        },
+        {
+         "c": "熟",
+         "p": "shú",
+         "write": false,
+         "read": true,
+         "audio": "a0663.m4a"
+        },
+        {
+         "c": "掉",
+         "p": "diào",
+         "write": false,
+         "read": true,
+         "audio": "a0664.m4a"
+        },
+        {
+         "c": "湖",
+         "p": "hú",
+         "write": false,
+         "read": true,
+         "audio": "a0665.m4a"
+        },
+        {
+         "c": "吓",
+         "p": "xià",
+         "write": true,
+         "read": true,
+         "audio": "a0666.m4a"
+        },
+        {
+         "c": "啦",
+         "p": "lā",
+         "write": false,
+         "read": true,
+         "audio": "a0667.m4a"
+        },
+        {
+         "c": "鹿",
+         "p": "lù",
+         "write": false,
+         "read": true,
+         "audio": "a0668.m4a"
+        },
+        {
+         "c": "象",
+         "p": "xiàng",
+         "write": true,
+         "read": true,
+         "audio": "a0669.m4a"
+        },
+        {
+         "c": "野",
+         "p": "yě",
+         "write": false,
+         "read": true,
+         "audio": "a0670.m4a"
+        },
+        {
+         "c": "拦",
+         "p": "lán",
+         "write": false,
+         "read": true,
+         "audio": "a0671.m4a"
+        },
+        {
+         "c": "哪",
+         "p": "nǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0672.m4a"
+        },
+        {
+         "c": "那",
+         "p": "nà",
+         "write": false,
+         "read": true,
+         "audio": "a0673.m4a"
+        },
+        {
+         "c": "领",
+         "p": "lǐng",
+         "write": false,
+         "read": true,
+         "audio": "a0674.m4a"
+        },
+        {
+         "c": "为",
+         "p": "wèi",
+         "write": true,
+         "read": false,
+         "audio": "a0621.m4a"
+        },
+        {
+         "c": "怕",
+         "p": "pà",
+         "write": true,
+         "read": false,
+         "audio": "a0319.m4a"
+        },
+        {
+         "c": "家",
+         "p": "jiā",
+         "write": true,
+         "read": false,
+         "audio": "a0125.m4a"
+        },
+        {
+         "c": "没",
+         "p": "méi",
+         "write": true,
+         "read": false,
+         "audio": "a0132.m4a"
+        },
+        {
+         "c": "到",
+         "p": "dào",
+         "write": true,
+         "read": false,
+         "audio": "a0233.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u8-l3",
+       "key": "阅读20",
+       "title": "小壁虎借尾巴",
+       "chars": [
+        {
+         "c": "壁",
+         "p": "bì",
+         "write": false,
+         "read": true,
+         "audio": "a0675.m4a"
+        },
+        {
+         "c": "借",
+         "p": "jiè",
+         "write": false,
+         "read": true,
+         "audio": "a0676.m4a"
+        },
+        {
+         "c": "咬",
+         "p": "yǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0677.m4a"
+        },
+        {
+         "c": "难",
+         "p": "nán",
+         "write": false,
+         "read": true,
+         "audio": "a0678.m4a"
+        },
+        {
+         "c": "哪",
+         "p": "nǎ",
+         "write": false,
+         "read": true,
+         "audio": "a0672.m4a"
+        },
+        {
+         "c": "爬",
+         "p": "pá",
+         "write": false,
+         "read": true,
+         "audio": "a0679.m4a"
+        },
+        {
+         "c": "您",
+         "p": "nín",
+         "write": false,
+         "read": true,
+         "audio": "a0680.m4a"
+        },
+        {
+         "c": "拨",
+         "p": "bō",
+         "write": false,
+         "read": true,
+         "audio": "a0681.m4a"
+        },
+        {
+         "c": "赶",
+         "p": "gǎn",
+         "write": true,
+         "read": true,
+         "audio": "a0682.m4a"
+        },
+        {
+         "c": "摆",
+         "p": "bǎi",
+         "write": false,
+         "read": true,
+         "audio": "a0683.m4a"
+        },
+        {
+         "c": "过",
+         "p": "guò",
+         "write": true,
+         "read": true,
+         "audio": "a0684.m4a"
+        },
+        {
+         "c": "孩",
+         "p": "hái",
+         "write": false,
+         "read": true,
+         "audio": "a0685.m4a"
+        },
+        {
+         "c": "转",
+         "p": "zhuǎn",
+         "write": false,
+         "read": true,
+         "audio": "a0686.m4a"
+        },
+        {
+         "c": "向",
+         "p": "xiàng",
+         "write": true,
+         "read": false,
+         "audio": "a0195.m4a"
+        },
+        {
+         "c": "边",
+         "p": "biān",
+         "write": true,
+         "read": false,
+         "audio": "a0314.m4a"
+        },
+        {
+         "c": "行",
+         "p": "xíng",
+         "write": true,
+         "read": false,
+         "audio": "a0095.m4a"
+        },
+        {
+         "c": "草",
+         "p": "cǎo",
+         "write": true,
+         "read": false,
+         "audio": "a0091.m4a"
+        },
+        {
+         "c": "找",
+         "p": "zhǎo",
+         "write": true,
+         "read": false,
+         "audio": "a0256.m4a"
+        }
+       ]
+      },
+      {
+       "id": "v2-u8-l4",
+       "key": "园地八",
+       "title": "语文园地八",
+       "chars": [
+        {
+         "c": "吵",
+         "p": "chǎo",
+         "write": false,
+         "read": true,
+         "audio": "a0687.m4a"
+        },
+        {
+         "c": "现",
+         "p": "xiàn",
+         "write": false,
+         "read": true,
+         "audio": "a0688.m4a"
+        },
+        {
+         "c": "顶",
+         "p": "dǐng",
+         "write": false,
+         "read": true,
+         "audio": "a0689.m4a"
+        },
+        {
+         "c": "胖",
+         "p": "pàng",
+         "write": false,
+         "read": true,
+         "audio": "a0690.m4a"
+        },
+        {
+         "c": "票",
+         "p": "piào",
+         "write": false,
+         "read": true,
+         "audio": "a0691.m4a"
+        },
+        {
+         "c": "户",
+         "p": "hù",
+         "write": true,
+         "read": true,
+         "audio": "a0692.m4a"
+        },
+        {
+         "c": "交",
+         "p": "jiāo",
+         "write": true,
+         "read": true,
+         "audio": "a0693.m4a"
+        },
+        {
+         "c": "父",
+         "p": "fù",
+         "write": true,
+         "read": true,
+         "audio": "a0694.m4a"
+        },
+        {
+         "c": "页",
+         "p": "yè",
+         "write": true,
+         "read": false,
+         "audio": "a0422.m4a"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
